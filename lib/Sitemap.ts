@@ -24,6 +24,7 @@ export const staticSitemapPaths = [
     '/responsible-disclosure',
     '/dpa',
     '/industries',
+    '/partners/business',
 ]
 
 export function sitemapEntries(

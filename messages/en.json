@@ -1440,6 +1440,10 @@
     "industries": {
       "title": "Industry Solutions — Banking, Manufacturing, Logistics, Healthcare & Public",
       "description": "Enterprise system modernization, ERP integration, and mission-critical software engineering tailored to the operational realities and governance demands of 6 core sectors."
+    },
+    "partnersBusiness": {
+      "title": "Business Partner Program",
+      "description": "Partner with Sundawa to connect businesses with enterprise technology solutions through an independent, performance-based collaboration."
     }
   },
   "products": {
@@ -2285,6 +2289,12 @@
       "secondary": "Connect via WhatsApp",
       "whatsappMessage": "Hello Sundawa leadership, we would like to explore a strategic engineering partnership (Co-Delivery / SI / International Partner).",
       "downloadBrief": "Save Capability Brief (PDF)"
+    },
+    "businessEntry": {
+      "label": "Business Partnerships",
+      "title": "Develop New Business Opportunities with Sundawa",
+      "desc": "For independent professionals and businesses with relevant B2B networks. Connect organizations with Sundawa’s technology services through a performance-based partnership.",
+      "cta": "Explore Business Partnerships"
     }
   },
   "calculatorPage": {
@@ -3200,6 +3210,209 @@
         "proofCta": "View DACAR by UNDP Portfolio",
         "secondaryProofCta": "Explore Partnership Program"
       }
+    }
+  },
+  "businessPartnerPage": {
+    "navBack": "Partner With Sundawa",
+    "navTitle": "Business Partner Program",
+    "hero": {
+      "eyebrow": "SUNDAWA BUSINESS PARTNER PROGRAM",
+      "h1Line1": "Your Business Network.",
+      "h1Line2": "Our Engineering Expertise.",
+      "body": "Help organizations address real business challenges through enterprise technology. Work with Sundawa as an independent partner, with technical support and compensation based on agreed commercial outcomes.",
+      "primaryCta": "Inquire & Apply via WhatsApp",
+      "secondaryCta": "Explore Partnership Models",
+      "supportingLine": "Independent • Non-exclusive • No application fee",
+      "whatsappMessage": "Hello Sundawa team, I would like to learn more and express interest in the Sundawa Business Partner Program.",
+      "scopeBox": {
+        "label": "Initial Market Focus",
+        "desc": "Starting with Indonesian private-sector prospects. International applicants may express interest; approval for cross-border operation depends on local compliance readiness."
+      }
+    },
+    "models": {
+      "eyebrow": "4 Collaboration Models",
+      "heading": "Choose How You Partner With Us",
+      "cardCta": "Discuss This Model via WhatsApp",
+      "items": [
+        {
+          "key": "referral",
+          "code": "BPP-01",
+          "title": "Referral Partner",
+          "desc": "Introduce qualified business opportunities and facilitate an initial connection.",
+          "whatsappMsg": "Hello Sundawa team, I am interested in the Referral Partner model under the Sundawa Business Partner Program."
+        },
+        {
+          "key": "business_development",
+          "code": "BPP-02",
+          "title": "Business Development Partner",
+          "desc": "Identify needs, develop opportunities and support discovery and follow-up.",
+          "whatsappMsg": "Hello Sundawa team, I am interested in the Business Development Partner model under the Sundawa Business Partner Program."
+        },
+        {
+          "key": "sales",
+          "code": "BPP-03",
+          "title": "Sales Partner",
+          "desc": "Collaborate with Sundawa throughout the enterprise sales cycle, from qualification to contract.",
+          "whatsappMsg": "Hello Sundawa team, I am interested in the Sales Partner model under the Sundawa Business Partner Program."
+        },
+        {
+          "key": "strategic",
+          "code": "BPP-04",
+          "title": "Strategic Partner",
+          "desc": "Develop market access, industry relationships or mutually agreed commercial initiatives.",
+          "whatsappMsg": "Hello Sundawa team, I am interested in the Strategic Partner model under the Sundawa Business Partner Program."
+        }
+      ]
+    },
+    "solutions": {
+      "eyebrow": "Services & Relevant Sectors",
+      "heading": "Technology That Solves Real Business Problems",
+      "viewService": "View Service",
+      "industriesLabel": "Target Industry Sectors",
+      "items": [
+        {
+          "title": "Legacy System Modernization",
+          "problem": "Maintenance complexity, aging systems",
+          "href": "/services/system-modernization"
+        },
+        {
+          "title": "Workflow & AI Automation",
+          "problem": "Repetitive processes, manual approvals",
+          "href": "/services/workflow-automation-ai"
+        },
+        {
+          "title": "Systems & Data Integration",
+          "problem": "Disconnected applications and duplicate data",
+          "href": "/services/system-integration"
+        },
+        {
+          "title": "Custom Business Platforms",
+          "problem": "Operational gaps in off-the-shelf systems",
+          "href": "/services/custom-platform"
+        },
+        {
+          "title": "Managed Product Engineering",
+          "problem": "Limited engineering capacity",
+          "href": "/services/managed-engineering"
+        }
+      ],
+      "industries": [
+        "Manufacturing",
+        "Logistics",
+        "Banking & Financial Services",
+        "Healthcare",
+        "Retail & Distribution",
+        "Technology & Consulting"
+      ]
+    },
+    "idealPartner": {
+      "eyebrow": "Ideal Partner Profile",
+      "heading": "For Independent B2B Professionals & Businesses",
+      "body": "We welcome professionals with relevant B2B experience, credible industry relationships and a commitment to responsible business practices. Referral partners do not need to be senior sales professionals; business development and sales partners should be able to qualify opportunities."
+    },
+    "commercial": {
+      "eyebrow": "Commercial Structure",
+      "heading": "Outcome-Based & Documented in Writing",
+      "body": "Compensation is based on agreed contributions, eligible project revenue or another approved commercial basis, and applicable client payments. Terms are confirmed in writing for each opportunity. There is no fixed salary or guaranteed income under this independent partnership model."
+    },
+    "howItWorks": {
+      "eyebrow": "How It Works",
+      "heading": "6 Structured Collaboration Stages",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Apply",
+          "desc": "Submit your professional profile and market focus."
+        },
+        {
+          "step": "02",
+          "title": "Review",
+          "desc": "Discuss your experience and market focus with our team."
+        },
+        {
+          "step": "03",
+          "title": "Onboarding",
+          "desc": "Agree on terms and learn our services."
+        },
+        {
+          "step": "04",
+          "title": "Register Opportunities",
+          "desc": "Submit qualified B2B business leads."
+        },
+        {
+          "step": "05",
+          "title": "Collaborate",
+          "desc": "Work with Sundawa on discovery and proposals."
+        },
+        {
+          "step": "06",
+          "title": "Commission Settlement",
+          "desc": "Receive eligible compensation under the agreed terms."
+        }
+      ]
+    },
+    "governance": {
+      "eyebrow": "Support & Governance",
+      "heading": "You Build Relationships. We Deliver the Technology.",
+      "benefits": [
+        "Technical presales and discovery support",
+        "Approved sales materials and case studies",
+        "Structured opportunity registration",
+        "Proposal and delivery support",
+        "Documented commercial terms"
+      ],
+      "authorityLabel": "Authority & Integrity",
+      "authorityBody": "Sundawa retains authority over pricing, proposals, contracts and delivery. Opportunities are reviewed for eligibility, attribution and conflicts of interest. We do not permit improper payments or unauthorized commitments.",
+      "trustCta": "Open Trust Center",
+      "portfolioCta": "View Case Studies"
+    },
+    "faq": {
+      "eyebrow": "Frequently Asked Questions",
+      "heading": "Business Partner Program FAQ",
+      "items": [
+        {
+          "q": "Who can apply?",
+          "a": "Independent professionals or businesses with relevant B2B networks and suitable experience. Applications are reviewed before acceptance."
+        },
+        {
+          "q": "Is there an application fee?",
+          "a": "No. There is no fee to apply or join the program."
+        },
+        {
+          "q": "Is this a salaried role?",
+          "a": "No. This is an independent partnership, not an offer of salaried employment."
+        },
+        {
+          "q": "How is commission calculated?",
+          "a": "The basis, rate and conditions are confirmed in writing per opportunity, subject to eligibility and commercial approval."
+        },
+        {
+          "q": "When is commission paid?",
+          "a": "After eligible client payment is received and contractual, finance and verification conditions are met."
+        },
+        {
+          "q": "Is the partnership exclusive?",
+          "a": "Generally no; any specific exclusivity requires a separate written agreement."
+        },
+        {
+          "q": "Can I set prices or sign contracts for Sundawa?",
+          "a": "No, unless separately authorized in writing."
+        },
+        {
+          "q": "Can I apply from outside Indonesia?",
+          "a": "Yes, you may express interest. Active collaboration in each market is subject to review and local requirements."
+        },
+        {
+          "q": "How are opportunities protected?",
+          "a": "Eligible registrations are reviewed and attribution terms are documented. Registration alone does not guarantee commission."
+        }
+      ]
+    },
+    "finalCta": {
+      "heading": "Apply for Partnership",
+      "supportingText": "Application is subject to review; no guaranteed acceptance. Reach out to our team via WhatsApp or official email to start the conversation.",
+      "primary": "Contact via WhatsApp",
+      "emailCta": "Send Email"
     }
   }
 }

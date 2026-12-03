@@ -139,6 +139,30 @@ export default async function PartnersPage() {
                             )
                         })}
                     </div>
+                    {/* Business Partnerships Entry (§4.1 SNDW-BPP-003) */}
+                    <div className="mt-12 border border-gold/30 bg-[#081320] p-7 sm:p-9">
+                        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+                            <div className="max-w-2xl">
+                                <div className="mb-2 flex items-center gap-2 text-[0.65rem] font-extrabold tracking-[0.24em] text-gold uppercase">
+                                    <span className="h-0.5 w-4 bg-gold" aria-hidden="true" />
+                                    {t('businessEntry.label')}
+                                </div>
+                                <h2 className="mb-2 text-xl font-black text-cream sm:text-2xl">
+                                    {t('businessEntry.title')}
+                                </h2>
+                                <p className="text-xs leading-relaxed font-light text-cream/85 sm:text-sm">
+                                    {t('businessEntry.desc')}
+                                </p>
+                            </div>
+                            <Link
+                                href="/partners/business"
+                                className="inline-flex min-h-[48px] flex-shrink-0 items-center gap-2 bg-gold px-6 py-3.5 text-xs font-extrabold tracking-[0.16em] text-navy uppercase no-underline transition-colors hover:bg-[#e5d68a]"
+                            >
+                                <span>{t('businessEntry.cta')}</span>
+                                <ArrowUpRight size={14} aria-hidden="true" />
+                            </Link>
+                        </div>
+                    </div>
                 </div>
             </section>
 

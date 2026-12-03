@@ -1440,6 +1440,10 @@
     "industries": {
       "title": "Solusi per Industri — Perbankan, Manufaktur, Logistik, Kesehatan & Publik",
       "description": "Solusi modernisasi sistem, integrasi ERP, dan rekayasa perangkat lunak enterprise yang disesuaikan dengan regulasi serta realitas operasional 6 sektor industri utama."
+    },
+    "partnersBusiness": {
+      "title": "Program Kemitraan Bisnis",
+      "description": "Jalin kemitraan independen bersama Sundawa untuk menghadirkan solusi teknologi enterprise bagi perusahaan."
     }
   },
   "products": {
@@ -2285,6 +2289,12 @@
       "secondary": "Hubungi via WhatsApp",
       "whatsappMessage": "Halo pimpinan Sundawa, kami tertarik menjajaki kemitraan strategis (Co-Delivery / System Integrator / International Partner).",
       "downloadBrief": "Simpan Capability Brief (PDF)"
+    },
+    "businessEntry": {
+      "label": "Kemitraan Bisnis",
+      "title": "Kembangkan Peluang Bisnis Bersama Sundawa",
+      "desc": "Bagi profesional independen dan badan usaha dengan jaringan B2B yang relevan. Hubungkan perusahaan dengan layanan teknologi Sundawa melalui kemitraan berbasis hasil.",
+      "cta": "Pelajari Kemitraan Bisnis"
     }
   },
   "calculatorPage": {
@@ -3200,6 +3210,209 @@
         "proofCta": "Lihat Portfolio DACAR by UNDP",
         "secondaryProofCta": "Pelajari Program Kemitraan"
       }
+    }
+  },
+  "businessPartnerPage": {
+    "navBack": "Program Kemitraan",
+    "navTitle": "Program Kemitraan Bisnis",
+    "hero": {
+      "eyebrow": "PROGRAM KEMITRAAN BISNIS SUNDAWA",
+      "h1Line1": "Jaringan Bisnis Anda.",
+      "h1Line2": "Keahlian Engineering Kami.",
+      "body": "Bantu perusahaan mengatasi tantangan bisnis melalui solusi teknologi enterprise. Berkolaborasi dengan Sundawa sebagai mitra independen, dengan dukungan teknis dan imbalan berdasarkan hasil komersial yang disepakati.",
+      "primaryCta": "Tanya & Ajukan via WhatsApp",
+      "secondaryCta": "Pelajari Model Kemitraan",
+      "supportingLine": "Independen • Non-eksklusif • Tanpa biaya pendaftaran",
+      "whatsappMessage": "Halo tim Sundawa, saya tertarik mengetahui lebih lanjut dan mengajukan minat untuk Program Kemitraan Bisnis Sundawa.",
+      "scopeBox": {
+        "label": "Fokus Tahap Awal",
+        "desc": "Difokuskan pada peluang sektor swasta di Indonesia. Peminat internasional tetap dapat menyampaikan minat; kolaborasi lintas negara bergantung pada kesiapan kepatuhan setempat."
+      }
+    },
+    "models": {
+      "eyebrow": "4 Model Kolaborasi",
+      "heading": "Pilih Model Kemitraan Anda",
+      "cardCta": "Diskusikan Model Ini via WhatsApp",
+      "items": [
+        {
+          "key": "referral",
+          "code": "BPP-01",
+          "title": "Referral Partner",
+          "desc": "Memperkenalkan peluang bisnis yang relevan dan membantu membuka komunikasi awal.",
+          "whatsappMsg": "Halo tim Sundawa, saya tertarik dengan model Referral Partner pada Program Kemitraan Bisnis Sundawa."
+        },
+        {
+          "key": "business_development",
+          "code": "BPP-02",
+          "title": "Business Development Partner",
+          "desc": "Mengidentifikasi kebutuhan, mengembangkan peluang, serta mendukung penggalian kebutuhan dan tindak lanjut.",
+          "whatsappMsg": "Halo tim Sundawa, saya tertarik dengan model Business Development Partner pada Program Kemitraan Bisnis Sundawa."
+        },
+        {
+          "key": "sales",
+          "code": "BPP-03",
+          "title": "Sales Partner",
+          "desc": "Berkolaborasi dengan Sundawa dalam siklus penjualan enterprise, dari kualifikasi hingga kontrak.",
+          "whatsappMsg": "Halo tim Sundawa, saya tertarik dengan model Sales Partner pada Program Kemitraan Bisnis Sundawa."
+        },
+        {
+          "key": "strategic",
+          "code": "BPP-04",
+          "title": "Strategic Partner",
+          "desc": "Mengembangkan akses pasar, hubungan industri, atau inisiatif komersial yang disepakati bersama.",
+          "whatsappMsg": "Halo tim Sundawa, saya tertarik dengan model Strategic Partner pada Program Kemitraan Bisnis Sundawa."
+        }
+      ]
+    },
+    "solutions": {
+      "eyebrow": "Layanan & Sektor Relevan",
+      "heading": "Solusi Teknologi untuk Kebutuhan Bisnis Nyata",
+      "viewService": "Lihat Layanan",
+      "industriesLabel": "Sektor Industri Target",
+      "items": [
+        {
+          "title": "Modernisasi Sistem Lama",
+          "problem": "Kompleksitas pemeliharaan dan sistem yang menua",
+          "href": "/services/modernisasi-sistem"
+        },
+        {
+          "title": "Otomatisasi Alur Kerja dan AI",
+          "problem": "Proses berulang dan persetujuan manual",
+          "href": "/services/otomatisasi-ai"
+        },
+        {
+          "title": "Integrasi Sistem dan Data",
+          "problem": "Aplikasi terpisah dan duplikasi data",
+          "href": "/services/integrasi-sistem"
+        },
+        {
+          "title": "Platform Bisnis Kustom",
+          "problem": "Celah operasional pada sistem siap pakai",
+          "href": "/services/platform-khusus"
+        },
+        {
+          "title": "Layanan Engineering Produk",
+          "problem": "Keterbatasan kapasitas tim engineering internal",
+          "href": "/services/managed-engineering"
+        }
+      ],
+      "industries": [
+        "Manufaktur",
+        "Logistik",
+        "Perbankan & Layanan Keuangan",
+        "Kesehatan",
+        "Ritel & Distribusi",
+        "Teknologi & Konsultansi"
+      ]
+    },
+    "idealPartner": {
+      "eyebrow": "Profil Mitra Ideal",
+      "heading": "Untuk Profesional & Badan Usaha B2B",
+      "body": "Kami membuka kesempatan bagi profesional dengan pengalaman B2B yang relevan, jaringan industri yang kredibel, dan komitmen terhadap praktik bisnis yang bertanggung jawab. Mitra referral tidak harus memiliki pengalaman penjualan senior; mitra pengembangan bisnis dan penjualan perlu mampu mengkualifikasi peluang."
+    },
+    "commercial": {
+      "eyebrow": "Struktur Komersial",
+      "heading": "Berbasis Hasil & Disepakati Tertulis",
+      "body": "Imbalan didasarkan pada kontribusi yang disepakati, pendapatan proyek yang memenuhi syarat atau dasar komersial lain yang disetujui, serta pembayaran klien yang berlaku. Ketentuan ditetapkan secara tertulis untuk setiap peluang. Model kemitraan independen ini tidak memberikan gaji tetap atau jaminan penghasilan."
+    },
+    "howItWorks": {
+      "eyebrow": "Alur Kemitraan",
+      "heading": "6 Tahap Kolaborasi Terstruktur",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Daftar",
+          "desc": "Kirim profil profesional dan fokus pasar Anda."
+        },
+        {
+          "step": "02",
+          "title": "Seleksi",
+          "desc": "Diskusikan pengalaman dan fokus pasar bersama tim Sundawa."
+        },
+        {
+          "step": "03",
+          "title": "Orientasi",
+          "desc": "Sepakati ketentuan dan pelajari layanan kami."
+        },
+        {
+          "step": "04",
+          "title": "Registrasi Peluang",
+          "desc": "Ajukan prospek bisnis B2B yang relevan."
+        },
+        {
+          "step": "05",
+          "title": "Kolaborasi",
+          "desc": "Lakukan penggalian kebutuhan dan penawaran bersama Sundawa."
+        },
+        {
+          "step": "06",
+          "title": "Penyelesaian Komisi",
+          "desc": "Terima imbalan yang memenuhi ketentuan perjanjian."
+        }
+      ]
+    },
+    "governance": {
+      "eyebrow": "Dukungan & Tata Kelola",
+      "heading": "Anda Membangun Relasi. Kami Menyediakan Solusi Teknologi.",
+      "benefits": [
+        "Dukungan prapenjualan teknis dan penggalian kebutuhan",
+        "Materi penjualan dan studi kasus yang disetujui",
+        "Registrasi peluang terstruktur",
+        "Dukungan penawaran dan pelaksanaan proyek",
+        "Ketentuan komersial terdokumentasi"
+      ],
+      "authorityLabel": "Kewenangan & Integritas",
+      "authorityBody": "Sundawa memegang kewenangan atas harga, penawaran, kontrak, dan pelaksanaan proyek. Setiap peluang ditinjau berdasarkan kelayakan, atribusi, dan konflik kepentingan. Pembayaran yang tidak patut dan komitmen tanpa kewenangan tidak diperbolehkan.",
+      "trustCta": "Buka Trust Center",
+      "portfolioCta": "Lihat Studi Kasus"
+    },
+    "faq": {
+      "eyebrow": "Pertanyaan Umum",
+      "heading": "FAQ Program Kemitraan Bisnis",
+      "items": [
+        {
+          "q": "Siapa yang dapat mendaftar?",
+          "a": "Profesional independen atau badan usaha dengan jaringan B2B dan pengalaman yang relevan. Pendaftaran ditinjau sebelum diterima."
+        },
+        {
+          "q": "Apakah ada biaya pendaftaran?",
+          "a": "Tidak. Pendaftaran dan keikutsertaan dalam program tidak dikenakan biaya."
+        },
+        {
+          "q": "Apakah ini pekerjaan bergaji?",
+          "a": "Bukan. Ini merupakan kemitraan independen, bukan penawaran pekerjaan bergaji."
+        },
+        {
+          "q": "Bagaimana komisi dihitung?",
+          "a": "Dasar, tarif, dan syarat komisi disepakati tertulis per peluang, sesuai kelayakan dan persetujuan komersial."
+        },
+        {
+          "q": "Kapan komisi dibayarkan?",
+          "a": "Setelah pembayaran klien yang memenuhi syarat diterima serta ketentuan kontrak, keuangan, dan verifikasi terpenuhi."
+        },
+        {
+          "q": "Apakah kemitraan bersifat eksklusif?",
+          "a": "Pada umumnya tidak; eksklusivitas khusus memerlukan perjanjian tertulis terpisah."
+        },
+        {
+          "q": "Bolehkah saya menentukan harga atau menandatangani kontrak atas nama Sundawa?",
+          "a": "Tidak, kecuali diberikan kewenangan tertulis secara terpisah."
+        },
+        {
+          "q": "Apakah saya dapat mendaftar dari luar Indonesia?",
+          "a": "Ya, Anda dapat menyampaikan minat. Kolaborasi aktif di setiap pasar bergantung pada hasil peninjauan dan persyaratan setempat."
+        },
+        {
+          "q": "Bagaimana peluang dilindungi?",
+          "a": "Registrasi yang memenuhi syarat ditinjau dan ketentuan atribusi didokumentasikan. Pendaftaran peluang saja tidak menjamin komisi."
+        }
+      ]
+    },
+    "finalCta": {
+      "heading": "Ajukan Kemitraan Bisnis",
+      "supportingText": "Pendaftaran melalui proses seleksi; tidak menjamin penerimaan. Hubungi tim kami melalui WhatsApp atau email resmi untuk diskusi awal.",
+      "primary": "Hubungi via WhatsApp",
+      "emailCta": "Kirim Email"
     }
   }
 }
