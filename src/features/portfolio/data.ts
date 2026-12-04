@@ -17,7 +17,9 @@ export async function getPortfolioProjects(): Promise<PortfolioProject[]> {
     return (data ?? []).filter(isPortfolioProject)
 }
 
-export async function getPortfolioProjectBySlug(slug: string): Promise<PortfolioProject | undefined> {
+export async function getPortfolioProjectBySlug(
+    slug: string,
+): Promise<PortfolioProject | undefined> {
     const { data, error } = await supabase
         .from('portfolio')
         .select('*')

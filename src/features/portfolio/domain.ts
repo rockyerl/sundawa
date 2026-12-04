@@ -7,6 +7,7 @@ export interface PortfolioTranslationItem {
     type?: string
     desc?: string
     confidential?: boolean
+    live_url?: string
     details?: {
         challenge?: string
         architecture?: string
@@ -39,6 +40,7 @@ export function localizePortfolioProject(
         architecture: matched.details?.architecture || project.architecture,
         role: matched.details?.role || project.role,
         impact: matched.details?.impact || project.impact,
+        live_url: matched.live_url || project.live_url,
     }
 }
 

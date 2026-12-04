@@ -187,4 +187,21 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
             fs.existsSync(path.resolve(process.cwd(), 'docs/growth/keyword-mapping.csv')),
         ).toBe(true)
     })
+
+    it('registers Visual Design & Creative Production under Sundawa with showcase link to rgustara.my.id', () => {
+        expect(idMessages.servicesPage.detail.visualDesign.slug).toBe('desain-visual')
+        expect(enMessages.servicesPage.detail.visualDesign.slug).toBe('visual-design')
+        expect(idMessages.servicesPage.detail.visualDesign.externalService.liveUrl).toBe(
+            'https://rgustara.my.id',
+        )
+        expect(enMessages.servicesPage.detail.visualDesign.externalService.liveUrl).toBe(
+            'https://rgustara.my.id',
+        )
+        expect(
+            idMessages.servicesPage.detail.visualDesign.externalService.separationNote,
+        ).toContain('Sundawa')
+        expect(
+            JSON.stringify(idMessages.servicesPage.detail.modernization),
+        ).not.toContain('rgustara.my.id')
+    })
 })

@@ -1,11 +1,11 @@
 "use client";
 import { motion, AnimatePresence, useInView } from 'framer-motion'
 import { useRef, useState } from 'react'
-import { MessageSquare, Palette, TestTube, Code2, Smartphone, Globe, Users, ArrowUpRight, X } from 'lucide-react'
+import { MessageSquare, Palette, TestTube, Code2, Globe, Users, ArrowUpRight, X } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
 
-const icons = [MessageSquare, Palette, TestTube, Code2, Smartphone, Globe, Users]
+const icons = [MessageSquare, TestTube, Globe, Code2, Users, Palette]
 
 const SERVICE_SLUGS_ID = [
     'modernisasi-sistem',
@@ -13,6 +13,7 @@ const SERVICE_SLUGS_ID = [
     'integrasi-sistem',
     'platform-khusus',
     'managed-engineering',
+    'desain-visual',
 ]
 
 const SERVICE_SLUGS_EN = [
@@ -21,6 +22,7 @@ const SERVICE_SLUGS_EN = [
     'system-integration',
     'custom-platform',
     'managed-engineering',
+    'visual-design',
 ]
 
 export default function ServicesSection() {
@@ -32,7 +34,20 @@ export default function ServicesSection() {
     const [active, setActive] = useState<number | null>(null)
     const [selected, setSelected] = useState<number | null>(null)
 
-    const items = t.raw('items') as { num: string; problem: string; tag: string; title: string; desc: string; outcome: string }[]
+    const items = t.raw('items') as {
+        num: string
+        problem: string
+        tag: string
+        title: string
+        desc: string
+        outcome: string
+        externalPartner?: {
+            badge: string
+            domain: string
+            liveUrl: string
+            ctaLabel: string
+        }
+    }[]
     const stats = t.raw('stats') as { num: string; label: string }[]
 
     const selectedItem = selected !== null ? items[selected] : null
@@ -87,47 +102,80 @@ export default function ServicesSection() {
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1px', background: 'rgba(219,201,119,0.1)', border: '1px solid rgba(219,201,119,0.1)', alignSelf: 'start' }} className="services-right">
                         {items.map((s, i) => {
-                            const Icon = icons[i]
-                            const isLast = i === items.length - 1
+                            const Icon = icons[i] ?? Code2
+                            const isManagedOps = serviceSlugs[i] === 'managed-engineering'
+                            const isExternalVisual = Boolean(s.externalPartner)
+                            const isFullSpan = items.length % 2 !== 0 && i === items.length - 1
                             return (
                                 <motion.div key={s.num} initial={{ opacity: 0, y: 20 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.1 + i * 0.07 }}
                                             onMouseEnter={() => setActive(i)} onMouseLeave={() => setActive(null)}
-                                            className={isLast ? 'service-card-last' : ''}
-                                            style={{ position: 'relative', background: isLast ? active === i ? 'rgba(29,52,81,0.85)' : 'rgba(14,30,48,0.98)' : active === i ? 'rgba(29,52,81,0.6)' : '#0E1E30', padding: '1.75rem 1.5rem', cursor: 'default', transition: 'background 0.3s', overflow: 'hidden' }}>
-                                    <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 2, background: 'linear-gradient(to right, #DBC977, rgba(219,201,119,0))', opacity: active === i ? 1 : 0, transition: 'opacity 0.3s' }} />
-                                    {isLast && <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(135deg, rgba(219,201,119,0.06) 0%, transparent 50%)', pointerEvents: 'none' }} />}
+                                            className={isFullSpan ? 'service-card-last' : ''}
+                                            style={{ position: 'relative', background: isExternalVisual ? active === i ? 'rgba(20,40,66,0.92)' : 'rgba(11,24,42,0.98)' : active === i ? 'rgba(29,52,81,0.6)' : '#0E1E30', padding: '1.75rem 1.5rem', cursor: 'default', transition: 'background 0.3s', overflow: 'hidden' }}>
+                                    <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 2, background: isExternalVisual ? 'linear-gradient(to right, #2d7dd2, rgba(45,125,210,0))' : 'linear-gradient(to right, #DBC977, rgba(219,201,119,0))', opacity: active === i || isExternalVisual ? 1 : 0, transition: 'opacity 0.3s' }} />
 
                                     <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1.1rem' }}>
                                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                                            <div style={{ width: 42, height: 42, display: 'flex', alignItems: 'center', justifyContent: 'center', border: `1px solid ${active === i || isLast ? 'rgba(219,201,119,0.45)' : 'rgba(219,201,119,0.2)'}`, background: active === i || isLast ? 'rgba(219,201,119,0.12)' : 'rgba(219,201,119,0.05)', color: '#DBC977', transition: 'all 0.3s', flexShrink: 0 }}>
+                                            <div style={{ width: 42, height: 42, display: 'flex', alignItems: 'center', justifyContent: 'center', border: `1px solid ${isExternalVisual ? 'rgba(45,125,210,0.45)' : active === i ? 'rgba(219,201,119,0.45)' : 'rgba(219,201,119,0.2)'}`, background: isExternalVisual ? 'rgba(45,125,210,0.12)' : active === i ? 'rgba(219,201,119,0.12)' : 'rgba(219,201,119,0.05)', color: isExternalVisual ? '#38BDF8' : '#DBC977', transition: 'all 0.3s', flexShrink: 0 }}>
                                                 <Icon size={17} />
                                             </div>
-                                            <span style={{ fontSize: '0.6rem', fontWeight: 800, letterSpacing: '0.15em', color: 'rgba(248,248,248,0.18)' }}>{s.num}</span>
+                                            <span style={{ fontSize: '0.6rem', fontWeight: 800, letterSpacing: '0.15em', color: 'rgba(248,248,248,0.28)' }}>{s.num}</span>
                                         </div>
-                                        <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.2em', textTransform: 'uppercase', padding: '0.2rem 0.65rem', border: `1px solid ${isLast ? 'rgba(219,201,119,0.5)' : active === i ? 'rgba(219,201,119,0.4)' : 'rgba(219,201,119,0.15)'}`, color: isLast ? 'rgba(219,201,119,0.95)' : active === i ? 'rgba(219,201,119,0.85)' : 'rgba(219,201,119,0.45)', background: isLast ? 'rgba(219,201,119,0.1)' : 'transparent', transition: 'all 0.3s' }}>
+                                        <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.2em', textTransform: 'uppercase', padding: '0.2rem 0.65rem', border: `1px solid ${isExternalVisual ? 'rgba(56,189,248,0.45)' : active === i ? 'rgba(219,201,119,0.4)' : 'rgba(219,201,119,0.15)'}`, color: isExternalVisual ? '#38BDF8' : active === i ? 'rgba(219,201,119,0.85)' : 'rgba(219,201,119,0.55)', background: isExternalVisual ? 'rgba(56,189,248,0.08)' : 'transparent', transition: 'all 0.3s' }}>
                                             {s.tag}
                                         </span>
                                     </div>
 
-                                    <p style={{ fontSize: '0.68rem', fontWeight: 500, fontStyle: 'italic', color: 'rgba(248,248,248,0.28)', marginBottom: '0.5rem', lineHeight: 1.5 }}>{s.problem}</p>
-                                    <h3 style={{ fontWeight: 700, fontSize: '0.92rem', color: isLast ? '#DBC977' : active === i ? '#DBC977' : '#F8F8F8', letterSpacing: '0.02em', marginBottom: '0.6rem', transition: 'color 0.3s' }}>{s.title}</h3>
-                                    <p style={{ fontSize: '0.78rem', lineHeight: 1.75, fontWeight: 300, color: 'rgba(248,248,248,0.38)', marginBottom: '0.85rem' }}>{s.desc}</p>
-
-                                    <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '0.4rem', marginBottom: isLast ? '1.25rem' : 0 }}>
-                                        <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(219,201,119,0.5)', flexShrink: 0 }}>{t('outcomeLabel')}</span>
-                                        <span style={{ fontSize: '0.74rem', fontWeight: 500, color: 'rgba(219,201,119,0.8)', lineHeight: 1.5 }}>{s.outcome}</span>
-                                    </div>
-
-                                    {isLast && (
-                                        <Link href="/outsource" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.65rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#DBC977', padding: '0.5rem 1rem', border: '1px solid rgba(219,201,119,0.35)', background: 'rgba(219,201,119,0.07)', textDecoration: 'none', transition: 'all 0.25s' }}
-                                              onMouseEnter={e => { e.currentTarget.style.background = 'rgba(219,201,119,0.15)'; e.currentTarget.style.borderColor = 'rgba(219,201,119,0.6)' }}
-                                              onMouseLeave={e => { e.currentTarget.style.background = 'rgba(219,201,119,0.07)'; e.currentTarget.style.borderColor = 'rgba(219,201,119,0.35)' }}>
-                                            {t('ctaOutsource')} <ArrowUpRight size={11} />
-                                        </Link>
+                                    {s.externalPartner && (
+                                        <div className="mb-2 inline-flex items-center gap-1.5 border border-sky/30 bg-sky/10 px-2 py-0.5 text-[0.6rem] font-bold tracking-wider text-sky uppercase">
+                                            <span>{s.externalPartner.badge}</span>
+                                        </div>
                                     )}
 
-                                    {!isLast && (
-                                        <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '1.1rem' }}>
+                                    <p style={{ fontSize: '0.68rem', fontWeight: 500, fontStyle: 'italic', color: 'rgba(248,248,248,0.45)', marginBottom: '0.5rem', lineHeight: 1.5 }}>{s.problem}</p>
+                                    <h3 style={{ fontWeight: 700, fontSize: '0.92rem', color: active === i ? '#DBC977' : '#F8F8F8', letterSpacing: '0.02em', marginBottom: '0.6rem', transition: 'color 0.3s' }}>{s.title}</h3>
+                                    <p style={{ fontSize: '0.78rem', lineHeight: 1.75, fontWeight: 300, color: 'rgba(248,248,248,0.6)', marginBottom: '0.85rem' }}>{s.desc}</p>
+
+                                    <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '0.4rem', marginBottom: '1.1rem' }}>
+                                        <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(219,201,119,0.6)', flexShrink: 0 }}>{t('outcomeLabel')}</span>
+                                        <span style={{ fontSize: '0.74rem', fontWeight: 500, color: 'rgba(219,201,119,0.85)', lineHeight: 1.5 }}>{s.outcome}</span>
+                                    </div>
+
+                                    {isManagedOps ? (
+                                        <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                                            <Link href="/outsource" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.65rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#DBC977', padding: '0.5rem 0.9rem', border: '1px solid rgba(219,201,119,0.35)', background: 'rgba(219,201,119,0.07)', textDecoration: 'none', transition: 'all 0.25s' }}>
+                                                {t('ctaOutsource')} <ArrowUpRight size={11} />
+                                            </Link>
+                                            <Link
+                                                href={`/services/${serviceSlugs[i]}`}
+                                                aria-label={`${s.title} - ${t('viewDetail')}`}
+                                                className="inline-flex items-center gap-1 text-[0.68rem] font-extrabold tracking-[0.12em] text-gold/80 uppercase no-underline transition-colors hover:text-cream"
+                                            >
+                                                <span>{t('viewDetail')}</span>
+                                                <ArrowUpRight size={13} aria-hidden="true" />
+                                            </Link>
+                                        </div>
+                                    ) : s.externalPartner ? (
+                                        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-sky/20 pt-3">
+                                            <a
+                                                href={s.externalPartner.liveUrl}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-flex items-center gap-1.5 border border-sky/45 bg-sky/15 px-3 py-1.5 text-[0.65rem] font-extrabold tracking-[0.14em] text-sky uppercase no-underline transition-colors hover:border-sky hover:bg-sky/25"
+                                            >
+                                                <span>{s.externalPartner.ctaLabel}</span>
+                                                <ArrowUpRight size={12} aria-hidden="true" />
+                                            </a>
+                                            <Link
+                                                href={`/services/${serviceSlugs[i]}`}
+                                                aria-label={`${s.title} - ${t('viewDetail')}`}
+                                                className="inline-flex items-center gap-1 text-[0.68rem] font-extrabold tracking-[0.12em] text-gold/85 uppercase no-underline transition-colors hover:text-cream"
+                                            >
+                                                <span>{t('viewDetail')}</span>
+                                                <ArrowUpRight size={13} aria-hidden="true" />
+                                            </Link>
+                                        </div>
+                                    ) : (
+                                        <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '0.5rem' }}>
                                             <Link
                                                 href={`/services/${serviceSlugs[i]}`}
                                                 aria-label={`${s.title} - ${t('viewDetail')}`}
@@ -214,12 +262,24 @@ export default function ServicesSection() {
                                     <span>{t('viewDetail')}</span>
                                     <ArrowUpRight size={12} />
                                 </Link>
-                                <Link href="#contact" onClick={() => setSelected(null)}
-                                      style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.65rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#DBC977', padding: '0.5rem 1rem', border: '1px solid rgba(219,201,119,0.35)', background: 'rgba(219,201,119,0.07)', textDecoration: 'none', transition: 'all 0.25s' }}
-                                      onMouseEnter={e => { e.currentTarget.style.background = 'rgba(219,201,119,0.15)'; e.currentTarget.style.borderColor = 'rgba(219,201,119,0.6)' }}
-                                      onMouseLeave={e => { e.currentTarget.style.background = 'rgba(219,201,119,0.07)'; e.currentTarget.style.borderColor = 'rgba(219,201,119,0.35)' }}>
-                                    {t('ctaContact')} <ArrowUpRight size={11} />
-                                </Link>
+                                {selectedItem.externalPartner ? (
+                                    <a
+                                        href={selectedItem.externalPartner.liveUrl}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center gap-1.5 border border-sky/45 bg-sky/15 px-4 py-2 text-[0.65rem] font-extrabold tracking-[0.15em] text-sky uppercase no-underline transition-colors hover:border-sky hover:bg-sky/25"
+                                    >
+                                        <span>{selectedItem.externalPartner.ctaLabel}</span>
+                                        <ArrowUpRight size={11} aria-hidden="true" />
+                                    </a>
+                                ) : (
+                                    <Link href="#contact" onClick={() => setSelected(null)}
+                                          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.65rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#DBC977', padding: '0.5rem 1rem', border: '1px solid rgba(219,201,119,0.35)', background: 'rgba(219,201,119,0.07)', textDecoration: 'none', transition: 'all 0.25s' }}
+                                          onMouseEnter={e => { e.currentTarget.style.background = 'rgba(219,201,119,0.15)'; e.currentTarget.style.borderColor = 'rgba(219,201,119,0.6)' }}
+                                          onMouseLeave={e => { e.currentTarget.style.background = 'rgba(219,201,119,0.07)'; e.currentTarget.style.borderColor = 'rgba(219,201,119,0.35)' }}>
+                                        {t('ctaContact')} <ArrowUpRight size={11} />
+                                    </Link>
+                                )}
                             </div>
                         </motion.div>
                     </motion.div>

@@ -235,6 +235,20 @@
         "title": "Managed Product Engineering",
         "desc": "Kami terus memantau, memelihara, mengoptimalkan, dan mengembangkan platform Anda setelah rilis.",
         "outcome": "Satu mitra rekayasa yang tetap bertanggung jawab atas sistem Anda."
+      },
+      {
+        "num": "06",
+        "problem": "Identitas visual, konten produk, dan materi kreatif korporat belum tergarap optimal",
+        "tag": "Desain Visual",
+        "title": "Desain Visual & Produksi Kreatif",
+        "desc": "Layanan desain komunikasi visual, fotografi & video komersial, olah warna presisi, serta arahan konten media sosial di bawah ekosistem Sundawa.",
+        "outcome": "Materi visual korporat & produk berstandar tinggi yang siap dipublikasikan.",
+        "externalPartner": {
+          "badge": "Unit Kreatif Sundawa · rgustara.my.id",
+          "domain": "rgustara.my.id",
+          "liveUrl": "https://rgustara.my.id",
+          "ctaLabel": "Lihat Karya Visual"
+        }
       }
     ],
     "stats": [
@@ -858,7 +872,8 @@
       "Otomatisasi & Integrasi Data",
       "Demo Produk Sundawa",
       "Tim Alih Daya IT",
-      "Konsultasi Umum"
+      "Konsultasi Umum",
+      "Desain Visual & Produksi Kreatif"
     ],
     "name": "Nama Lengkap",
     "email": "Email",
@@ -1140,7 +1155,7 @@
     "navTitle": "Layanan Kami",
     "eyebrow": "Layanan Rekayasa Enterprise",
     "title": "Layanan Pengembangan, Modernisasi & Integrasi Sistem",
-    "subtitle": "Lima kapabilitas rekayasa perangkat lunak untuk membenahi hambatan operasional, menghubungkan data ERP, dan membangun sistem baru yang terukur.",
+    "subtitle": "Enam kapabilitas di bawah ekosistem Sundawa: mulai dari rekayasa perangkat lunak enterprise dan integrasi sistem hingga desain visual & produksi kreatif.",
     "viewDetail": "Lihat Detail",
     "backToServices": "Kembali ke Layanan",
     "challenge": "Tantangan",
@@ -1390,6 +1405,49 @@
           ],
           "href": "/portfolio/oetomo-hospital-website"
         }
+      },
+      "visualDesign": {
+        "slug": "desain-visual",
+        "problem": "Identitas visual, materi promosi, dan dokumentasi komersial perusahaan membutuhkan eksekusi profesional",
+        "title": "Desain Visual & Produksi Kreatif",
+        "desc": "Layanan produksi foto komersial, video korporat, desain komunikasi visual, color grading, serta arahan konten media sosial di bawah naungan Sundawa untuk mendukung citra brand dan produk perusahaan Anda.",
+        "outcome": "Aset visual terkurasi dalam multi-format (1:1, 4:5, 9:16, 16:9) yang siap tayang di seluruh kanal.",
+        "details": "Sebagai bagian dari layanan kreatif di bawah Sundawa yang dipimpin oleh produser visual Rady Yusuf Gustara (10+ tahun pengalaman industri), setiap produksi dijalankan terstruktur melalui empat tahap: Pra-Produksi (brief kreatif, moodboard, shot list, & storyboard), Produksi (pengambilan foto & video komersial), Pasca-Produksi (retouching & kalibrasi warna DCI-P3 / Rec.709), hingga Penyerahan Akhir.",
+        "externalService": {
+          "badge": "Layanan Kreatif di Bawah Sundawa · Showcase di rgustara.my.id",
+          "providerName": "Sundawa Creative & Visual Production — Rady Gustara",
+          "domain": "rgustara.my.id",
+          "liveUrl": "https://rgustara.my.id",
+          "ctaLabel": "Lihat Portofolio di rgustara.my.id",
+          "pdfUrl": "https://rgustara.my.id/rady-gustara-portfolio.pdf",
+          "pdfLabel": "Unduh Portofolio PDF",
+          "separationNote": "Layanan Desain Visual & Produksi Kreatif ini berada di bawah ekosistem layanan Sundawa dengan showcase khusus di rgustara.my.id. Anda dapat menelusuri katalog karya interaktif, perbandingan olah warna RAW ke Color Graded, serta rekam jejak produksi visual langsung melalui portal tersebut atau berkonsultasi bersama tim Sundawa.",
+          "clientsLabel": "Rekam Jejak Produksi Visual (17+ Brand & Korporasi Terverifikasi)",
+          "verifiedClients": [
+            "Telkom Indonesia",
+            "PT Garuda Food Indonesia (ACS Aerofood)",
+            "PT Honda Prospect Motor (HPM)",
+            "Astra Adidaya Cipta",
+            "Siliwangi Harley-Davidson Bandung",
+            "Hanasui",
+            "Pindad International Store",
+            "Cosmic Clothes & Durchvolk"
+          ]
+        },
+        "deliverables": [
+          {
+            "title": "Fotografi & Produksi Video Komersial",
+            "desc": "Produksi visual produk, food & beverage, arsitektur/interior, profil korporat, dokumentasi acara, serta lookbook brand dari pra-produksi hingga hasil akhir."
+          },
+          {
+            "title": "Color Grading, Retouching & Desain Grafis",
+            "desc": "Olah foto digital, kalibrasi tone warna presisi (Lightroom, Photoshop, Premiere Pro, DaVinci Resolve), serta desain grafis kebutuhan pemasaran perusahaan."
+          },
+          {
+            "title": "Arahan Konten & Tata Letak Media Sosial",
+            "desc": "Perencanaan konten Instagram, copywriting visual, produksi Reels/Story, dan perancangan feed carousel bersambung beridentitas kuat."
+          }
+        ]
       }
     },
     "deliverablesLabel": "Yang Anda Dapatkan (Contoh Keluaran Nyata)",

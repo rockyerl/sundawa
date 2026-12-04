@@ -30,6 +30,18 @@ interface LocalizedServiceDetail {
         metrics: Array<{ value: string; label: string }>
         href: string
     }
+    externalService?: {
+        badge: string
+        providerName: string
+        domain: string
+        liveUrl: string
+        ctaLabel: string
+        pdfUrl?: string
+        pdfLabel?: string
+        separationNote: string
+        clientsLabel?: string
+        verifiedClients?: string[]
+    }
 }
 
 export async function generateStaticParams() {
@@ -97,6 +109,7 @@ const ID_TO_EN_SERVICES: Record<string, string> = {
     'otomatisasi-ai': 'workflow-automation-ai',
     'integrasi-sistem': 'system-integration',
     'platform-khusus': 'custom-platform',
+    'desain-visual': 'visual-design',
 }
 
 const EN_TO_ID_SERVICES: Record<string, string> = {
@@ -104,6 +117,7 @@ const EN_TO_ID_SERVICES: Record<string, string> = {
     'workflow-automation-ai': 'otomatisasi-ai',
     'system-integration': 'integrasi-sistem',
     'custom-platform': 'platform-khusus',
+    'visual-design': 'desain-visual',
 }
 
 export default async function ServiceDetailRoute({

@@ -109,9 +109,22 @@ export default function PortfolioDetail({ project, translations }: PortfolioDeta
 
             <section className="py-12 md:py-16">
                 <div className="container-main">
-                    <p className="mb-8 text-lg text-cream/75 max-w-[700px] leading-relaxed">
-                        {project.desc}
-                    </p>
+                    <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+                        <p className="text-lg text-cream/75 max-w-[700px] leading-relaxed">
+                            {project.desc}
+                        </p>
+                        {project.live_url && (
+                            <a
+                                href={project.live_url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex min-h-[44px] flex-shrink-0 items-center gap-2 border border-gold/45 bg-gold/10 px-5 py-2.5 text-xs font-extrabold tracking-[0.14em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/20"
+                            >
+                                <span>{project.live_url.replace(/^https?:\/\//, '')}</span>
+                                <ArrowUpRight size={14} aria-hidden="true" />
+                            </a>
+                        )}
+                    </div>
 
                     {/* Detail Sections */}
                     <div className="grid gap-8">
@@ -134,11 +147,14 @@ export default function PortfolioDetail({ project, translations }: PortfolioDeta
                     {/* Consultation CTA Block after Impact */}
                     {(() => {
                         const isDacar = project.slug === 'dacar-by-undp'
-                        const isEoffice = project.slug === 'e-office'
+                        const isModernizationCase =
+                            project.slug === 'e-office' || project.slug === 'rady-gustara'
                         const consultationHref = isDacar
                             ? '/contact?service=integrasi-sistem'
-                            : isEoffice
-                              ? '/contact?service=modernisasi-sistem'
+                            : isModernizationCase
+                              ? locale === 'en'
+                                  ? '/contact?service=system-modernization'
+                                  : '/contact?service=modernisasi-sistem'
                               : '/contact?service=platform-khusus'
 
                         const ctaHeading = isDacar
@@ -147,7 +163,7 @@ export default function PortfolioDetail({ project, translations }: PortfolioDeta
 
                         const ctaButtonLabel = isDacar
                             ? (translations.ctaIntegrationButton || 'Diskusikan Kebutuhan Integrasi Anda')
-                            : isEoffice
+                            : isModernizationCase
                               ? (translations.ctaModernizationButton || 'Diskusikan Modernisasi Sistem Anda')
                               : (translations.ctaDefaultButton || 'Diskusikan Kebutuhan Sistem Anda')
 

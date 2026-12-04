@@ -4,3 +4,4 @@ CLM-002,/portfolio/e-office,E-Office — Integrated Enterprise Administration Pl
 CLM-003,/products/si-geomedik,SI-GEOMEDIK — Anonymized Defense Geospatial & Healthcare System (NDA),src/features/products/data.ts,NDA_ANONYMIZED,Legal/Delivery,2026-12-04,VERIFIED_ANONYMIZED
 CLM-004,/products/laku-pandai,LAKUPANDAI by Sundawa — Enterprise Banking Capability Showcase (Demo),src/features/products/data.ts,INTERNAL_SHOWCASE,Product Lead,2026-12-04,VERIFIED_LABELED
 CLM-005,/trust-center,"SSDLC aligned with ISO/IEC 27001, OWASP ASVS, and COBIT 2019 (alignment only, not certification)",messages/en.json & /disclaimer,PUBLIC_POLICY,Security/Legal,2026-12-04,VERIFIED_BOUNDED
+CLM-006,/services/desain-visual,Rady Gustara (rgustara.my.id) — Independent Visual Design & Creative Production Studio,messages/id.json & https://rgustara.my.id,INDEPENDENT_PARTNER_LINK,Creative Partner,2026-12-04,VERIFIED_LIVE

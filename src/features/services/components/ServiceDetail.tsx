@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect } from 'react'
-import { ArrowLeft, ArrowRight, PackageCheck } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, PackageCheck } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
 import { trackServiceView } from '@/lib/analytics'
@@ -44,6 +44,19 @@ export interface ServiceDiscoverySession {
     cta: string
 }
 
+export interface ServiceExternalPartner {
+    badge: string
+    providerName: string
+    domain: string
+    liveUrl: string
+    ctaLabel: string
+    pdfUrl?: string
+    pdfLabel?: string
+    separationNote: string
+    clientsLabel?: string
+    verifiedClients?: string[]
+}
+
 export interface ServiceDetailProps {
     service: {
         slug: string
@@ -55,6 +68,7 @@ export interface ServiceDetailProps {
         deliverables?: ServiceDeliverable[]
         discoverySession?: ServiceDiscoverySession
         caseStudy?: ServiceCaseStudy
+        externalService?: ServiceExternalPartner
     }
     translations: {
         navBack: string
@@ -104,9 +118,16 @@ export default function ServiceDetail({ service, translations }: ServiceDetailPr
                 <div className="container-main">
                     {/* Header */}
                     <div className="mb-12">
-                        <p className="mb-4 text-[0.72rem] font-bold tracking-[0.2em] text-sky uppercase">
-                            {service.problem}
-                        </p>
+                        <div className="mb-4 flex flex-wrap items-center gap-2.5">
+                            <p className="text-[0.72rem] font-bold tracking-[0.2em] text-sky uppercase">
+                                {service.problem}
+                            </p>
+                            {service.externalService && (
+                                <span className="border border-sky/40 bg-sky/10 px-2.5 py-0.5 text-[0.62rem] font-extrabold tracking-[0.18em] text-sky uppercase">
+                                    {service.externalService.badge}
+                                </span>
+                            )}
+                        </div>
                         <h1 className="font-black text-[clamp(1.8rem,3vw,2.5rem)] text-cream leading-tight mb-4">
                             {service.title}
                         </h1>
@@ -114,6 +135,71 @@ export default function ServiceDetail({ service, translations }: ServiceDetailPr
                             {service.desc}
                         </p>
                     </div>
+
+                    {/* Independent External Studio Banner (Separated from Sundawa Software Engineering) */}
+                    {service.externalService && (
+                        <div className="mb-12 rounded-lg border border-sky/35 bg-[#0B192B] p-6 sm:p-8">
+                            <div className="mb-4 flex flex-wrap items-start justify-between gap-4 border-b border-sky/15 pb-4">
+                                <div>
+                                    <span className="mb-1 block text-[0.65rem] font-extrabold tracking-[0.2em] text-sky uppercase">
+                                        {service.externalService.badge}
+                                    </span>
+                                    <h2 className="text-xl font-black text-cream sm:text-2xl">
+                                        {service.externalService.providerName}
+                                    </h2>
+                                    <p className="mt-0.5 text-xs font-semibold tracking-wider text-gold">
+                                        {service.externalService.domain}
+                                    </p>
+                                </div>
+
+                                <div className="flex flex-wrap items-center gap-2.5">
+                                    <a
+                                        href={service.externalService.liveUrl}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex min-h-[44px] items-center gap-2 bg-gold px-5 py-2.5 text-xs font-extrabold tracking-[0.14em] text-navy uppercase no-underline transition-colors hover:bg-[#e5d68a]"
+                                    >
+                                        <span>{service.externalService.ctaLabel}</span>
+                                        <ArrowUpRight size={14} aria-hidden="true" />
+                                    </a>
+                                    {service.externalService.pdfUrl && service.externalService.pdfLabel && (
+                                        <a
+                                            href={service.externalService.pdfUrl}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex min-h-[44px] items-center gap-2 border border-gold/35 px-4 py-2.5 text-xs font-bold tracking-[0.14em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/10"
+                                        >
+                                            <span>{service.externalService.pdfLabel}</span>
+                                            <ArrowUpRight size={13} aria-hidden="true" />
+                                        </a>
+                                    )}
+                                </div>
+                            </div>
+
+                            <p className="text-sm leading-relaxed text-cream/85">
+                                {service.externalService.separationNote}
+                            </p>
+
+                            {service.externalService.verifiedClients &&
+                                service.externalService.verifiedClients.length > 0 && (
+                                    <div className="mt-5 border-t border-sky/15 pt-4">
+                                        <div className="mb-2.5 text-[0.65rem] font-extrabold tracking-[0.18em] text-gold uppercase">
+                                            {service.externalService.clientsLabel}
+                                        </div>
+                                        <div className="flex flex-wrap gap-2">
+                                            {service.externalService.verifiedClients.map((c) => (
+                                                <span
+                                                    key={c}
+                                                    className="border border-gold/20 bg-navy/80 px-3 py-1 text-[0.7rem] font-semibold text-cream/85"
+                                                >
+                                                    {c}
+                                                </span>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
+                        </div>
+                    )}
 
                     {/* Detail Sections */}
                     <div className="grid gap-8 mb-12">
@@ -277,19 +363,44 @@ export default function ServiceDetail({ service, translations }: ServiceDetailPr
 
                     {/* CTA */}
                     <div className="mb-12 border border-gold/20 bg-gold/[0.03] p-6 sm:p-8 text-center rounded-lg">
-                        <h3 className="mb-3 text-xl font-bold text-cream">
-                            {t('ctaContact')}
-                        </h3>
+                        <h2 className="mb-3 text-xl font-bold text-cream">
+                            {service.externalService
+                                ? service.externalService.providerName
+                                : t('ctaContact')}
+                        </h2>
                         <p className="text-sm text-cream/75 max-w-lg mx-auto mb-6">
-                            {service.desc}
+                            {service.externalService
+                                ? service.externalService.separationNote
+                                : service.desc}
                         </p>
-                        <Link
-                            href={`/contact?service=${encodeURIComponent(service.slug)}`}
-                            className="inline-flex items-center gap-2 bg-gold px-7 py-3.5 text-xs font-black tracking-[0.16em] text-navy uppercase no-underline transition-shadow hover:shadow-[0_0_24px_rgba(219,201,119,0.4)]"
-                        >
-                            <span>{translations.ctaProjectEstimate || t('ctaContact')}</span>
-                            <ArrowRight size={14} aria-hidden="true" />
-                        </Link>
+                        {service.externalService ? (
+                            <div className="flex flex-wrap items-center justify-center gap-3">
+                                <a
+                                    href={service.externalService.liveUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex min-h-[48px] items-center gap-2 bg-gold px-7 py-3.5 text-xs font-black tracking-[0.16em] text-navy uppercase no-underline transition-shadow hover:shadow-[0_0_24px_rgba(219,201,119,0.4)]"
+                                >
+                                    <span>{service.externalService.ctaLabel}</span>
+                                    <ArrowUpRight size={14} aria-hidden="true" />
+                                </a>
+                                <Link
+                                    href={`/contact?service=${encodeURIComponent(service.slug)}`}
+                                    className="inline-flex min-h-[48px] items-center gap-2 border border-gold/40 px-6 py-3.5 text-xs font-bold tracking-[0.15em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/10"
+                                >
+                                    <span>{translations.ctaProjectEstimate || t('ctaContact')}</span>
+                                    <ArrowRight size={14} aria-hidden="true" />
+                                </Link>
+                            </div>
+                        ) : (
+                            <Link
+                                href={`/contact?service=${encodeURIComponent(service.slug)}`}
+                                className="inline-flex items-center gap-2 bg-gold px-7 py-3.5 text-xs font-black tracking-[0.16em] text-navy uppercase no-underline transition-shadow hover:shadow-[0_0_24px_rgba(219,201,119,0.4)]"
+                            >
+                                <span>{translations.ctaProjectEstimate || t('ctaContact')}</span>
+                                <ArrowRight size={14} aria-hidden="true" />
+                            </Link>
+                        )}
                     </div>
 
                     {/* Back Link */}

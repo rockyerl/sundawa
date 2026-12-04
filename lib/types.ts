@@ -31,6 +31,7 @@ export interface PortfolioProject {
     role: string
     impact: string
     main_image_url?: string
+    live_url?: string
     created_at?: string
     updated_at?: string
 }

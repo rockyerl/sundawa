@@ -235,6 +235,20 @@
         "title": "Managed Product Engineering",
         "desc": "Keep your platform monitored, maintained, optimized, and continuously improved after launch.",
         "outcome": "One engineering partner that stays accountable for the system."
+      },
+      {
+        "num": "06",
+        "problem": "Brand identity, product visuals, and corporate creative assets lack consistency",
+        "tag": "Visual Design",
+        "title": "Visual Design & Creative Production",
+        "desc": "Visual communication design, commercial photo and video production, precision color grading, and social media art direction under the Sundawa ecosystem.",
+        "outcome": "Publication-ready corporate, product, and campaign visuals.",
+        "externalPartner": {
+          "badge": "Sundawa Creative Unit · rgustara.my.id",
+          "domain": "rgustara.my.id",
+          "liveUrl": "https://rgustara.my.id",
+          "ctaLabel": "View Visual Showcase"
+        }
       }
     ],
     "stats": [
@@ -858,7 +872,8 @@
       "Automation & Data Integration",
       "Sundawa Product Demo",
       "IT Team Outsourcing",
-      "General Inquiry"
+      "General Inquiry",
+      "Visual Design & Creative Production"
     ],
     "name": "Full Name",
     "email": "Email",
@@ -1140,7 +1155,7 @@
     "navTitle": "Our Services",
     "eyebrow": "Enterprise IT Services",
     "title": "Software Engineering, Modernization & System Integration",
-    "subtitle": "Five core engineering capabilities designed to resolve operational bottlenecks, connect enterprise data, and build dependable business systems.",
+    "subtitle": "Six capabilities under the Sundawa ecosystem: spanning enterprise software engineering and system integration through visual design and creative production.",
     "viewDetail": "View Details",
     "backToServices": "Back to Services",
     "challenge": "Challenge",
@@ -1390,6 +1405,49 @@
           ],
           "href": "/portfolio/oetomo-hospital-website"
         }
+      },
+      "visualDesign": {
+        "slug": "visual-design",
+        "problem": "Corporate brand identity, product campaigns, and commercial visuals need cohesive execution",
+        "title": "Visual Design & Creative Production",
+        "desc": "Commercial photography, corporate video production, visual communication design, precision color grading, and social media art direction under Sundawa to strengthen your product and brand presence.",
+        "outcome": "Curated, publication-ready visual assets formatted across 1:1, 4:5, 9:16, and 16:9.",
+        "details": "Delivered under the Sundawa creative practice and led by visual producer Rady Yusuf Gustara (10+ years of industry experience), every project follows four structured stages: Pre-Production (creative brief, moodboard, shot list, and storyboard), Production (commercial photo and video capture), Post-Production (retouching and DCI-P3 / Rec.709 color grading), and Final Delivery.",
+        "externalService": {
+          "badge": "Creative Service Under Sundawa · Showcase at rgustara.my.id",
+          "providerName": "Sundawa Creative & Visual Production — Rady Gustara",
+          "domain": "rgustara.my.id",
+          "liveUrl": "https://rgustara.my.id",
+          "ctaLabel": "Explore Showcase on rgustara.my.id",
+          "pdfUrl": "https://rgustara.my.id/rady-gustara-portfolio.pdf",
+          "pdfLabel": "Download Portfolio PDF",
+          "separationNote": "Visual Design & Creative Production operates as a specialized creative practice under Sundawa, with its dedicated interactive showcase hosted at rgustara.my.id. Explore interactive RAW-to-Graded comparisons and curated visual works there, or discuss bundled software and visual needs directly with Sundawa.",
+          "clientsLabel": "Visual Production Track Record (17+ Verified Corporate & Brand Clients)",
+          "verifiedClients": [
+            "Telkom Indonesia",
+            "PT Garuda Food Indonesia (ACS Aerofood)",
+            "PT Honda Prospect Motor (HPM)",
+            "Astra Adidaya Cipta",
+            "Siliwangi Harley-Davidson Bandung",
+            "Hanasui",
+            "Pindad International Store",
+            "Cosmic Clothes & Durchvolk"
+          ]
+        },
+        "deliverables": [
+          {
+            "title": "Commercial Photography & Video Production",
+            "desc": "Product visuals, food & beverage, architectural/interior shoots, corporate profiles, event documentation, and brand lookbooks from pre-production to final cut."
+          },
+          {
+            "title": "Precision Color Grading, Retouching & Graphic Design",
+            "desc": "Digital photo compositing, calibrated color grading (Lightroom, Photoshop, Premiere Pro, DaVinci Resolve), and corporate marketing design."
+          },
+          {
+            "title": "Social Media Direction & Continuous Feed Layouts",
+            "desc": "Instagram content planning, visual hooks, Reels/Story production, and continuous multi-slide carousel art direction."
+          }
+        ]
       }
     },
     "deliverablesLabel": "What You Receive (Tangible Deliverables)",

@@ -38,6 +38,8 @@ const SERVICE_TO_TOPIC_INDEX: Record<string, number> = {
     'platform-khusus': 0,
     'custom-platform': 0,
     'managed-engineering': 0,
+    'desain-visual': 5,
+    'visual-design': 5,
     outsource: 4,
 }
 

@@ -24,6 +24,13 @@ export default function ServicesPage() {
             desc: string
             outcome: string
             details: string
+            externalService?: {
+                badge: string
+                providerName: string
+                domain: string
+                liveUrl: string
+                ctaLabel: string
+            }
         }
     >
     const serviceList = Object.values(services)
@@ -98,9 +105,16 @@ export default function ServicesPage() {
                                 >
                                     <div className="mb-4 flex items-start justify-between gap-4">
                                         <div>
-                                            <p className="mb-2 text-[0.65rem] font-bold tracking-[0.15em] text-sky uppercase">
-                                                {service.problem}
-                                            </p>
+                                            <div className="mb-2 flex flex-wrap items-center gap-2">
+                                                <p className="text-[0.65rem] font-bold tracking-[0.15em] text-sky uppercase">
+                                                    {service.problem}
+                                                </p>
+                                                {service.externalService && (
+                                                    <span className="border border-sky/35 bg-sky/10 px-2 py-0.5 text-[0.6rem] font-extrabold tracking-wider text-sky uppercase">
+                                                        {service.externalService.badge}
+                                                    </span>
+                                                )}
+                                            </div>
                                             <h2 className="text-xl leading-snug font-bold text-cream">
                                                 {service.title}
                                             </h2>

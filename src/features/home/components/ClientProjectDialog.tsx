@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image'
-import { Lock, X } from 'lucide-react'
+import { ArrowUpRight, Lock, X } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { motion } from 'framer-motion'
 import type { PortfolioProject } from '@/lib/types'
@@ -216,13 +216,24 @@ export default function ClientProjectDialog({ client, details, confidentialLabel
                     ))}
                 </div>
                 <div
-                    className="pt-4 text-[0.6rem] font-black tracking-[0.15em]"
+                    className="pt-4 flex items-center justify-between gap-3 flex-wrap text-[0.6rem] font-black tracking-[0.15em]"
                     style={{
                         borderTop: '1px solid rgba(248,248,248,0.05)',
                         color: 'rgba(248,248,248,0.25)',
                     }}
                 >
-                    {client.num}
+                    <span>{client.num}</span>
+                    {client.live_url && (
+                        <a
+                            href={client.live_url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 border border-gold/40 bg-gold/10 px-3 py-1.5 text-[0.62rem] font-extrabold tracking-[0.14em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/20"
+                        >
+                            <span>{client.live_url.replace(/^https?:\/\//, '')}</span>
+                            <ArrowUpRight size={12} aria-hidden="true" />
+                        </a>
+                    )}
                 </div>
             </motion.div>
         </motion.div>
