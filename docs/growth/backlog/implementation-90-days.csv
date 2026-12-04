@@ -1,0 +1,22 @@
+﻿id,standard,phase_days,priority,task,owner_role_candidate,dependencies,acceptance,status
+B-001,ALL,1–30,P0,"Inventory source code, routes EN/ID, existing tools and ownership",Engineering,Access,Inventory signed; no assumed route,IN_REVIEW
+B-002,SDG-01,1–30,P0,Export 90-day GSC and keyword/URL baseline,SEO,GSC access,"Date, locale, query, URL and data gaps recorded",OPEN
+B-003,SDG-09,1–30,P0,Audit GA4/GTM/consent and CRM baseline,Analytics,Access,"Event inventory, PII and consent tests documented",OPEN
+B-004,SDG-06,1–30,P0,Crawl sitemap/robots/canonical/hreflang and rendered pages,Engineering,B-001,Crawl report and defect register,OPEN
+B-005,SDG-04,1–30,P0,"Test consultation, demo and partner forms on staging",QA/Sales,Staging + CRM test,AC-04-01 and AC-04-02,OPEN
+B-006,SDG-03,1–30,P0,Capture responsive visual baseline and inventory design tokens,Design,B-001,Token inventory; baseline screenshots approved,OPEN
+B-007,SDG-02,1–30,P0,Inventory material claims and publication rights,Content,Owner evidence,AC-02-01,OPEN
+B-008,SDG-10,1–30,P0,"Agree qualification, CRM stages and attribution",Sales/Finance,B-003,KPI dictionary approved; CRM source of truth,OPEN
+B-009,SDG-07,1–30,P0,"Audit keyboard, screen reader and axe on critical paths",QA,B-001,Coverage and findings logged,OPEN
+B-010,SDG-11,1–30,P0,Configure PR gates and evidence storage on current stack,DevOps,"B-001,B-004,B-006",Gate statuses and rollback documented,OPEN
+B-011,SDG-01,31–60,P1,Validate keyword mapping and optimize commercial titles/internal links,SEO,"B-002,B-004",AC-01-01 through AC-01-03,OPEN
+B-012,SDG-03,31–60,P1,Unify tokens and component states without redesign,Design/Frontend,B-006,AC-03-01 through AC-03-03,OPEN
+B-013,SDG-04,31–60,P1,Implement approved form and CTA improvements,Frontend/Sales,"B-005,B-008",AC-04-01 through AC-04-03,OPEN
+B-014,SDG-02,31–60,P1,Rewrite priority pages and publish reviewed content clusters,Content,"B-007,B-011",AC-02-01 and AC-02-02,OPEN
+B-015,SDG-06,31–60,P1,Fix technical findings and performance regressions,Engineering,B-004,AC-06-01 through AC-06-03,OPEN
+B-016,SDG-07,31–60,P1,Remediate accessibility findings,Frontend/QA,B-009,AC-07-01 and AC-07-02,OPEN
+B-017,SDG-09,31–60,P1,Implement and validate event contract and CRM handoff,Analytics,"B-003,B-008",AC-09-01 and AC-09-02,OPEN
+B-018,SDG-08,31–60,P1,"Audit entities, evidence and AI search discoverability",SEO/Content,"B-007,B-011",AC-08-01 and AC-08-02,OPEN
+B-019,SDG-05,61–90,P1,Assess sample feasibility; pre-register EXP-001 or usability study,Growth,"B-017,B-008",Protocol approved; no live test if underpowered,OPEN
+B-020,SDG-10,61–90,P1,Reconcile funnel dashboard and Finance totals,Sales/Finance,B-017,AC-10-01 and AC-10-02,OPEN
+B-021,SDG-12,61–90,P1,"Review 90-day impact, decisions and next-quarter backlog",Growth,B-020,AC-12-01 and AC-12-02,OPEN

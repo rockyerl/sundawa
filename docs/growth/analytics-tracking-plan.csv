@@ -1,0 +1,16 @@
+﻿event,trigger,allowed_parameters_candidate,class,validation_status
+service_view,Rendered service page,"page_group,locale",interaction,NOT_RUN
+case_study_view,Rendered case study,"case_slug,locale",interaction,NOT_RUN
+cta_click,Actual CTA click,"cta_id,page_group,locale",interaction,NOT_RUN
+whatsapp_click,WhatsApp link click,"cta_id,page_group",interaction,NOT_RUN
+assessment_start,First meaningful input,"tool_id,locale",interaction,NOT_RUN
+assessment_complete,Valid result displayed,"tool_id,locale",interaction,NOT_RUN
+calculator_complete,Valid result displayed,"tool_id,locale",interaction,NOT_RUN
+consultation_start,First meaningful form input,"form_id,locale",interaction,NOT_RUN
+generate_lead,Durable valid consultation received,"form_id,locale,lead_category",key event candidate,NOT_RUN
+partner_application,Durable partner application received,"form_id,locale",separate key event,NOT_RUN
+qualify_lead,CRM confirms qualified transition,lead_category,CRM outcome,NOT_RUN
+working_lead,CRM confirms working transition,lead_category,CRM outcome,NOT_RUN
+close_convert_lead,CRM won transition,lead_category,CRM outcome,NOT_RUN
+close_unconvert_lead,CRM lost transition,"lead_category,reason_code",CRM outcome,NOT_RUN
+experiment_exposure,Assigned variant actually rendered,"experiment_id,variant_id",experiment,NOT_RUN

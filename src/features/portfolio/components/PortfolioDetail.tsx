@@ -1,8 +1,11 @@
 "use client"
 
+import { useEffect } from 'react'
 import Image from 'next/image'
 import { ArrowLeft, ArrowUpRight, Lock } from 'lucide-react'
+import { useLocale } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
+import { trackCaseStudyView } from '@/lib/analytics'
 import { SITE_URL } from '@/lib/Seo'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
 import type { PortfolioProject } from '../types'
@@ -29,6 +32,12 @@ export interface PortfolioDetailProps {
 }
 
 export default function PortfolioDetail({ project, translations }: PortfolioDetailProps) {
+    const locale = useLocale()
+
+    useEffect(() => {
+        trackCaseStudyView({ caseSlug: project.slug, locale })
+    }, [project.slug, locale])
+
     const sections = [
         { label: translations.challenge, content: project.challenge },
         { label: translations.architecture, content: project.architecture },

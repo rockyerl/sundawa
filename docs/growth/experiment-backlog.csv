@@ -1,0 +1,11 @@
+﻿id,test,primary_metric_candidate,status,dependency
+EXP-001,Homepage problem vs service headline,Qualified lead rate,NOT_READY,"Baseline, tracking, sample feasibility, approval"
+EXP-002,Discuss Your System vs Discuss Your Project,Consultation conversion,NOT_READY,"Baseline, tracking, sample feasibility, approval"
+EXP-003,Short vs staged form,Qualified submissions per eligible user,NOT_READY,"Baseline, tracking, sample feasibility, approval"
+EXP-004,Case study order,Consultation conversion,NOT_READY,"Baseline, tracking, sample feasibility, approval"
+EXP-005,Consultation vs assessment CTA on service page,Qualified lead rate,NOT_READY,"Baseline, tracking, sample feasibility, approval"
+EXP-006,Product screenshot vs illustration,Demo request rate,NOT_READY,"Baseline, tracking, sample feasibility, approval"
+EXP-007,Mobile sticky CTA vs no sticky CTA,Qualified lead rate,NOT_READY,"Baseline, tracking, sample feasibility, approval"
+EXP-008,Trust evidence placement,Consultation conversion,NOT_READY,"Baseline, tracking, sample feasibility, approval"
+EXP-009,Calculator ungated vs email report,Qualified lead rate,NOT_READY,"Baseline, tracking, sample feasibility, approval"
+EXP-010,Partner CTA placement,Qualified partner application rate,NOT_READY,"Baseline, tracking, sample feasibility, approval"

@@ -1,7 +1,10 @@
 'use client'
 
+import { useEffect } from 'react'
 import { ArrowLeft, ArrowRight, ExternalLink, Lock, ShieldCheck } from 'lucide-react'
+import { useLocale } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
+import { trackCaseStudyView } from '@/lib/analytics'
 import { SITE_URL } from '@/lib/Seo'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
 import type { ProductUiTranslations, SundawaProduct } from '../types'
@@ -19,6 +22,12 @@ export default function ProductDetail({
     nextProduct,
     translations,
 }: ProductDetailProps) {
+    const locale = useLocale()
+
+    useEffect(() => {
+        trackCaseStudyView({ caseSlug: product.slug, locale })
+    }, [product.slug, locale])
+
     const labels = translations.caseStudySection.labels
     const pillars = [
         { key: 'challenge', label: labels.challenge, text: product.caseStudy.challenge },

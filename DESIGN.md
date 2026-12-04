@@ -32,12 +32,12 @@ Sesuai aturan `antislop.md`, nilai dial default untuk seluruh antarmuka Sundawa 
 
 Sundawa menggunakan palet gelap arsitektural (*dark architectural palette*):
 
-### Warna Utama
-- **Void Dark Navy (Background Dasar)**: `#020C1B` (latar terdalam) dan `#0A192F` (permukaan utama).
-- **Elevated Navy Surface**: `#0E1E30` dan `rgba(29, 52, 81, 0.4)` untuk kontainer kartu dan panel.
-- **Antique Brass / Sundawa Gold (Aksen Primer)**: `#DBC977` (aksen emas utama), `#FFD700` (highlight), `#F59E0B` (amber).
-- **Off-white Cream (Teks Primer)**: `#F8F8F8` (kontras tinggi di atas navy gelap).
-- **Engineering Sky Blue (Indikator Teknis)**: `#38BDF8` / `#00F0FF` (digunakan secara eksklusif untuk status sistem, telemetri, dan tag protokol teknis).
+### Warna Utama (Selaras `app/globals.css` & `docs/brand/design-system.md`)
+- **Primary Navy Surface (`--color-navy`)**: `#0E1E30` (latar dan permukaan utama pada `@theme` CSS) dengan gradasi terdalam `#020C1B` / `#0A192F` untuk kontras berlapis.
+- **Elevated Dark Slate (`--color-dark-slate`)**: `#1D3451` dan `rgba(29, 52, 81, 0.4)` untuk kontainer kartu, panel, dan state hover.
+- **Brand Blue & Sky (`--color-brand-blue`, `--color-sky`)**: `#0056AA` (biru korporat) dan `#2D7DD2` / `#38BDF8` (indikator teknis, telemetri, dan tag protokol).
+- **Antique Brass / Sundawa Gold (`--color-gold`, `--color-bronze`)**: `#DBC977` (aksen emas utama), `#A66A2C` (bronze sekunder), `#FFD700` / `#F59E0B` (highlight status).
+- **Off-white Cream (`--color-cream`)**: `#F8F8F8` dan `#FFFFFF` (kontras tinggi di atas navy gelap).
 
 ### Aturan Kontras (WCAG AA Compliance)
 - Teks paragraf umum wajib memiliki kontras minimal **4.5:1** terhadap latar belakang (`#F8F8F8` dengan opacity minimal 70% atau kelas `text-cream/75+`).

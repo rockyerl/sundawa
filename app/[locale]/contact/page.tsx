@@ -1,4 +1,3 @@
-import { Suspense } from 'react'
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { ContactPage } from '@/src/features/contact'
@@ -15,10 +14,8 @@ export default async function ContactRoute({ params }: { params: Promise<{ local
     setRequestLocale(locale)
     return (
         <>
-            <BreadcrumbJsonLd breadcrumbs={[{ name: 'Contact', url: `/${locale}/contact` }]}/>
-            <Suspense fallback={null}>
-                <ContactPage />
-            </Suspense>
+            <BreadcrumbJsonLd breadcrumbs={[{ name: 'Contact', url: `/${locale}/contact` }]} />
+            <ContactPage />
         </>
     )
 }

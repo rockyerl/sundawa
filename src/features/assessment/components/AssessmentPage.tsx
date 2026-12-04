@@ -1,11 +1,17 @@
 'use client'
 
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { AlertCircle, ArrowUpRight, CheckCircle2, ClipboardCheck, Printer, RotateCcw, Send } from 'lucide-react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
 import { buildWhatsAppUrl } from '@/lib/contact'
-import { trackLeadConversion, trackWhatsAppClick } from '@/lib/analytics'
+import {
+    trackAssessmentComplete,
+    trackAssessmentStart,
+    trackLeadConversion,
+    trackWhatsAppClick,
+} from '@/lib/analytics'
+import { captureSessionAttribution, getLeadAttributionSnapshot } from '@/lib/attribution'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
 import {
     ASSESSMENT_QUESTIONS,
@@ -21,8 +27,14 @@ interface QuestionCopy {
 
 export default function AssessmentPage() {
     const t = useTranslations('assessmentPage')
+    const locale = useLocale()
     const [answers, setAnswers] = useState<Record<string, number>>({})
     const [showResults, setShowResults] = useState(false)
+    const hasTrackedStartRef = useRef(false)
+
+    useEffect(() => {
+        captureSessionAttribution()
+    }, [])
 
     // Lead capture state
     const [name, setName] = useState('')
@@ -62,6 +74,10 @@ export default function AssessmentPage() {
                     : 'text-emerald-300 border-emerald-400/40 bg-emerald-500/10'
 
     const handleSelect = (questionId: string, score: number) => {
+        if (!hasTrackedStartRef.current) {
+            hasTrackedStartRef.current = true
+            trackAssessmentStart({ toolId: 'system_health_assessment', locale })
+        }
         setAnswers((prev) => ({ ...prev, [questionId]: score }))
     }
 
@@ -70,6 +86,7 @@ export default function AssessmentPage() {
         setShowResults(false)
         setSubmitted(false)
         setSubmitError(null)
+        hasTrackedStartRef.current = false
     }
 
     const handleLeadSubmit = async (event: React.FormEvent) => {
@@ -105,6 +122,8 @@ export default function AssessmentPage() {
                     topic: `${t('navTitle')} (${result.percentage}/100 - ${tierLabel})`,
                     message: summary,
                     sourceUrl: typeof window !== 'undefined' ? window.location.pathname : '/assessment',
+                    leadCategory: 'assessment',
+                    attribution: getLeadAttributionSnapshot(),
                     hp: honeypot,
                     marketingConsent,
                 }),
@@ -120,6 +139,9 @@ export default function AssessmentPage() {
                 service: result.recommendedServiceKey,
                 sourceUrl: typeof window !== 'undefined' ? window.location.pathname : '/assessment',
                 company: company.trim() || undefined,
+                formId: 'assessment_lead_form',
+                locale,
+                leadCategory: 'assessment',
             })
             setSubmitted(true)
         } catch (err) {
@@ -249,6 +271,10 @@ export default function AssessmentPage() {
                                     type="button"
                                     disabled={!isComplete}
                                     onClick={() => {
+                                        trackAssessmentComplete({
+                                            toolId: 'system_health_assessment',
+                                            locale,
+                                        })
                                         setShowResults(true)
                                         window.scrollTo({ top: 0, behavior: 'smooth' })
                                     }}

@@ -1,0 +1,11 @@
+keyword_id,keyword_en,page_group_candidate,actual_url_id,actual_url_en,intent,volume,source_period,status
+Jasa modernisasi sistem legacy,Legacy system modernization services,Modernization,/id/services/modernisasi-sistem,/en/services/system-modernization,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE
+Jasa integrasi ERP,ERP integration services,Integration,/id/services/integrasi-sistem,/en/services/system-integration,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE
+Jasa pengembangan software enterprise,Enterprise software development company,Homepage/services,/id,/en,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE
+Vendor aplikasi perusahaan,Custom business software development,Custom engineering,/id/services/platform-khusus,/en/services/custom-platform,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE
+Jasa integrasi sistem perusahaan,Enterprise system integration services,Integration,/id/services/integrasi-sistem,/en/services/system-integration,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE
+Jasa otomasi proses bisnis,Business process automation services,Automation,/id/services/otomatisasi-ai,/en/services/workflow-automation-ai,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE
+Jasa IT outsourcing perusahaan,Dedicated software development team,Managed engineering,/id/outsource,/en/outsource,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE
+Jasa maintenance aplikasi perusahaan,Managed software engineering services,Managed engineering,/id/services/managed-engineering,/en/services/managed-engineering,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE
+Pengembangan software on-premise,On-premise software development,Solutions,/id/trust-center,/en/trust-center,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE
+Mitra pengembangan software,Software development partner Indonesia,Partners,/id/partners,/en/partners,Commercial/transactional,UNKNOWN,GSC_PENDING,CANDIDATE

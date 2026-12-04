@@ -13,6 +13,7 @@ import { getTranslations } from 'next-intl/server'
 import { Link } from '@/src/i18n/navigation'
 import { buildMailtoUrl, buildWhatsAppUrl } from '@/lib/contact'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
+import PrintBriefButton from './PrintBriefButton'
 
 interface PartnerModelItem {
     key: 'referral' | 'business_development' | 'sales' | 'strategic'
@@ -47,6 +48,7 @@ export default async function BusinessPartnerPage() {
     const solutions = t.raw('solutions.items') as SolutionItem[]
     const industries = t.raw('solutions.industries') as string[]
     const steps = t.raw('howItWorks.steps') as ProcessStepItem[]
+    const commercialHighlights = t.raw('commercial.highlights') as string[]
     const supportBenefits = t.raw('governance.benefits') as string[]
     const faqs = t.raw('faq.items') as FaqItem[]
 
@@ -89,19 +91,25 @@ export default async function BusinessPartnerPage() {
                             </p>
 
                             <div className="flex flex-wrap gap-3">
+                                <Link
+                                    href="/partners/apply"
+                                    className="inline-flex min-h-[48px] items-center gap-2 bg-gold px-6 py-3.5 text-xs font-extrabold tracking-[0.16em] text-navy uppercase no-underline transition-colors hover:bg-[#e5d68a]"
+                                >
+                                    <span>{t('hero.primaryCta')}</span>
+                                    <ArrowUpRight size={14} aria-hidden="true" />
+                                </Link>
                                 <a
                                     href={buildWhatsAppUrl(t('hero.whatsappMessage'))}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex min-h-[48px] items-center gap-2 bg-gold px-6 py-3.5 text-xs font-extrabold tracking-[0.16em] text-navy uppercase no-underline transition-colors hover:bg-[#e5d68a]"
+                                    className="inline-flex min-h-[48px] items-center gap-2 border border-gold/35 bg-gold/[0.05] px-6 py-3.5 text-xs font-bold tracking-[0.16em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/15"
                                 >
                                     <MessageSquare size={15} aria-hidden="true" />
-                                    <span>{t('hero.primaryCta')}</span>
-                                    <ArrowUpRight size={14} aria-hidden="true" />
+                                    <span>{t('hero.whatsappCta')}</span>
                                 </a>
                                 <a
                                     href="#partnership-models"
-                                    className="inline-flex min-h-[48px] items-center gap-2 border border-gold/35 bg-gold/[0.05] px-6 py-3.5 text-xs font-bold tracking-[0.16em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/15"
+                                    className="inline-flex min-h-[48px] items-center gap-2 border border-cream/25 px-5 py-3.5 text-xs font-bold tracking-[0.16em] text-cream/85 uppercase no-underline transition-colors hover:border-gold/50 hover:text-gold"
                                 >
                                     <span>{t('hero.secondaryCta')}</span>
                                 </a>
@@ -164,16 +172,13 @@ export default async function BusinessPartnerPage() {
                                         </p>
                                     </div>
 
-                                    <a
-                                        href={buildWhatsAppUrl(model.whatsappMsg)}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
+                                    <Link
+                                        href={`/partners/apply?type=${model.key}`}
                                         className="inline-flex min-h-[44px] w-fit items-center gap-2 border border-gold/35 bg-gold/[0.06] px-5 py-2.5 text-xs font-bold tracking-[0.14em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/15"
                                     >
-                                        <MessageSquare size={14} aria-hidden="true" />
                                         <span>{t('models.cardCta')}</span>
                                         <ArrowUpRight size={13} aria-hidden="true" />
-                                    </a>
+                                    </Link>
                                 </article>
                             )
                         })}
@@ -258,9 +263,24 @@ export default async function BusinessPartnerPage() {
                             <h2 className="mb-4 text-2xl font-black text-cream">
                                 {t('commercial.heading')}
                             </h2>
-                            <p className="text-sm leading-relaxed font-light text-cream/85">
+                            <p className="mb-5 text-sm leading-relaxed font-light text-cream/85">
                                 {t('commercial.body')}
                             </p>
+                            <ul className="space-y-2 border-t border-gold/15 pt-4">
+                                {commercialHighlights.map((highlight) => (
+                                    <li
+                                        key={highlight}
+                                        className="flex items-start gap-2.5 text-xs leading-relaxed text-cream/90 sm:text-sm"
+                                    >
+                                        <CheckCircle2
+                                            size={15}
+                                            className="mt-0.5 flex-shrink-0 text-gold"
+                                            aria-hidden="true"
+                                        />
+                                        <span>{highlight}</span>
+                                    </li>
+                                ))}
+                            </ul>
                         </article>
                     </div>
                 </div>
@@ -407,23 +427,30 @@ export default async function BusinessPartnerPage() {
                                 </p>
                             </div>
                             <div className="flex flex-wrap gap-3">
+                                <Link
+                                    href="/partners/apply"
+                                    className="inline-flex min-h-[48px] items-center gap-2 bg-gold px-6 py-3 text-xs font-extrabold tracking-[0.16em] text-navy uppercase no-underline transition-colors hover:bg-[#e5d68a]"
+                                >
+                                    <span>{t('finalCta.applyCta')}</span>
+                                    <ArrowUpRight size={14} aria-hidden="true" />
+                                </Link>
                                 <a
                                     href={buildWhatsAppUrl(t('hero.whatsappMessage'))}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex min-h-[48px] items-center gap-2 bg-gold px-6 py-3 text-xs font-extrabold tracking-[0.16em] text-navy uppercase no-underline transition-colors hover:bg-[#e5d68a]"
+                                    className="inline-flex min-h-[48px] items-center gap-2 border border-gold/35 px-6 py-3 text-xs font-bold tracking-[0.16em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/10"
                                 >
                                     <MessageSquare size={15} aria-hidden="true" />
                                     <span>{t('finalCta.primary')}</span>
-                                    <ArrowUpRight size={14} aria-hidden="true" />
                                 </a>
                                 <a
                                     href={buildMailtoUrl('[Business Partner Program]')}
-                                    className="inline-flex min-h-[48px] items-center gap-2 border border-gold/35 px-6 py-3 text-xs font-bold tracking-[0.16em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/10"
+                                    className="inline-flex min-h-[48px] items-center gap-2 border border-cream/25 px-5 py-3 text-xs font-bold tracking-[0.16em] text-cream/85 uppercase no-underline transition-colors hover:border-gold/50 hover:text-gold"
                                 >
                                     <Mail size={15} aria-hidden="true" />
                                     <span>{t('finalCta.emailCta')}</span>
                                 </a>
+                                <PrintBriefButton label={t('finalCta.guidePdfCta')} />
                             </div>
                         </div>
                     </div>

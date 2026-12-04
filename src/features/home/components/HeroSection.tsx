@@ -1,15 +1,52 @@
 'use client'
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
-import { useRef } from 'react'
+import { useEffect, useRef, useSyncExternalStore } from 'react'
 import { ChevronDown, ArrowUpRight } from 'lucide-react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
+import { trackCtaClick, trackExperimentExposure } from '@/lib/analytics'
+import { captureSessionAttribution } from '@/lib/attribution'
+import { isExperimentActive, resolveExperimentVariant, type ExperimentVariant } from '@/lib/experiments'
 import HeroOrbitVideo from './HeroOrbitVideo'
+
+function subscribeNoop(): () => void {
+    return () => {}
+}
+
+function getHeroVariantSnapshot(): ExperimentVariant {
+    return resolveExperimentVariant('EXP-001')
+}
+
+function getHeroServerSnapshot(): ExperimentVariant {
+    return 'control'
+}
 
 export default function HeroSection() {
     const t = useTranslations('hero')
+    const locale = useLocale()
     const ref = useRef<HTMLDivElement>(null)
     const prefersReducedMotion = useReducedMotion()
+    const variant = useSyncExternalStore(
+        subscribeNoop,
+        getHeroVariantSnapshot,
+        getHeroServerSnapshot,
+    )
+
+    useEffect(() => {
+        captureSessionAttribution()
+        if (isExperimentActive('EXP-001')) {
+            trackExperimentExposure({
+                experimentId: 'EXP-001',
+                variantId: variant,
+            })
+        }
+    }, [variant])
+
+    const isVariantB = variant === 'variant_b'
+    const line1 = isVariantB ? t('variantB.line1') : t('line1')
+    const line2 = isVariantB ? t('variantB.line2') : t('line2')
+    const line3 = isVariantB ? t('variantB.line3') : t('line3')
+    const line4 = isVariantB ? t('variantB.line4') : t('line4')
 
     const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
     const y = useTransform(scrollYProgress, [0, 1], ['0%', '30%'])
@@ -52,10 +89,10 @@ export default function HeroSection() {
                             animate={{ opacity: 1, y: 0 }}
                             style={{ fontWeight: 900, lineHeight: 1.02, marginBottom: '1.75rem', letterSpacing: '-0.02em' }}
                         >
-                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)', color: '#F8F8F8' }}>{t('line1')}</span>
-                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)' }} className="shimmer-text">{t('line2')}</span>
-                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)', color: 'rgba(248,248,248,0.78)' }}>{t('line3')}</span>
-                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)', color: '#F8F8F8' }}>{t('line4')}</span>
+                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)', color: '#F8F8F8' }}>{line1}</span>
+                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)' }} className="shimmer-text">{line2}</span>
+                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)', color: 'rgba(248,248,248,0.78)' }}>{line3}</span>
+                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)', color: '#F8F8F8' }}>{line4}</span>
                         </motion.h1>
 
                         <motion.p
@@ -71,12 +108,12 @@ export default function HeroSection() {
                             animate={{ opacity: 1, y: 0 }}
                             className="hero-cta" style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', marginBottom: '2rem' }}
                         >
-                            <Link href="/contact" style={{ position: 'relative', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', minHeight: 48, padding: '0.85rem 2rem', background: '#DBC977', color: '#0E1E30', fontWeight: 800, fontSize: '0.75rem', letterSpacing: '0.15em', textTransform: 'uppercase', overflow: 'hidden', transition: 'box-shadow 0.3s', textDecoration: 'none' }}
+                            <Link href="/contact" onClick={() => trackCtaClick({ ctaId: 'hero_discuss_system', pageGroup: 'home', locale })} style={{ position: 'relative', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', minHeight: 48, padding: '0.85rem 2rem', background: '#DBC977', color: '#0E1E30', fontWeight: 800, fontSize: '0.75rem', letterSpacing: '0.15em', textTransform: 'uppercase', overflow: 'hidden', transition: 'box-shadow 0.3s', textDecoration: 'none' }}
                                onMouseEnter={e => (e.currentTarget.style.boxShadow = '0 0 40px rgba(219,201,119,0.5)')}
                                onMouseLeave={e => (e.currentTarget.style.boxShadow = 'none')}>
                                 {t('ctaServices')} <ArrowUpRight size={14} aria-hidden="true" />
                             </Link>
-                            <a href="#featured-projects" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', minHeight: 48, padding: '0.85rem 2rem', border: '1px solid rgba(248,248,248,0.28)', color: 'rgba(248,248,248,0.85)', fontWeight: 600, fontSize: '0.75rem', letterSpacing: '0.15em', textTransform: 'uppercase', transition: 'border-color 0.3s, color 0.3s', textDecoration: 'none' }}
+                            <a href="#featured-projects" onClick={() => trackCtaClick({ ctaId: 'hero_view_case_studies', pageGroup: 'home', locale })} style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', minHeight: 48, padding: '0.85rem 2rem', border: '1px solid rgba(248,248,248,0.28)', color: 'rgba(248,248,248,0.85)', fontWeight: 600, fontSize: '0.75rem', letterSpacing: '0.15em', textTransform: 'uppercase', transition: 'border-color 0.3s, color 0.3s', textDecoration: 'none' }}
                                onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(219,201,119,0.7)'; e.currentTarget.style.color = '#DBC977' }}
                                onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(248,248,248,0.28)'; e.currentTarget.style.color = 'rgba(248,248,248,0.85)' }}>
                                 {t('ctaAbout')} <ArrowUpRight size={14} aria-hidden="true" />

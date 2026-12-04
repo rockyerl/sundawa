@@ -1,0 +1,6 @@
+claim_id,url_or_asset,claim_text,evidence_location,publication_permission,owner,review_date,status
+CLM-001,/portfolio/dacar-by-undp,DACAR by UNDP — Multi-Platform Digital Aid Distribution Platform,messages/en.json & Supabase portfolio,PUBLIC_PORTFOLIO,Delivery Lead,2026-12-04,VERIFIED_REPO
+CLM-002,/portfolio/e-office,E-Office — Integrated Enterprise Administration Platform,messages/en.json & Supabase portfolio,PUBLIC_PORTFOLIO,Delivery Lead,2026-12-04,VERIFIED_REPO
+CLM-003,/products/si-geomedik,SI-GEOMEDIK — Anonymized Defense Geospatial & Healthcare System (NDA),src/features/products/data.ts,NDA_ANONYMIZED,Legal/Delivery,2026-12-04,VERIFIED_ANONYMIZED
+CLM-004,/products/laku-pandai,LAKUPANDAI by Sundawa — Enterprise Banking Capability Showcase (Demo),src/features/products/data.ts,INTERNAL_SHOWCASE,Product Lead,2026-12-04,VERIFIED_LABELED
+CLM-005,/trust-center,"SSDLC aligned with ISO/IEC 27001, OWASP ASVS, and COBIT 2019 (alignment only, not certification)",messages/en.json & /disclaimer,PUBLIC_POLICY,Security/Legal,2026-12-04,VERIFIED_BOUNDED

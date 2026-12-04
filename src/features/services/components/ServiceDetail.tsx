@@ -1,8 +1,11 @@
 "use client"
 
+import { useEffect } from 'react'
 import { ArrowLeft, ArrowRight, PackageCheck } from 'lucide-react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
+import { trackServiceView } from '@/lib/analytics'
+import { captureSessionAttribution } from '@/lib/attribution'
 import { SITE_URL } from '@/lib/Seo'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
 
@@ -69,6 +72,12 @@ export interface ServiceDetailProps {
 
 export default function ServiceDetail({ service, translations }: ServiceDetailProps) {
     const t = useTranslations('services')
+    const locale = useLocale()
+
+    useEffect(() => {
+        captureSessionAttribution()
+        trackServiceView({ pageGroup: service.slug, locale })
+    }, [service.slug, locale])
 
     const sections = [
         { label: translations.challenge, content: service.problem },

@@ -140,6 +140,9 @@ describe('products catalog and case studies', () => {
         expect(collectLeafKeys(idMessages.businessPartnerPage).sort()).toEqual(
             collectLeafKeys(enMessages.businessPartnerPage).sort(),
         )
+        expect(collectLeafKeys(idMessages.partnerApplyPage).sort()).toEqual(
+            collectLeafKeys(enMessages.partnerApplyPage).sort(),
+        )
     })
 
     it('includes non-empty case study pillars, highlights, and scenarios for every product in both locales', () => {

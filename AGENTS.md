@@ -30,6 +30,17 @@ When asked to review, validate, develop, test, or audit software in this reposit
 | **Assurance** | ISO 27001 readiness, SoA control traceability | `skills/iso27001-gap-auditor` |
 | **Audit Evidence** | Verifiable release evidence, tamper-resistance | `skills/audit-evidence-validator` |
 | **IT Governance** | COBIT 7 / 2019 alignment, risk register, RACI, control checks | `skills/cobit-governance-auditor` |
+| **SEO & Search Intent** | Commercial SEO titles, keyword mapping, internal link clusters (`SDG-01`) | `.agents/skills/seo-auditor`, `.agents/skills/technical-seo` |
+| **AI Search (GEO/AEO)** | Entity consistency, E-E-A-T citations, structured buyer answers (`SDG-08`) | `.agents/skills/ai-search-auditor` |
+| **Copy & Claim Evidence** | Anti-slop B2B copy, material claim register (`SDG-02`) | `skills/antislop-copywriting`, `.agents/skills/content-antislop` |
+| **CRO & Lead Funnel** | Role-based CTAs, consultation & qualification forms (`SDG-04`) | `.agents/skills/conversion-optimizer` |
+| **Analytics & Attribution** | Consent-gated GA4 events, PII-free payloads, CRM funnel (`SDG-09`, `SDG-10`) | `.agents/skills/analytics-validator`, `.agents/skills/revenue-attribution` |
+| **Experimentation** | Sample-size feasibility, preregistered A/B protocols (`SDG-05`) | `.agents/skills/experimentation`, `.agents/skills/growth-reviewer` |
+
+### Digital Growth & Website Engineering Standard v1.0 (`docs/standard.md`)
+- **Primary Business Goal**: Qualified enterprise leads, sales pipeline, and revenue — never vanity traffic. Preserve Enterprise IT Services positioning, EN/ID parity, and Sundawa visual identity (`DESIGN.md`, `app/globals.css`).
+- **Evidence & Non-Fabrication**: Read `docs/standard.md` and applicable `docs/standards/SDG-01..12.md` before changing URLs, metadata, tracking, schemas, or business claims. Keep unverified metrics/volumes/tests explicitly marked `UNKNOWN` or `NOT_RUN`.
+- **Privacy & Lead Safety**: Never send PII or free-text form inputs to GA4, URLs, or production logs (`SDG-09`). Persist valid leads durably before firing `generate_lead` (`SDG-04`). Do not launch live A/B tests without approved sample feasibility (`SDG-05`).
 
 ### Release Quality Gates (`config/quality-gates.json`)
 `sundawa-web` operates under the **`web`** and **`enterprise`** quality profiles:

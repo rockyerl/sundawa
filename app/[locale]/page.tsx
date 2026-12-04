@@ -11,6 +11,7 @@ import {
     HeroSection,
     ParticleField,
     ProblemSection,
+    RoleRoutingSection,
     ServicesSection,
     ValuesSection,
 } from '@/src/features/home'
@@ -36,6 +37,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <ParticleField />
             <div className="relative z-10">
                 <HeroSection />
+                <RoleRoutingSection />
                 <FeaturedProjectsSection />
                 <div className="section-line" />
                 <ProblemSection />

@@ -129,6 +129,50 @@ describe('POST /api/inquiries', () => {
         expect(json.inquiry.name).toBe('Budi Santoso')
         expect(json.inquiry.email).toBe('budi.santoso@enterprise.co.id')
     })
+
+    it('deduplicates repeated submissions sharing the same idempotencyKey (SDG-04, AC-04-01)', async () => {
+        const payload = {
+            name: 'Citra Dewi',
+            email: 'citra@manufacturing.co.id',
+            company: 'PT Manufaktur Presisi',
+            role: 'CTO / CIO / VP Engineering',
+            timeline: 'This quarter (1–3 months)',
+            budgetRange: 'USD 30k – USD 75k',
+            topic: 'Legacy System Modernization',
+            message: 'Need phased ERP modernization roadmap.',
+            idempotencyKey: 'idem-test-key-001',
+        }
+
+        const firstRes = await POST(
+            new Request('http://localhost:3000/api/inquiries', {
+                method: 'POST',
+                body: JSON.stringify(payload),
+                headers: {
+                    'Content-Type': 'application/json',
+                    'x-forwarded-for': '203.0.113.42',
+                },
+            }),
+        )
+        const firstJson = await firstRes.json()
+        expect(firstRes.status).toBe(200)
+        expect(firstJson.success).toBe(true)
+        expect(firstJson.inquiry.message).toContain('[Qualification]')
+
+        const duplicateRes = await POST(
+            new Request('http://localhost:3000/api/inquiries', {
+                method: 'POST',
+                body: JSON.stringify(payload),
+                headers: {
+                    'Content-Type': 'application/json',
+                    'x-forwarded-for': '203.0.113.42',
+                },
+            }),
+        )
+        const dupJson = await duplicateRes.json()
+        expect(duplicateRes.status).toBe(200)
+        expect(dupJson.success).toBe(true)
+        expect(dupJson.deduplicated).toBe(true)
+    })
 })
 
 describe('GET /api/inquiries', () => {

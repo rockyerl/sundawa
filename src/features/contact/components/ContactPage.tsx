@@ -1,12 +1,31 @@
 'use client'
 
-import { useState } from 'react'
-import { useSearchParams } from 'next/navigation'
-import { AlertCircle, ArrowUpRight, CheckCircle2, FileDown, Mail, MapPin, MessageSquare, Phone, RotateCcw, Send } from 'lucide-react'
-import { useTranslations } from 'next-intl'
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import {
+    AlertCircle,
+    ArrowUpRight,
+    CheckCircle2,
+    FileDown,
+    Mail,
+    MapPin,
+    MessageSquare,
+    Phone,
+    RotateCcw,
+    Send,
+} from 'lucide-react'
+import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
+import {
+    captureSessionAttribution,
+    getLeadAttributionSnapshot,
+} from '@/lib/attribution'
 import { buildMailtoUrl, buildWhatsAppUrl, COMPANY_CONTACT } from '@/lib/contact'
-import { trackLeadConversion, trackWhatsAppClick } from '@/lib/analytics'
+import {
+    trackConsultationStart,
+    trackLeadConversion,
+    trackWhatsAppClick,
+    type LeadCategory,
+} from '@/lib/analytics'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
 
 const SERVICE_TO_TOPIC_INDEX: Record<string, number> = {
@@ -19,39 +38,102 @@ const SERVICE_TO_TOPIC_INDEX: Record<string, number> = {
     'platform-khusus': 0,
     'custom-platform': 0,
     'managed-engineering': 0,
-    'outsource': 4,
+    outsource: 4,
+}
+
+function createIdempotencyKey(): string {
+    if (typeof window !== 'undefined' && window.crypto?.randomUUID) {
+        return window.crypto.randomUUID()
+    }
+    return `inq_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`
+}
+
+function subscribeLocationSearch(onStoreChange: () => void): () => void {
+    if (typeof window === 'undefined') return () => {}
+    window.addEventListener('popstate', onStoreChange)
+    return () => window.removeEventListener('popstate', onStoreChange)
+}
+
+function getLocationSearchSnapshot(): string {
+    return typeof window !== 'undefined' ? window.location.search : ''
+}
+
+function getServerSearchSnapshot(): string {
+    return ''
 }
 
 export default function ContactPage() {
     const t = useTranslations('contactPage')
+    const locale = useLocale()
     const topics = t.raw('topics') as string[]
-    const searchParams = useSearchParams()
+    const roleOptions = t.raw('roleOptions') as string[]
+    const timelineOptions = t.raw('timelineOptions') as string[]
+    const budgetOptions = t.raw('budgetOptions') as string[]
 
-    const resolveTopicFromParams = () => {
-        const topicParam = searchParams.get('topic')
-        if (topicParam) {
-            const matched = topics.find((item) => item.toLowerCase() === topicParam.toLowerCase())
-            if (matched) return matched
-        }
-
-        const serviceParam = searchParams.get('service')
-        if (serviceParam) {
-            const mappedIndex = SERVICE_TO_TOPIC_INDEX[serviceParam.toLowerCase()]
-            if (mappedIndex !== undefined && topics[mappedIndex]) {
-                return topics[mappedIndex]
-            }
-        }
-
-        return topics[0] ?? ''
-    }
+    const searchString = useSyncExternalStore(
+        subscribeLocationSearch,
+        getLocationSearchSnapshot,
+        getServerSearchSnapshot,
+    )
 
     const [customTopic, setCustomTopic] = useState<string | null>(null)
-    const [formData, setFormData] = useState({ name: '', email: '', company: '', message: '', hp: '' })
+    const [formData, setFormData] = useState({
+        name: '',
+        email: '',
+        company: '',
+        role: '',
+        timeline: '',
+        budgetRange: '',
+        message: '',
+        hp: '',
+    })
     const [marketingConsent, setMarketingConsent] = useState(false)
     const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle')
+    const idempotencyKeyRef = useRef<string>('')
+    const hasTrackedStartRef = useRef(false)
 
-    const defaultTopic = resolveTopicFromParams()
-    const selectedTopic = customTopic ?? defaultTopic
+    useEffect(() => {
+        captureSessionAttribution()
+    }, [])
+
+    const urlParams = new URLSearchParams(searchString)
+    const serviceParam = urlParams.get('service')
+    const rawUrlTopic = urlParams.get('topic')
+
+    let resolvedUrlTopic: string | null = null
+    if (rawUrlTopic) {
+        resolvedUrlTopic =
+            topics.find((item) => item.toLowerCase() === rawUrlTopic.toLowerCase()) ?? null
+    }
+    if (!resolvedUrlTopic && serviceParam) {
+        const mappedIndex = SERVICE_TO_TOPIC_INDEX[serviceParam.toLowerCase()]
+        if (mappedIndex !== undefined && topics[mappedIndex]) {
+            resolvedUrlTopic = topics[mappedIndex]
+        }
+    }
+
+    const selectedTopic = customTopic ?? resolvedUrlTopic ?? topics[0] ?? ''
+
+    const markConsultationStarted = () => {
+        if (!hasTrackedStartRef.current) {
+            hasTrackedStartRef.current = true
+            trackConsultationStart({
+                formId: 'contact_consultation_form',
+                locale,
+            })
+        }
+    }
+
+    const resolveLeadCategory = (): LeadCategory => {
+        const lower = selectedTopic.toLowerCase()
+        if (lower.includes('demo') || lower.includes('produk') || lower.includes('product')) {
+            return 'product_demo'
+        }
+        if (lower.includes('outsource') || lower.includes('alih daya') || serviceParam === 'outsource') {
+            return 'outsource'
+        }
+        return 'consultation'
+    }
 
     const buildBriefText = () => {
         const lines = [
@@ -60,15 +142,30 @@ export default function ContactPage() {
             `Nama: ${formData.name}`,
             `Email: ${formData.email}`,
             formData.company ? `Perusahaan/Instansi: ${formData.company}` : '',
+            formData.role ? `Peran/Jabatan: ${formData.role}` : '',
+            formData.timeline ? `Target Waktu: ${formData.timeline}` : '',
+            formData.budgetRange ? `Skala/Anggaran: ${formData.budgetRange}` : '',
             '',
             formData.message,
         ].filter((line, index, arr) => line !== '' || (index > 0 && arr[index - 1] !== ''))
         return lines.join('\n')
     }
 
+    const resolvedSourceUrl = serviceParam
+        ? `/services/${serviceParam}`
+        : typeof window !== 'undefined'
+          ? window.location.pathname
+          : '/contact'
+
     const handleSubmitDirect = async (e: React.FormEvent) => {
         e.preventDefault()
         setStatus('submitting')
+
+        const leadCategory = resolveLeadCategory()
+        const attribution = getLeadAttributionSnapshot()
+        if (!idempotencyKeyRef.current) {
+            idempotencyKeyRef.current = createIdempotencyKey()
+        }
 
         try {
             const res = await fetch('/api/inquiries', {
@@ -78,15 +175,17 @@ export default function ContactPage() {
                     name: formData.name,
                     email: formData.email,
                     company: formData.company,
+                    role: formData.role || null,
+                    timeline: formData.timeline || null,
+                    budgetRange: formData.budgetRange || null,
                     topic: selectedTopic,
+                    leadCategory,
                     message: formData.message,
                     hp: formData.hp,
                     marketingConsent,
-                    sourceUrl: searchParams.get('service')
-                        ? `/services/${searchParams.get('service')}`
-                        : typeof window !== 'undefined'
-                          ? window.location.pathname
-                          : null,
+                    idempotencyKey: idempotencyKeyRef.current,
+                    attribution,
+                    sourceUrl: resolvedSourceUrl,
                 }),
             })
 
@@ -94,34 +193,29 @@ export default function ContactPage() {
                 setStatus('success')
                 trackLeadConversion({
                     topic: selectedTopic,
-                    service: searchParams.get('service'),
-                    sourceUrl: searchParams.get('service')
-                        ? `/services/${searchParams.get('service')}`
-                        : typeof window !== 'undefined'
-                          ? window.location.pathname
-                          : null,
+                    service: serviceParam,
+                    sourceUrl: resolvedSourceUrl,
                     company: formData.company,
+                    formId: 'contact_consultation_form',
+                    locale,
+                    leadCategory,
                 })
             } else {
                 setStatus('error')
             }
-        } catch (err) {
-            console.error('[Inquiry submit error]', err)
+        } catch {
             setStatus('error')
         }
     }
 
-    const handleSubmitWhatsApp = (e?: React.MouseEvent | React.FormEvent) => {
-        if (e) e.preventDefault()
+    const handleSubmitWhatsApp = () => {
         const waUrl = buildWhatsAppUrl(buildBriefText())
         trackWhatsAppClick({
             topic: selectedTopic,
-            service: searchParams.get('service'),
-            sourceUrl: searchParams.get('service')
-                ? `/services/${searchParams.get('service')}`
-                : typeof window !== 'undefined'
-                  ? window.location.pathname
-                  : null,
+            service: serviceParam,
+            sourceUrl: resolvedSourceUrl,
+            ctaId: 'contact_form_whatsapp',
+            pageGroup: 'contact',
         })
         window.open(waUrl, '_blank', 'noopener,noreferrer')
     }
@@ -133,7 +227,10 @@ export default function ContactPage() {
         window.location.href = buildMailtoUrl(subject, buildBriefText())
     }
 
-    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    const handleChange = (
+        e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>,
+    ) => {
+        markConsultationStarted()
         setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }))
     }
 
@@ -175,8 +272,8 @@ export default function ContactPage() {
             <section className="py-14 md:py-20">
                 <div className="container-main">
                     <div className="mb-12">
-                        <div className="flex items-center gap-2 mb-4">
-                            <div className="w-6 h-[2px] bg-gold" />
+                        <div className="mb-4 flex items-center gap-2">
+                            <div className="h-[2px] w-6 bg-gold" aria-hidden="true" />
                             <span className="text-xs font-extrabold tracking-[0.2em] text-gold uppercase">
                                 {t('eyebrow')}
                             </span>
@@ -194,23 +291,23 @@ export default function ContactPage() {
                         <div className="border border-gold/15 bg-gold/[0.02] p-6 sm:p-8 lg:col-span-7">
                             {status === 'success' ? (
                                 <div className="border border-gold/40 bg-gold/[0.05] p-6 sm:p-8">
-                                    <div className="flex items-center gap-3 mb-4 text-gold">
-                                        <CheckCircle2 size={24} className="flex-shrink-0" />
-                                        <h3 className="text-base font-bold text-cream">{t('directSuccessTitle')}</h3>
+                                    <div className="mb-4 flex items-center gap-3 text-gold">
+                                        <CheckCircle2 size={24} aria-hidden="true" className="flex-shrink-0" />
+                                        <h2 className="text-base font-bold text-cream">{t('directSuccessTitle')}</h2>
                                     </div>
-                                    <p className="text-xs sm:text-sm text-cream/80 leading-relaxed mb-6">
+                                    <p className="mb-6 text-xs leading-relaxed text-cream/80 sm:text-sm">
                                         {t('directSuccessDesc')}
                                     </p>
-                                    <div className="border-t border-gold/20 pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                    <div className="flex flex-col justify-between gap-4 border-t border-gold/20 pt-5 sm:flex-row sm:items-center">
                                         <div className="text-xs text-cream/65">
                                             <span>{t('directSuccessOrWa')}</span>{' '}
                                             <a
                                                 href={buildWhatsAppUrl(buildBriefText())}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="font-bold text-[#25D366] underline hover:text-[#25D366]/80 ml-1 inline-flex items-center gap-1"
+                                                className="ml-1 inline-flex items-center gap-1 font-bold text-[#25D366] underline hover:text-[#25D366]/80"
                                             >
-                                                <MessageSquare size={13} />
+                                                <MessageSquare size={13} aria-hidden="true" />
                                                 <span>{t('directSuccessWaButton')}</span>
                                             </a>
                                         </div>
@@ -219,11 +316,22 @@ export default function ContactPage() {
                                             onClick={() => {
                                                 setStatus('idle')
                                                 setCustomTopic(null)
-                                                setFormData({ name: '', email: '', company: '', message: '', hp: '' })
+                                                idempotencyKeyRef.current = ''
+                                                hasTrackedStartRef.current = false
+                                                setFormData({
+                                                    name: '',
+                                                    email: '',
+                                                    company: '',
+                                                    role: '',
+                                                    timeline: '',
+                                                    budgetRange: '',
+                                                    message: '',
+                                                    hp: '',
+                                                })
                                             }}
-                                            className="inline-flex items-center gap-1.5 text-xs text-gold/80 hover:text-gold uppercase tracking-wider font-bold cursor-pointer"
+                                            className="inline-flex cursor-pointer items-center gap-1.5 text-xs font-bold tracking-wider text-gold/80 uppercase hover:text-gold"
                                         >
-                                            <RotateCcw size={12} />
+                                            <RotateCcw size={12} aria-hidden="true" />
                                             <span>{t('directSuccessReset')}</span>
                                         </button>
                                     </div>
@@ -239,12 +347,12 @@ export default function ContactPage() {
                                         tabIndex={-1}
                                         autoComplete="off"
                                         aria-hidden="true"
-                                        className="sr-only opacity-0 pointer-events-none absolute -left-[9999px]"
+                                        className="pointer-events-none sr-only absolute -left-[9999px] opacity-0"
                                     />
 
                                     {/* Topic Pills */}
                                     <div>
-                                        <div className="mb-2.5 text-xs font-bold tracking-[0.12em] text-cream/60 uppercase">
+                                        <div className="mb-2.5 text-xs font-bold tracking-[0.12em] text-cream/75 uppercase">
                                             {t('topicLabel')}
                                         </div>
                                         <div className="flex flex-wrap gap-2">
@@ -254,12 +362,15 @@ export default function ContactPage() {
                                                     <button
                                                         key={topic}
                                                         type="button"
-                                                        onClick={() => setCustomTopic(topic)}
+                                                        onClick={() => {
+                                                            markConsultationStarted()
+                                                            setCustomTopic(topic)
+                                                        }}
                                                         aria-pressed={active}
-                                                        className={`cursor-pointer border px-3.5 py-2 text-[0.7rem] font-bold transition-colors ${
+                                                        className={`min-h-[44px] cursor-pointer border px-3.5 py-2 text-[0.7rem] font-bold transition-colors ${
                                                             active
                                                                 ? 'border-gold bg-gold text-navy'
-                                                                : 'border-gold/20 bg-navy text-cream/70 hover:border-gold/45 hover:text-cream'
+                                                                : 'border-gold/20 bg-navy text-cream/75 hover:border-gold/45 hover:text-cream'
                                                         }`}
                                                     >
                                                         {topic}
@@ -273,7 +384,7 @@ export default function ContactPage() {
                                         <div>
                                             <label
                                                 htmlFor="contact-name"
-                                                className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/60 uppercase"
+                                                className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/75 uppercase"
                                             >
                                                 {t('name')}
                                             </label>
@@ -293,7 +404,7 @@ export default function ContactPage() {
                                         <div>
                                             <label
                                                 htmlFor="contact-email"
-                                                className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/60 uppercase"
+                                                className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/75 uppercase"
                                             >
                                                 {t('email')}
                                             </label>
@@ -311,29 +422,103 @@ export default function ContactPage() {
                                         </div>
                                     </div>
 
-                                    <div>
-                                        <label
-                                            htmlFor="contact-company"
-                                            className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/60 uppercase"
-                                        >
-                                            {t('company')}
-                                        </label>
-                                        <input
-                                            id="contact-company"
-                                            type="text"
-                                            name="company"
-                                            autoComplete="organization"
-                                            value={formData.company}
-                                            onChange={handleChange}
-                                            placeholder={t('companyPlaceholder')}
-                                            className="w-full border border-gold/15 bg-navy p-3 text-sm text-cream outline-none transition-colors focus:border-gold"
-                                        />
+                                    <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                                        <div>
+                                            <label
+                                                htmlFor="contact-company"
+                                                className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/75 uppercase"
+                                            >
+                                                {t('company')}
+                                            </label>
+                                            <input
+                                                id="contact-company"
+                                                type="text"
+                                                name="company"
+                                                autoComplete="organization"
+                                                value={formData.company}
+                                                onChange={handleChange}
+                                                placeholder={t('companyPlaceholder')}
+                                                className="w-full border border-gold/15 bg-navy p-3 text-sm text-cream outline-none transition-colors focus:border-gold"
+                                            />
+                                        </div>
+
+                                        <div>
+                                            <label
+                                                htmlFor="contact-role"
+                                                className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/75 uppercase"
+                                            >
+                                                {t('roleLabel')}
+                                            </label>
+                                            <select
+                                                id="contact-role"
+                                                name="role"
+                                                value={formData.role}
+                                                onChange={handleChange}
+                                                className="w-full border border-gold/15 bg-navy p-3 text-sm text-cream outline-none transition-colors focus:border-gold"
+                                            >
+                                                <option value="">{t('rolePlaceholder')}</option>
+                                                {roleOptions.map((opt) => (
+                                                    <option key={opt} value={opt}>
+                                                        {opt}
+                                                    </option>
+                                                ))}
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    {/* Optional Timeline & Scale Qualification (SDG-04) */}
+                                    <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                                        <div>
+                                            <label
+                                                htmlFor="contact-timeline"
+                                                className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/75 uppercase"
+                                            >
+                                                {t('timelineLabel')}
+                                            </label>
+                                            <select
+                                                id="contact-timeline"
+                                                name="timeline"
+                                                value={formData.timeline}
+                                                onChange={handleChange}
+                                                className="w-full border border-gold/15 bg-navy p-3 text-sm text-cream outline-none transition-colors focus:border-gold"
+                                            >
+                                                <option value="">{t('timelinePlaceholder')}</option>
+                                                {timelineOptions.map((opt) => (
+                                                    <option key={opt} value={opt}>
+                                                        {opt}
+                                                    </option>
+                                                ))}
+                                            </select>
+                                        </div>
+
+                                        <div>
+                                            <label
+                                                htmlFor="contact-budget"
+                                                className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/75 uppercase"
+                                            >
+                                                {t('budgetLabel')}
+                                            </label>
+                                            <select
+                                                id="contact-budget"
+                                                name="budgetRange"
+                                                value={formData.budgetRange}
+                                                onChange={handleChange}
+                                                className="w-full border border-gold/15 bg-navy p-3 text-sm text-cream outline-none transition-colors focus:border-gold"
+                                            >
+                                                <option value="">{t('budgetPlaceholder')}</option>
+                                                {budgetOptions.map((opt) => (
+                                                    <option key={opt} value={opt}>
+                                                        {opt}
+                                                    </option>
+                                                ))}
+                                            </select>
+                                        </div>
                                     </div>
 
                                     <div>
                                         <label
                                             htmlFor="contact-message"
-                                            className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/60 uppercase"
+                                            className="mb-2 block text-xs font-bold tracking-[0.1em] text-cream/75 uppercase"
                                         >
                                             {t('message')}
                                         </label>
@@ -359,9 +544,7 @@ export default function ContactPage() {
                                                     onChange={(e) => setMarketingConsent(e.target.checked)}
                                                     className="mt-0.5 h-4 w-4 accent-[#DBC977]"
                                                 />
-                                                <span className="leading-relaxed">
-                                                    {t('marketingOptIn')}
-                                                </span>
+                                                <span className="leading-relaxed">{t('marketingOptIn')}</span>
                                             </label>
                                             <p className="text-[0.7rem] leading-relaxed text-cream/75">
                                                 {t('privacyNoticePrefix')}{' '}
@@ -378,19 +561,23 @@ export default function ContactPage() {
                                         <button
                                             type="submit"
                                             disabled={status === 'submitting'}
-                                            className={`inline-flex w-full cursor-pointer items-center justify-center gap-2 bg-gold px-6 py-4 text-xs font-black tracking-[0.16em] text-navy uppercase transition-shadow hover:shadow-[0_0_24px_rgba(219,201,119,0.4)] ${
+                                            className={`inline-flex min-h-[48px] w-full cursor-pointer items-center justify-center gap-2 bg-gold px-6 py-4 text-xs font-black tracking-[0.16em] text-navy uppercase transition-shadow hover:shadow-[0_0_24px_rgba(219,201,119,0.4)] ${
                                                 status === 'submitting' ? 'cursor-not-allowed opacity-60' : ''
                                             }`}
                                         >
                                             <Send size={14} aria-hidden="true" />
-                                            <span>{status === 'submitting' ? t('submitDirectSubmitting') : t('submitDirect')}</span>
+                                            <span>
+                                                {status === 'submitting'
+                                                    ? t('submitDirectSubmitting')
+                                                    : t('submitDirect')}
+                                            </span>
                                         </button>
 
                                         <div className="flex flex-wrap items-center gap-3 pt-1">
                                             <button
                                                 type="button"
                                                 onClick={handleSubmitWhatsApp}
-                                                className="inline-flex flex-1 cursor-pointer items-center justify-center gap-2 border border-[#25D366]/40 bg-[#25D366]/10 px-4 py-3 text-xs font-bold tracking-[0.08em] text-[#25D366] transition-colors hover:bg-[#25D366]/20"
+                                                className="inline-flex min-h-[44px] flex-1 cursor-pointer items-center justify-center gap-2 border border-[#25D366]/40 bg-[#25D366]/10 px-4 py-3 text-xs font-bold tracking-[0.08em] text-[#25D366] transition-colors hover:bg-[#25D366]/20"
                                             >
                                                 <MessageSquare size={14} aria-hidden="true" />
                                                 <span>{t('submitWhatsApp')}</span>
@@ -399,7 +586,7 @@ export default function ContactPage() {
                                             <button
                                                 type="button"
                                                 onClick={handleSendEmail}
-                                                className="inline-flex cursor-pointer items-center justify-center gap-2 border border-gold/30 bg-transparent px-4 py-3 text-xs font-bold tracking-[0.08em] text-gold uppercase transition-colors hover:border-gold hover:bg-gold/10"
+                                                className="inline-flex min-h-[44px] cursor-pointer items-center justify-center gap-2 border border-gold/30 bg-transparent px-4 py-3 text-xs font-bold tracking-[0.08em] text-gold uppercase transition-colors hover:border-gold hover:bg-gold/10"
                                             >
                                                 <Mail size={14} aria-hidden="true" />
                                                 <span>{t('submitEmail')}</span>
@@ -413,7 +600,11 @@ export default function ContactPage() {
                                             aria-live="assertive"
                                             className="flex items-center gap-3 border border-red-500/35 bg-red-500/10 p-4 text-xs text-red-300"
                                         >
-                                            <AlertCircle size={16} aria-hidden="true" className="flex-shrink-0 text-red-400" />
+                                            <AlertCircle
+                                                size={16}
+                                                aria-hidden="true"
+                                                className="flex-shrink-0 text-red-400"
+                                            />
                                             <span>{t('errorDirect')}</span>
                                         </div>
                                     )}
@@ -436,7 +627,7 @@ export default function ContactPage() {
                                             <p className="break-words text-sm font-bold text-cream">
                                                 {item.value}
                                             </p>
-                                            <p className="mt-0.5 text-xs text-cream/45">{item.desc}</p>
+                                            <p className="mt-0.5 text-xs text-cream/60">{item.desc}</p>
                                         </div>
                                     </div>
                                 )
@@ -466,10 +657,8 @@ export default function ContactPage() {
                                         PDF
                                     </span>
                                 </div>
-                                <h3 className="mb-1 text-sm font-bold text-cream">
-                                    Company Profile Sundawa
-                                </h3>
-                                <p className="mb-4 text-xs leading-relaxed text-cream/65">
+                                <h2 className="mb-1 text-sm font-bold text-cream">Company Profile Sundawa</h2>
+                                <p className="mb-4 text-xs leading-relaxed text-cream/70">
                                     {t('companyProfileDesc')}
                                 </p>
                                 <a
@@ -477,7 +666,7 @@ export default function ContactPage() {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     download="Company-Profile-PT-Sundawa-Teknologi-Indonesia.pdf"
-                                    className="inline-flex items-center gap-2 border border-gold/40 bg-gold/15 px-4 py-2.5 text-xs font-bold tracking-[0.1em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/25"
+                                    className="inline-flex min-h-[44px] items-center gap-2 border border-gold/40 bg-gold/15 px-4 py-2.5 text-xs font-bold tracking-[0.1em] text-gold uppercase no-underline transition-colors hover:border-gold hover:bg-gold/25"
                                 >
                                     <FileDown size={14} aria-hidden="true" />
                                     <span>{t('downloadCompanyProfile')}</span>
@@ -485,14 +674,20 @@ export default function ContactPage() {
                             </div>
 
                             <div className="border border-gold/20 bg-dark-slate/30 p-6">
-                                <p className="mb-3 text-xs leading-relaxed text-cream/65">
-                                    {t('whatsapp')}
-                                </p>
+                                <p className="mb-3 text-xs leading-relaxed text-cream/70">{t('whatsapp')}</p>
                                 <a
                                     href={buildWhatsAppUrl()}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-2 border border-[#25D366]/35 bg-[#25D366]/10 px-5 py-3 text-xs font-bold tracking-[0.06em] text-[#25D366] no-underline transition-colors hover:bg-[#25D366]/20"
+                                    onClick={() =>
+                                        trackWhatsAppClick({
+                                            topic: 'Direct Contact Sidebar',
+                                            sourceUrl: '/contact',
+                                            ctaId: 'contact_sidebar_whatsapp',
+                                            pageGroup: 'contact',
+                                        })
+                                    }
+                                    className="inline-flex min-h-[44px] items-center gap-2 border border-[#25D366]/35 bg-[#25D366]/10 px-5 py-3 text-xs font-bold tracking-[0.06em] text-[#25D366] no-underline transition-colors hover:bg-[#25D366]/20"
                                 >
                                     <Send size={14} aria-hidden="true" />
                                     <span>{t('whatsappButton')}</span>

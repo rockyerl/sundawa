@@ -1,20 +1,36 @@
-"use client"
+'use client'
 
+import { useEffect, useRef } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import { motion, useInView } from 'framer-motion'
-import { useRef } from 'react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
+import { trackServiceView } from '@/lib/analytics'
 import { SITE_URL } from '@/lib/Seo'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
 
 export default function ServicesPage() {
     const t = useTranslations('servicesPage')
+    const locale = useLocale()
     const ref = useRef(null)
     const inView = useInView(ref, { once: true, margin: '-80px' })
 
-    const services = t.raw('detail') as Record<string, { slug: string; problem: string; title: string; desc: string; outcome: string; details: string }>
+    const services = t.raw('detail') as Record<
+        string,
+        {
+            slug: string
+            problem: string
+            title: string
+            desc: string
+            outcome: string
+            details: string
+        }
+    >
     const serviceList = Object.values(services)
+
+    useEffect(() => {
+        trackServiceView({ pageGroup: 'services_overview', locale })
+    }, [locale])
 
     const jsonLd = {
         '@context': 'https://schema.org',
@@ -25,7 +41,7 @@ export default function ServicesPage() {
             name: service.title,
             description: service.desc,
             provider: { '@id': `${SITE_URL}/#organization` },
-            url: `${SITE_URL}/en/services/${service.slug}`,
+            url: `${SITE_URL}/${locale}/services/${service.slug}`,
         })),
     }
 
@@ -33,71 +49,76 @@ export default function ServicesPage() {
         <>
             <script
                 type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c'),
+                }}
             />
             <SubpageNav backLabel={t('navBack')} titleLabel={t('navTitle')} backHref="/" />
-            <section ref={ref} style={{ padding: '4rem 0' }}>
+            <section ref={ref} className="py-16">
                 <div className="container-main">
                     {/* Hero */}
-                    <div style={{ marginBottom: '3rem' }}>
-                        <motion.p initial={{ opacity: 0, x: -20 }} animate={inView ? { opacity: 1, x: 0 } : {}}
-                                  style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', color: '#DBC977', marginBottom: '1rem' }}>
+                    <div className="mb-12">
+                        <motion.p
+                            initial={{ opacity: 0, x: -20 }}
+                            animate={inView ? { opacity: 1, x: 0 } : {}}
+                            className="mb-4 text-[0.72rem] font-bold tracking-[0.2em] text-gold uppercase"
+                        >
                             {t('eyebrow')}
                         </motion.p>
-                        <motion.h1 initial={{ opacity: 0, y: 30 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.1 }}
-                                   style={{ fontWeight: 900, fontSize: 'clamp(2rem, 3.5vw, 2.8rem)', color: '#F8F8F8', lineHeight: 1.1, marginBottom: '1rem' }}>
+                        <motion.h1
+                            initial={{ opacity: 0, y: 30 }}
+                            animate={inView ? { opacity: 1, y: 0 } : {}}
+                            transition={{ delay: 0.1 }}
+                            className="mb-4 text-[clamp(2rem,3.5vw,2.8rem)] leading-[1.1] font-black text-cream"
+                        >
                             {t('title')}
                         </motion.h1>
-                        <motion.p initial={{ opacity: 0 }} animate={inView ? { opacity: 1 } : {}} transition={{ delay: 0.2 }}
-                                  style={{ fontSize: '1.1rem', color: 'rgba(248,248,248,0.6)', maxWidth: '600px', lineHeight: 1.6 }}>
+                        <motion.p
+                            initial={{ opacity: 0 }}
+                            animate={inView ? { opacity: 1 } : {}}
+                            transition={{ delay: 0.2 }}
+                            className="max-w-[640px] text-[1.05rem] leading-relaxed text-cream/75"
+                        >
                             {t('subtitle')}
                         </motion.p>
                     </div>
 
-                    {/* Services Grid */}
-                    <div style={{ display: 'grid', gap: '1.5rem' }}>
+                    {/* Services Grid — semantic h2 cards under h1 */}
+                    <div className="grid gap-6">
                         {serviceList.map((service, index) => (
-                            <motion.div key={service.slug} initial={{ opacity: 0, y: 20 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.1 + index * 0.1 }}
-                                        style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '1.5rem' }}>
+                            <motion.div
+                                key={service.slug}
+                                initial={{ opacity: 0, y: 20 }}
+                                animate={inView ? { opacity: 1, y: 0 } : {}}
+                                transition={{ delay: 0.1 + index * 0.08 }}
+                            >
                                 <Link
                                     href={`/services/${service.slug}`}
-                                    style={{
-                                        display: 'block',
-                                        padding: 'clamp(1.25rem, 4vw, 2rem)',
-                                        background: 'rgba(219,201,119,0.03)',
-                                        border: '1px solid rgba(219,201,119,0.1)',
-                                        borderRadius: '8px',
-                                        textDecoration: 'none',
-                                        transition: 'all 0.3s ease',
-                                    }}
-                                    onMouseEnter={(e) => {
-                                        e.currentTarget.style.borderColor = 'rgba(219,201,119,0.3)'
-                                        e.currentTarget.style.background = 'rgba(219,201,119,0.06)'
-                                    }}
-                                    onMouseLeave={(e) => {
-                                        e.currentTarget.style.borderColor = 'rgba(219,201,119,0.1)'
-                                        e.currentTarget.style.background = 'rgba(219,201,119,0.03)'
-                                    }}
+                                    className="block rounded-lg border border-gold/15 bg-gold/[0.03] p-5 no-underline transition-colors duration-200 hover:border-gold/40 hover:bg-gold/[0.06] sm:p-8"
                                 >
-                                    <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '1rem', marginBottom: '1rem' }}>
+                                    <div className="mb-4 flex items-start justify-between gap-4">
                                         <div>
                                             <p className="mb-2 text-[0.65rem] font-bold tracking-[0.15em] text-sky uppercase">
                                                 {service.problem}
                                             </p>
-                                            <h3 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#F8F8F8', lineHeight: 1.3 }}>
+                                            <h2 className="text-xl leading-snug font-bold text-cream">
                                                 {service.title}
-                                            </h3>
+                                            </h2>
                                         </div>
-                                        <ArrowUpRight size={20} color="#DBC977" style={{ flexShrink: 0, marginTop: '0.5rem' }} />
+                                        <ArrowUpRight
+                                            size={20}
+                                            aria-hidden="true"
+                                            className="mt-1.5 flex-shrink-0 text-gold"
+                                        />
                                     </div>
-                                    <p style={{ fontSize: '0.95rem', color: 'rgba(248,248,248,0.6)', lineHeight: 1.6, marginBottom: '1rem' }}>
+                                    <p className="mb-4 text-[0.95rem] leading-relaxed text-cream/75">
                                         {service.desc}
                                     </p>
-                                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                                        <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#DBC977', letterSpacing: '0.1em' }}>
+                                    <div className="flex flex-wrap items-center justify-between gap-2">
+                                        <span className="text-xs font-bold tracking-[0.1em] text-gold">
                                             {t('viewDetail')}
                                         </span>
-                                        <span style={{ fontSize: '0.8rem', color: 'rgba(248,248,248,0.4)', fontStyle: 'italic' }}>
+                                        <span className="text-xs text-cream/60 italic">
                                             {t('outcome')}: {service.outcome}
                                         </span>
                                     </div>

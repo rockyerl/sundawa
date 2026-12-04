@@ -93,6 +93,7 @@ export default function Navbar() {
                     { href: '/about', label: t('items.aboutTitle'), desc: t('items.aboutDesc') },
                     { href: '/trust-center', label: t('items.trustCenterTitle'), desc: t('items.trustCenterDesc') },
                     { href: '/partners', label: t('items.partnersTitle'), desc: t('items.partnersDesc') },
+                    { href: '/partners/business', label: t('items.businessPartnersTitle'), desc: t('items.businessPartnersDesc') },
                     { href: '/#values', label: t('items.valuesTitle'), desc: t('items.valuesDesc') },
                 ],
             },

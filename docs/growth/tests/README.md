@@ -1,0 +1,4 @@
+# Test integration
+This is a test specification, not executable project code. Determine framework/package manager, CI, public routes, staging URL and safe synthetic test accounts first. Implement automated tests with existing tooling; do not install or modify dependencies without review. Use Playwright/axe/Lighthouse CI or equivalents. `acceptance-matrix.csv` records gate outcomes; no tests have been run against sundawa.net.
+
+Minimum scenario suite: crawl known URLs/status/indexability/locale; rendered metadata; visual snapshots at 320/390/768/1024/1440 px; keyboard + screen reader; valid/invalid/retry/duplicate/CRM outage form; event success and failure/no PII; denied consent; experiment stable assignment/rollback; rollback smoke test. For automated checks, define exact fixture and expected output before implementation. For manual evidence, log URL, browser, viewport, criteria, steps and outcome.

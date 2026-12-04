@@ -123,6 +123,11 @@ export default async function Footer() {
                                 </Link>
                             </li>
                             <li>
+                                <Link href="/partners/business" className="text-cream/80 no-underline transition-colors hover:text-gold">
+                                    {t('links.businessPartners')}
+                                </Link>
+                            </li>
+                            <li>
                                 <Link href="/contact" className="text-cream/80 no-underline transition-colors hover:text-gold">
                                     {t('links.contact')}
                                 </Link>

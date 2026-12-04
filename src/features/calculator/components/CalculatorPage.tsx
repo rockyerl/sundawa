@@ -1,11 +1,12 @@
 'use client'
 
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { ArrowUpRight, Calculator, ChevronDown, Info, Printer, RotateCcw } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
 import { buildWhatsAppUrl } from '@/lib/contact'
-import { trackWhatsAppClick } from '@/lib/analytics'
+import { trackCalculatorComplete, trackWhatsAppClick } from '@/lib/analytics'
+import { captureSessionAttribution } from '@/lib/attribution'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
 import {
     CALCULATOR_ASSUMPTIONS,
@@ -24,15 +25,29 @@ export default function CalculatorPage() {
     const [currency, setCurrency] = useState<CalculatorCurrency>(initialCurrency)
     const [inputs, setInputs] = useState<LegacyCostInputs>(DEFAULT_INPUTS_BY_CURRENCY[initialCurrency])
     const [showAssumptions, setShowAssumptions] = useState(false)
+    const hasTrackedCompleteRef = useRef(false)
+
+    useEffect(() => {
+        captureSessionAttribution()
+    }, [])
+
+    const notifyCalculationEvaluated = () => {
+        if (!hasTrackedCompleteRef.current) {
+            hasTrackedCompleteRef.current = true
+            trackCalculatorComplete({ toolId: 'legacy_cost_calculator', locale })
+        }
+    }
 
     const result = useMemo(() => calculateLegacyCost(inputs), [inputs])
 
     const handleCurrencyChange = (nextCurrency: CalculatorCurrency) => {
+        notifyCalculationEvaluated()
         setCurrency(nextCurrency)
         setInputs(DEFAULT_INPUTS_BY_CURRENCY[nextCurrency])
     }
 
     const updateField = (field: keyof LegacyCostInputs, value: string) => {
+        notifyCalculationEvaluated()
         const numeric = Number(value)
         setInputs((prev) => ({
             ...prev,
