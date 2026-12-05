@@ -103,11 +103,11 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
         expect(enMessages.servicesPage.title).not.toBe('What We Offer')
     })
 
-    it('blocks AI-slop buzzwords and structural templates across EN and ID dictionaries (SDG-02)', () => {
+    it('blocks AI-slop buzzwords, disparagement, and unverified absolute metrics across EN and ID dictionaries (SDG-02)', () => {
         const bannedEn =
-            /\b(seamless|seamlessly|cutting-edge|world-class|revolutionary|revolutionize|game-changer|game-changing|next-level|unlock the power|synergy|delve|paradigm shift|unified intelligent ecosystem|not just)\b/i
+            /\b(seamless|seamlessly|cutting-edge|world-class|revolutionary|revolutionize|game-changer|game-changing|next-level|unlock the power|synergy|delve|paradigm shift|unified intelligent ecosystem|not just|isn't just|autonomous hr|convoluted agency|random subcontractors|zero tolerance|99\.98%|99\.99%)\b/i
         const bannedId =
-            /\b(revolusioner|kelas dunia|ekosistem cerdas|terdepan di dunia|sinergi tanpa batas|bukan sekadar)\b/i
+            /\b(revolusioner|kelas dunia|ekosistem cerdas|terdepan di dunia|sinergi tanpa batas|bukan sekadar|bukan hanya|menghilang setelah|tanpa toleransi|gimmick|99[.,]98%|99[.,]99%)\b/i
 
         const enViolations = collectStrings(enMessages).filter(({ text }) => bannedEn.test(text))
         const idViolations = collectStrings(idMessages).filter(({ text }) => bannedId.test(text))
@@ -117,6 +117,10 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
         expect(JSON.stringify(enMessages.products)).not.toContain('Sub-Second')
         expect(JSON.stringify(enMessages.products)).not.toContain('10x Faster')
         expect(JSON.stringify(enMessages.products)).not.toContain('Built In-House')
+        expect(JSON.stringify(enMessages.products)).not.toContain('520+')
+        expect(JSON.stringify(idMessages.products)).not.toContain('520+')
+        expect(enMessages.objections.items).toHaveLength(5)
+        expect(idMessages.objections.items).toHaveLength(5)
     })
 
     it('renders complete consultation and partner forms in SSR HTML without Suspense null bailout (SDG-04, SDG-06)', () => {
@@ -247,5 +251,23 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
         expect(JSON.stringify(idMessages.servicesPage.detail.modernization)).not.toContain(
             'rgustara.my.id',
         )
+    })
+
+    it('declares mandatory HTTP security headers in next.config.ts (SEC-01)', () => {
+        const nextConfigSource = fs.readFileSync(
+            path.resolve(process.cwd(), 'next.config.ts'),
+            'utf8',
+        )
+        for (const headerName of [
+            'X-Content-Type-Options',
+            'X-Frame-Options',
+            'X-XSS-Protection',
+            'Referrer-Policy',
+            'Permissions-Policy',
+            'Strict-Transport-Security',
+            'Content-Security-Policy',
+        ]) {
+            expect(nextConfigSource).toContain(headerName)
+        }
     })
 })

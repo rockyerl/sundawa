@@ -110,26 +110,34 @@
       {
         "num": "04",
         "title": "Tetap Bertanggung Jawab Setelah Peluncuran",
-        "body": "Kami tetap menjalankan, membenahi, dan mengembangkan platform Anda, bukan menghilang setelah peluncuran."
+        "body": "Kami tetap mendampingi pengoperasian, pemeliharaan, dan pengembangan lanjutan platform Anda setelah rilis produksi."
       }
     ]
   },
   "objections": {
-    "heading": "Tapi mengganti sistem kami terdengar berisiko.",
-    "reassuranceLead": "Bisa saja berisiko, jika modernisasi dimulai dengan menulis ulang semuanya.",
-    "reassuranceBody": "Kami mulai dengan memahami ketergantungan sistem, alur kerja penting, data yang ada, dan apa yang sudah diandalkan tim Anda. Dari situ, sistem bisa dimodernisasi secara bertahap, tanpa memaksa bisnis melewati penggantian besar-besaran yang sebenarnya tidak perlu.",
+    "heading": "Risiko mengganti atau memodernisasi sistem dapat dikendalikan.",
+    "reassuranceLead": "Modernisasi bertahap lebih aman dibandingkan menulis ulang seluruh sistem sekaligus.",
+    "reassuranceBody": "Kami memetakan ketergantungan sistem, alur kerja kritis, integrasi aktif, dan data historis sebelum perubahan dimulai. Dengan pendekatan bertahap, sistem bisnis dapat berkembang tanpa menghentikan operasional.",
     "items": [
       {
-        "question": "Kami tidak bisa menghentikan operasional selama pembangunan ulang.",
-        "answer": "Kami rencanakan transisi mengikuti operasional yang sedang berjalan."
+        "question": "Apakah operasional harian harus berhenti selama proses modernisasi atau migrasi?",
+        "answer": "Tidak. Kami merancang transisi secara bertahap (staged rollout / parallel run) dan menyediakan prosedur rollback terdokumentasi sehingga unit operasional tetap bekerja pada sistem yang berjalan."
       },
       {
-        "question": "Sistem lama kami menyimpan data penting selama bertahun-tahun.",
-        "answer": "Kami pertahankan dan migrasikan data yang benar-benar dibutuhkan bisnis."
+        "question": "Bagaimana keamanan data historis bertahun-tahun dari sistem lama?",
+        "answer": "Pada tahap discovery, kami melakukan pemetaan skema, pembersihan data, serta uji migrasi terverifikasi sebelum cutover agar catatan transaksi dan master data tetap utuh dan dapat diaudit."
       },
       {
-        "question": "Kami belum tahu pasti apa yang perlu dibangun ulang.",
-        "answer": "Itulah yang ditentukan pada tahap discovery."
+        "question": "Apakah source code, dokumentasi arsitektur, dan HKI menjadi milik klien?",
+        "answer": "Untuk pengembangan custom system, kepemilikan source code khusus, skema database, dan dokumentasi teknis diserahkan kepada klien sesuai ketentuan kontrak Master Services Agreement (MSA)."
+      },
+      {
+        "question": "Dapatkah sistem di-deploy di infrastruktur on-premise atau private cloud perusahaan dengan NDA?",
+        "answer": "Dapat. Setiap diskusi teknis dapat diawali dengan NDA, dan arsitektur dapat di-deploy di private cloud, VPC perusahaan, maupun server on-premise sesuai kebijakan keamanan informasi klien."
+      },
+      {
+        "question": "Bagaimana dukungan teknis setelah peluncuran dan cakupan SLA-nya?",
+        "answer": "Kami menyediakan opsi Managed Product Engineering dengan cakupan SLA tertulis, waktu respons eskalasi sesuai tingkat urgensi insiden, serta jadwal rilis fitur lanjutan."
       }
     ]
   },
@@ -286,10 +294,10 @@
         "num": "01",
         "name": "DACAR by UNDP",
         "client": "UNDP (United Nations Development Programme)",
-        "tag": "Platform Distribusi Bantuan Digital",
-        "problem": "Penyaluran dana bantuan tunai untuk kegiatan darurat dan terorganisir di lapangan menuntut verifikasi penerima yang ketat, pencegahan duplikasi pencairan, dan audit trail transparan tanpa toleransi keterlambatan data.",
-        "work": "Merancang dan membangun ekosistem aplikasi lintas platform (aplikasi mobile petugas lapangan, portal backoffice admin, microservices backend, serta basis data terenkripsi) dengan kesiapan deployment cloud berstandar internasional.",
-        "result": "Platform berhasil memfasilitasi distribusi dana tunai secara digital dengan verifikasi penerima manfaat real-time, pencatatan transaksi terenkripsi, dan meniadakan proses rekonsiliasi berbasis kertas di lapangan."
+        "tag": "Platform Distribusi Dana Tunai Digital",
+        "problem": "Perluasan aplikasi distribusi dana tunai berbasis kegiatan ke platform digital yang lebih luas menuntut validasi penerima terstruktur, keselarasan lintas komponen aplikasi, dan kesiapan audit.",
+        "work": "Tim Sundawa berkontribusi dalam pengembangan platform lintas perangkat (aplikasi mobile petugas lapangan, portal web backoffice, layanan backend, dan infrastruktur database cloud) melalui PM, analisis sistem, UI/UX, engineering, QA, dan DevOps.",
+        "result": "Berhasil mendukung perluasan kapabilitas platform distribusi dana tunai digital berbasis kegiatan dengan pencatatan transaksi terpusat dan alur verifikasi terintegrasi."
       },
       {
         "slug": "e-office",
@@ -946,7 +954,7 @@
     "title": "Tentang Sundawa Teknologi",
     "profileLabel": "Profil Perusahaan",
     "aboutP1": "PT Sundawa Teknologi Indonesia adalah perusahaan rekayasa teknologi asal Bandung yang merancang dan mengembangkan aplikasi, sistem informasi, dan platform digital misi-kritis untuk korporasi, institusi pemerintah, dan organisasi berskala luas.",
-    "aboutP2": "Sundawa dibangun untuk menjembatani jurang antara kerumitan rekayasa perangkat lunak dan ketenangan operasional klien. Kami meniadakan birokrasi agensi yang berbelit, estimasi yang membingungkan, serta penyerahan proyek ke pihak ketiga secara acak. Kami menggantikannya dengan kolaborasi transparan yang dipimpin langsung oleh praktisi senior, kode berstandar tinggi, dan komitmen jangka panjang.",
+    "aboutP2": "Sundawa dibangun untuk menjembatani kebutuhan rekayasa perangkat lunak yang kompleks dengan keandalan operasional klien. Proyek dijalankan melalui komunikasi terstruktur bersama jajaran teknis senior, cakupan biaya dan jadwal yang jelas, dokumentasi arsitektur menyeluruh, serta akuntabilitas pemeliharaan jangka panjang.",
     "subtitle": "PT Sundawa Teknologi Indonesia adalah perusahaan teknologi yang merancang dan mengembangkan aplikasi, website, dan sistem informasi untuk kebutuhan bisnis dan organisasi. Kami membantu klien menerjemahkan proses operasional menjadi sistem perangkat lunak yang andal dan dipakai langsung oleh tim mereka setiap hari.",
     "heroCtaPrimary": "Jadwalkan Diskusi Proyek",
     "heroCtaSecondary": "Jelajahi Produk & Case Studies",
@@ -1181,23 +1189,23 @@
           }
         ],
         "caseStudy": {
-          "badge": "Studi Kasus Rujukan · Modernisasi Bertahap",
+          "badge": "Studi Kasus Rujukan · Pengembangan Platform Terstruktur",
           "name": "DACAR by UNDP",
           "client": "United Nations Development Programme",
-          "problem": "Penyaluran dana bantuan darurat di lapangan sebelumnya bertumpu pada validasi berbasis kertas yang rawan duplikasi pencairan serta lambat direkonsiliasi.",
-          "role": "Sundawa merancang ulang arsitektur sistem lama menjadi microservices modular, aplikasi mobile petugas lapangan, portal verifikasi berjenjang, dan database terenkripsi.",
+          "problem": "Perluasan aplikasi distribusi dana tunai berbasis kegiatan membutuhkan verifikasi penerima yang konsisten serta sinkronisasi data lapangan ke portal operasional pusat.",
+          "role": "Sundawa berkontribusi dalam pengembangan komponen lintas platform (portal web, layanan backend, aplikasi mobile, QA, dan DevOps) secara terstruktur sesuai kebutuhan operasional program.",
           "metrics": [
             {
-              "value": "0",
-              "label": "Kasus Pencairan Ganda"
+              "value": "Lintas Platform",
+              "label": "Web, Mobile & Layanan Backend"
             },
             {
-              "value": "100%",
-              "label": "Nirkertas & Transparan"
+              "value": "Terintegrasi",
+              "label": "Validasi Penerima & Audit Transaksi"
             },
             {
               "value": "Bertahap",
-              "label": "Cutover Terjadwal Tanpa Gangguan"
+              "label": "Pengembangan Terstruktur Berkelanjutan"
             }
           ],
           "href": "/portfolio/dacar-by-undp"
@@ -1209,7 +1217,7 @@
         "title": "Otomatisasi Alur Kerja & AI",
         "desc": "Kami ubah persetujuan, pelaporan, pengolahan dokumen, input data, dan tugas operasional yang berulang menjadi alur kerja otomatis yang terkendali.",
         "outcome": "Pekerjaan berulang lebih sedikit. Operasional lebih cepat. Kesalahan lebih jarang terjadi.",
-        "details": "Otomatisasi bukan hanya tentang menghilangkan pekerjaan manual. Ini tentang menciptakan alur kerja yang konsisten, terukur, dan bisa dipantau. Kami mengidentifikasi tugas yang berulang, merancang alur otomatis, dan mengintegrasikannya dengan sistem yang sudah ada. AI digunakan ketika benar-benar memberikan nilai, bukan sebagai gimmick.",
+        "details": "Otomatisasi berfokus pada penciptaan alur kerja yang konsisten, terukur, dan dapat diaudit. Kami mengidentifikasi proses manual yang berulang, merancang alur otomatis dengan validasi yang tepat, dan mengintegrasikannya ke sistem yang sudah ada. AI diterapkan ketika memberikan nilai operasional nyata yang dapat diuji.",
         "deliverables": [
           {
             "title": "Peta Alur Kerja & Titik Hambat Operasional",
@@ -1232,16 +1240,16 @@
           "role": "Sundawa membangun sistem alur kerja otomatis berbasis web dengan penomoran surat sistematis, disposisi berjenjang instan, dan pencarian arsip terindeks.",
           "metrics": [
             {
-              "value": "10x",
-              "label": "Lebih Cepat Siklus Disposisi"
+              "value": "Berjenjang",
+              "label": "Alur Disposisi & Persetujuan Digital"
             },
             {
-              "value": "100%",
-              "label": "Audit Trail Status Surat"
+              "value": "Terindeks",
+              "label": "Audit Log Status Surat & Arsip"
             },
             {
-              "value": "0",
-              "label": "Dokumen Tercecer"
+              "value": "RBAC",
+              "label": "Kontrol Akses Per Unit Kerja"
             }
           ],
           "href": "/portfolio/e-office"
@@ -1276,16 +1284,16 @@
           "role": "Sundawa membangun middleware integrasi dua arah yang menghubungkan sensor flow meter IoT, GPS tracker, mobile PWA pengemudi, dan REST API ERP pusat.",
           "metrics": [
             {
-              "value": "< 1 Dtk [Uji Beban]",
-              "label": "Transmisi Webhook IoT (Latensi Uji Staging)"
+              "value": "IoT Webhook",
+              "label": "Transmisi Event Telematika & Antrean Pesan"
             },
             {
-              "value": "3 Sistem",
-              "label": "Terintegrasi Penuh (Sensor IoT, Telematika GPS, REST API ERP)"
+              "value": "3 Layer",
+              "label": "Driver PWA, Telematika GPS & REST API ERP"
             },
             {
-              "value": "100% [Pengujian Demo]",
-              "label": "Rekonsiliasi Otomatis (Uji Bebas Deviasi Data Staging ERP)"
+              "value": "Rekonsiliasi",
+              "label": "Validasi Log OCR, Geofence & ERP Terjadwal"
             }
           ],
           "href": "/products/nawasanga"
@@ -1344,16 +1352,16 @@
           "role": "Sundawa merancang platform operasional custom end-to-end yang menyatukan absensi biometrik IoT, shift management dinamis, ESS mandiri, dan mesin payroll multi-tier.",
           "metrics": [
             {
-              "value": "99.98%",
-              "label": "Presisi Payroll (Audit Internal 2.400+ Sampel)"
+              "value": "Multi-Tier",
+              "label": "Kalkulasi Payroll, PPh21 & BPJS"
             },
             {
-              "value": "10x",
-              "label": "Efisiensi Rekapitulasi HR"
+              "value": "IoT Webhook",
+              "label": "Integrasi Mesin Presensi Biometrik"
             },
             {
-              "value": "< 1 Dtk",
-              "label": "Live Sync Biometrik IoT"
+              "value": "ESS + RBAC",
+              "label": "Portal Mandiri & Persetujuan Berjenjang"
             }
           ],
           "href": "/products/sundawa-people"
@@ -1365,11 +1373,11 @@
         "title": "Managed Product Engineering",
         "desc": "Kami terus memantau, memelihara, mengoptimalkan, dan mengembangkan platform Anda setelah rilis.",
         "outcome": "Satu mitra rekayasa yang tetap bertanggung jawab atas sistem Anda.",
-        "details": "Managed product engineering berarti kami tidak menghilang setelah peluncuran. Kami terus memantau performa, memperbaiki bug, mengoptimalkan kecepatan, dan mengembangkan fitur baru. Anda mendapatkan mitra rekayasa jangka panjang yang memahami sistem Anda dan tetap bertanggung jawab atas kualitasnya.",
+        "details": "Managed product engineering berarti tanggung jawab kami berlanjut setelah sistem resmi dirilis. Kami memantau performa secara berkala, memperbaiki kendala teknis, mengoptimalkan kecepatan, dan mengembangkan fitur baru sesuai prioritas operasional serta kesepakatan SLA.",
         "deliverables": [
           {
             "title": "Perjanjian Tingkat Layanan (SLA) & Cakupan Dukungan",
-            "desc": "Dokumen komitmen resmi jaminan uptime, target waktu respons insiden (15–30 menit untuk isu kritis), dan alokasi jam rekayasa berkala."
+            "desc": "Dokumen komitmen resmi target ketersediaan sistem, waktu respons insiden prioritas, dan alokasi jam rekayasa berkala."
           },
           {
             "title": "Kanal Pelaporan Insiden & Eskalasi Siaga",
@@ -1384,20 +1392,20 @@
           "badge": "Studi Kasus Rujukan · Managed Engineering & Keandalan",
           "name": "Oetomo Hospital Website & Portal",
           "client": "RSGM Oetomo Hospital Bandung",
-          "problem": "Portal layanan rumah sakit menuntut keandalan informasi dokter spesialis dan ketersediaan sistem 24/7 tanpa risiko server down.",
-          "role": "Sundawa mengelola pemeliharaan platform, monitoring stabilitas, optimasi performa berkecepatan tinggi, dan respons siaga insiden.",
+          "problem": "Portal layanan rumah sakit menuntut keandalan informasi jadwal dokter spesialis serta kesiapan pemeliharaan platform secara berkesinambungan.",
+          "role": "Sundawa mengelola pemeliharaan platform, pemantauan stabilitas, optimasi performa aplikasi, dan dukungan eskalasi insiden.",
           "metrics": [
             {
-              "value": "99.99%",
-              "label": "Target Stabilitas Uptime"
+              "value": "SLA Resmi",
+              "label": "Target Ketersediaan Layanan Terkontrak"
             },
             {
-              "value": "< 15 Mnt",
-              "label": "Target Respon Eskalasi Kritis"
+              "value": "Eskalasi",
+              "label": "Penanganan Insiden Kritis Terjadwal"
             },
             {
-              "value": "24/7",
-              "label": "Monitoring Keamanan & Kinerja"
+              "value": "Proaktif",
+              "label": "Pemantauan Stabilitas & Pembaruan Sistem"
             }
           ],
           "href": "/portfolio/oetomo-hospital-website"
@@ -1777,24 +1785,24 @@
           "Driver Mobile PWA Offline + Webhook GPS/ERP"
         ],
         "caseStudy": {
-          "subject": "Operator Armada Logistik, Pertambangan Alat Berat, Perkebunan Sawit, & Industri (520+ Armada Korporat)",
-          "challenge": "Kebocoran solar (solar kencing, struk SPBU fiktif, klaim melebihi kapasitas tangki) menggerus biaya operasional, sementara penyusunan inventarisasi emisi Scope 1 POJK 51 & ISO 14064 secara manual memakan waktu hingga 4 bulan.",
-          "solution": "Nawasanga menggabungkan Driver Mobile PWA (tangkap struk & odometer dalam 20 detik, mendukung offline blank-spot) dengan AI OCR anti-fraud, geofencing SPBU GPS, mesin kalkulasi Scope 1 IPCC Tier-2 (koreksi biodiesel B35/B40), dan generator dossier audit 1-klik.",
+          "subject": "Operator Armada Logistik, Pertambangan Alat Berat, Perkebunan Sawit, & Industri",
+          "challenge": "Kebocoran konsumsi solar (struk tidak valid, pengisian tidak sesuai lokasi, maupun anomali tangki) meningkatkan biaya armada, sementara penyusunan inventarisasi emisi Scope 1 POJK 51 & ISO 14064 secara manual dari spreadsheet menyita waktu tim.",
+          "solution": "Nawasanga menggabungkan Driver Mobile PWA (pengambilan bukti struk & odometer dengan dukungan offline) bersama AI OCR anti-fraud, geofencing titik pengisian, mesin kalkulasi Scope 1 IPCC Tier-2 (koreksi biodiesel B35/B40), dan generator kertas kerja audit.",
           "architecture": "Platform multi-tenant dengan isolasi data Row-Level Security dan 5-level RBAC, terintegrasi ke penyedia telematika GPS (Geotab, Cartrack, EasyGo), webhook ERP (SAP/Oracle), serta OpenAPI/Swagger.",
-          "impact": "Menggabungkan pelacakan anti-fraud SPBU, AI OCR, dan pelaporan Scope 1 B35/B40 otomatis dalam satu alur kerja terpadu. Angka skenario pemangkasan kebocoran BBM 24,6% (hemat Rp 840 Jt/thn pada 420 truk) dan efisiensi HSD 14,2% (280 unit tambang) merupakan hasil kalkulasi pemodelan simulasi matematis berbasis profil konsumsi armada.",
+          "impact": "Menyatukan pelacakan transaksi SPBU, validasi OCR/geofence, dan pelaporan Scope 1 B35/B40 otomatis dalam satu alur kerja terpadu. Skenario berikut merupakan pemodelan simulasi alur kerja (bukan klaim hasil historis klien) untuk mengilustrasikan rancangan evaluasi armada.",
           "highlights": [
-            "[Simulasi] Potensi penghematan BBM hingga Rp 4,8 Miliar/thn pada model agregat 520+ armada",
-            "Kalkulasi 32.400 Ton CO₂e teraudit berbasis faktor emisi IPCC Tier-2",
-            "Otomatisasi dossier ESG memangkas waktu kompilasi dokumen dari 4 bulan ke 3 menit"
+            "[Simulasi] Pemodelan deteksi anomali konsumsi BBM dan kecocokan lokasi pengisian armada",
+            "Kalkulasi faktor emisi Scope 1 IPCC Tier-2 termasuk penyesuaian biodiesel B35/B40",
+            "Ekspor terstruktur kertas kerja audit untuk kebutuhan KAN, POJK 51, dan KLHK SIGN-SMART"
           ],
           "scenarios": [
             {
-              "title": "PT Nusantara Logistik Prima (Skenario Simulasi: 420 Truk)",
-              "outcome": "[Simulasi Model] Pemodelan pemangkasan 24,6% kebocoran BBM (proyeksi penghematan Rp 840 Jt/thn dari pencegahan ~Rp 70 Jt/bln klaim fiktif), simulasi audit 4 bulan → 3 menit, dan pemenuhan syarat Green Financing."
+              "title": "Skenario Simulasi Armada Logistik (~420 Truk)",
+              "outcome": "[Simulasi Alur Kerja] Memodelkan pengurangan ketidaksesuaian struk pengisian melalui validasi AI OCR, pencocokan GPS geofence, serta penyusunan draf laporan GRK siap verifikasi."
             },
             {
-              "title": "PT Borneo Prima Mining (Skenario Simulasi: 280 Alat Berat)",
-              "outcome": "[Simulasi Model] Pemodelan penekanan pemborosan HSD 14,2% (proyeksi efisiensi Rp 2,4 Miliar/kuartal pada basis konsumsi 177.500 liter/bln) dengan kepatuhan pelaporan SIMPEL & PROPER."
+              "title": "Skenario Simulasi Alat Berat Tambang (~280 Unit)",
+              "outcome": "[Simulasi Alur Kerja] Memodelkan pencatatan pemakaian HSD di area blank-spot dengan mode offline PWA dan agregasi data pelaporan periodik SIMPEL & PROPER."
             }
           ]
         }
@@ -1840,23 +1848,23 @@
       },
       "sundawa-people": {
         "name": "SUNDAWA People",
-        "sector": "Enterprise Autonomous HR & Payroll",
+        "sector": "Enterprise HRIS & Payroll Operations",
         "tagline": "HR, Absensi & Payroll dalam Satu Sistem",
-        "summary": "Platform HRIS dan operasional tenaga kerja enterprise yang mengotomatiskan payroll multi-tier, sinkronisasi mesin sidik jari biometrik instan, manajemen shift cerdas, serta ESS mandiri dalam enkripsi TLS 1.3, perlindungan data AES-256, dan kontrol akses berbasis peran (RBAC).",
+        "summary": "Platform HRIS dan operasional tenaga kerja yang mendukung perhitungan payroll multi-tier, sinkronisasi webhook mesin presensi biometrik, manajemen shift, serta portal ESS mandiri dengan kontrol akses berbasis peran (RBAC) dan dukungan praktik keamanan standar.",
         "badgeMetric": "Mendukung Penerapan ISO/IEC 27001",
-        "accessNote": "Aplikasi ini merupakan portal HRIS operasional terproteksi. Tautan mengarah ke gerbang login resmi (TLS 1.3 & AES-256); akses penuh diperuntukkan bagi karyawan dan tim HR berwenang.",
+        "accessNote": "Aplikasi ini merupakan portal HRIS operasional terproteksi. Tautan mengarah ke gerbang login resmi dengan transport HTTPS/TLS terenkripsi; akses penuh diperuntukkan bagi karyawan dan tim HR berwenang.",
         "modules": [
           "Otomatisasi Payroll Multi-Tier & Perhitungan PPh21/BPJS",
           "Sinkronisasi Webhook Perangkat Absensi Biometrik IoT & Geofencing",
           "Manajemen Shift & Multi-Branch Approval Workflow",
-          "Portal ESS Mandiri & Hak Akses Berperan / TLS 1.3"
+          "Portal ESS Mandiri & Kontrol Akses Berbasis Peran (RBAC)"
         ],
         "caseStudy": {
-          "subject": "Perusahaan multi-cabang, institusi enterprise, & tim People Operations skala nasional",
-          "challenge": "Pengelolaan ribuan karyawan lintas cabang dengan variasi pola shift kerja, kalkulasi payroll kompleks (lembur, potongan pinjaman, PPh21, BPJS), dan data mesin absensi terpisah kerap memakan waktu berhari-hari serta rentan selisih hitung.",
-          "solution": "SUNDAWA People mengintegrasikan webhook mesin sidik jari biometrik secara instan (< 1 detik), mesin payroll otomatis dengan akurasi teruji 99,98% (berdasarkan audit internal Q1–Q3 2026 pada 2.400+ slip gaji), approval lembur/cuti multi-level, dan portal Employee Self-Service (ESS) terenkripsi.",
-          "architecture": "Arsitektur Next.js enterprise modern terenkripsi end-to-end (TLS 1.3 & AES-256), antrean data presensi IoT real-time, dan isolasi data perusahaan tingkat tinggi. SUNDAWA People mendukung penerapan kontrol keamanan informasi organisasi dalam kerangka ISO/IEC 27001, antara lain melalui pengaturan hak akses berdasarkan peran dan persetujuan berjenjang.",
-          "impact": "Mempercepat siklus rekapitulasi HR hingga 10x lebih cepat, meniadakan selisih payroll manual, dan menghadirkan visibilitas kehadiran ribuan staf secara real-time antar-cabang.",
+          "subject": "Perusahaan multi-cabang, institusi operasional, & tim People Operations skala nasional",
+          "challenge": "Pengelolaan karyawan lintas cabang dengan variasi pola shift kerja, komponen payroll kompleks (lembur, potongan pinjaman, PPh21, BPJS), dan data mesin presensi terpisah kerap menyita waktu rekonsiliasi tim HR.",
+          "solution": "SUNDAWA People mengintegrasikan webhook mesin presensi biometrik secara otomatis, mesin kalkulasi payroll bertingkat dengan validasi formula terpusat, persetujuan lembur/cuti multi-level, dan portal Employee Self-Service (ESS).",
+          "architecture": "Arsitektur Next.js dengan isolasi data tenant, transport HTTPS terenkripsi pada deployment produksi, antrean pemrosesan data presensi IoT, dan kontrol akses berbasis peran. SUNDAWA People mendukung penerapan kontrol keamanan informasi organisasi dalam kerangka ISO/IEC 27001, antara lain melalui pengaturan hak akses berdasarkan peran dan persetujuan berjenjang.",
+          "impact": "Menyatukan pencatatan presensi lintas cabang, alur persetujuan, dan perhitungan payroll dalam satu sistem terpusat sehingga meminimalkan proses rekapitulasi manual antar-spreadsheet.",
           "highlights": [
             "Perhitungan payroll bertingkat dengan audit log & jejak persetujuan",
             "Sinkronisasi webhook perangkat absensi biometrik IoT ke modul SDM",
@@ -1865,11 +1873,11 @@
           "scenarios": [
             {
               "title": "Operasional Multi-Cabang & Shift Kompleks",
-              "outcome": "Sinkronisasi absensi real-time dari puluhan cabang ke pusat tanpa rekap manual akhir bulan."
+              "outcome": "Sinkronisasi catatan presensi dari berbagai cabang langsung ke portal pusat HR tanpa rekap file manual."
             },
             {
-              "title": "Payroll Bulanan Skala Ribuan Karyawan (Pengujian Internal)",
-              "outcome": "Kalkulasi gaji pokok, lembur, potongan PPh21/BPJS, dan slip gaji digital selesai dalam hitungan menit dengan akurasi 99,98% (berdasarkan pengujian internal periode Januari–September 2026 pada 2.400+ data slip gaji karyawan, mengukur deviasi antara kalkulasi formula sistem terhadap verifikasi manual HR)."
+              "title": "Payroll Bulanan Skala Multi-Cabang",
+              "outcome": "Kalkulasi gaji pokok, lembur, potongan PPh21/BPJS, dan penerbitan slip gaji digital dijalankan menggunakan formula terpusat dengan jejak persetujuan berjenjang untuk tinjauan tim HR."
             }
           ]
         },
@@ -3202,7 +3210,7 @@
           "Peta Jalan Modernisasi Bertahap Tanpa Gangguan Produksi"
         ],
         "proofTitle": "Platform Referensi: SUNDAWA People HRIS & Modernisasi Sistem Operasional",
-        "proofSummary": "Pengalaman membangun otomatisasi SDM/payroll multi-cabang (diuji internal pada 2.400+ data slip gaji) serta integrasi alur kerja industri untuk menggantikan proses manual.",
+        "proofSummary": "Pengalaman membangun otomatisasi SDM/payroll multi-cabang melalui SUNDAWA People serta integrasi alur kerja industri untuk menggantikan proses rekonsiliasi manual.",
         "proofCta": "Lihat SUNDAWA People",
         "secondaryProofCta": "Hitung Biaya Sistem Lama"
       },
@@ -3312,10 +3320,10 @@
         "summary": "Bermitra dengan lembaga internasional, program pembangunan, dan mitra konsultan global untuk membangun ekosistem aplikasi lintas platform yang transparan dan siap diaudit.",
         "typicalSystems": "Platform Distribusi Bantuan Digital, Aplikasi Mobile Petugas Lapangan, Portal Backoffice & Audit Transaksi.",
         "deploymentModel": "Cloud Berstandar Internasional (Multi-Region / Enkripsi Penuh) & Dukungan Offline-Resilient.",
-        "governanceFocus": "Zero duplikasi data, verifikasi identitas penerima, transparansi jejak audit, serta kolaborasi lintas zona waktu.",
+        "governanceFocus": "Pencegahan duplikasi transaksi, validasi identitas penerima, transparansi jejak audit, serta kolaborasi lintas zona waktu.",
         "challengePairs": [
           {
-            "challenge": "Distribusi bantuan atau operasional lapangan membutuhkan verifikasi penerima yang ketat tanpa toleransi duplikasi atau manipulasi.",
+            "challenge": "Distribusi bantuan atau operasional lapangan membutuhkan verifikasi penerima yang konsisten untuk mencegah duplikasi atau manipulasi data.",
             "architecture": "Ekosistem mobile petugas lapangan + backend tervalidasi dengan pencatatan transaksi real-time, verifikasi berlapis, dan audit trail tidak dapat diubah."
           },
           {
@@ -3333,8 +3341,8 @@
           "Dokumentasi Teknis & Keamanan Berbahasa Inggris",
           "Dukungan Co-Delivery bersama Tim Program Internasional"
         ],
-        "proofTitle": "Rekam Jejak Terverifikasi: DACAR by UNDP (Platform Distribusi Bantuan Digital)",
-        "proofSummary": "Sundawa merancang dan membangun ekosistem lintas platform DACAR untuk UNDP (United Nations Development Programme) guna menghadirkan distribusi bantuan tunai digital yang akuntabel.",
+        "proofTitle": "Rekam Jejak: DACAR by UNDP (Platform Distribusi Dana Tunai Digital)",
+        "proofSummary": "Sundawa berkontribusi dalam pengembangan ekosistem lintas platform DACAR untuk UNDP (United Nations Development Programme) melalui manajemen proyek, analisis sistem, UI/UX, rekayasa web/mobile/backend, QA, dan DevOps.",
         "proofCta": "Lihat Portfolio DACAR by UNDP",
         "secondaryProofCta": "Pelajari Program Kemitraan"
       }

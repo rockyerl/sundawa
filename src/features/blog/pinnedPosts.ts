@@ -174,7 +174,7 @@ Dalam praktik rekayasa sistem, keterlambatan dan pembengkakan anggaran proyek mo
 Ketika sistem yang telah beroperasi selama 5 hingga 10 tahun akan dipindahkan atau dirancang ulang, banyak logika bisnis informal dan keterkaitan data yang tidak terdokumentasi dalam SOP resmi. Berikut adalah 5 hal fundamental yang wajib disiapkan tim Anda sebelum meluncurkan inisiatif migrasi sistem.
 </p>
 
-<h2>1. Audit Ketergantungan Nyata (Bukan Hanya Dokumen SOP)</h2>
+<h2>1. Audit Ketergantungan Teknis dan Operasional Nyata</h2>
 <p>
 Dalam sistem lama, sering kali terdapat <em>stored procedure</em>, <em>trigger</em> tersembunyi, atau skrip otomatisasi di server lokal yang dibuat tahun-tahun lalu dan tidak tercatat dalam dokumentasi awal.
 </p>

@@ -65,6 +65,35 @@ const nextConfig: NextConfig = {
                         key: 'X-XSS-Protection',
                         value: '1; mode=block',
                     },
+                    {
+                        key: 'Referrer-Policy',
+                        value: 'strict-origin-when-cross-origin',
+                    },
+                    {
+                        key: 'Permissions-Policy',
+                        value: 'camera=(), microphone=(), geolocation=(), browsing-topics=()',
+                    },
+                    {
+                        key: 'Strict-Transport-Security',
+                        value: 'max-age=63072000; includeSubDomains',
+                    },
+                    {
+                        key: 'Content-Security-Policy',
+                        value: [
+                            "default-src 'self'",
+                            "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://widget.clutch.co",
+                            "style-src 'self' 'unsafe-inline'",
+                            "img-src 'self' data: blob: https://cdn.simpleicons.org https://*.supabase.co https://www.google-analytics.com https://www.googletagmanager.com https://*.clutch.co",
+                            "font-src 'self' data:",
+                            "connect-src 'self' https://*.supabase.co https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.clutch.co",
+                            "frame-src 'self' https://widget.clutch.co https://clutch.co",
+                            "frame-ancestors 'none'",
+                            "base-uri 'self'",
+                            "form-action 'self'",
+                            "object-src 'none'",
+                            'upgrade-insecure-requests',
+                        ].join('; '),
+                    },
                 ],
             },
             {

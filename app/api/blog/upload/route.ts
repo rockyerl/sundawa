@@ -3,6 +3,13 @@ import { NextRequest, NextResponse } from 'next/server'
 import { requireAdminAuth } from '@/lib/adminAuth'
 import { supabase } from '@/lib/supabase'
 
+const ALLOWED_IMAGE_MIME_TO_EXT: Record<string, string> = {
+    'image/png': 'png',
+    'image/jpeg': 'jpg',
+    'image/webp': 'webp',
+    'image/avif': 'avif',
+}
+
 export async function POST(request: NextRequest) {
     const unauthorized = requireAdminAuth(request)
     if (unauthorized) return unauthorized
@@ -14,9 +21,13 @@ export async function POST(request: NextRequest) {
         return NextResponse.json({ error: 'No file provided' }, { status: 400 })
     }
 
-    // Validate file type
-    if (!file.type.startsWith('image/')) {
-        return NextResponse.json({ error: 'File must be an image' }, { status: 400 })
+    // Validate against strict raster allowlist (blocks SVG XSS vectors)
+    const fileExt = ALLOWED_IMAGE_MIME_TO_EXT[file.type]
+    if (!fileExt) {
+        return NextResponse.json(
+            { error: 'File must be a PNG, JPEG, WebP, or AVIF image' },
+            { status: 400 },
+        )
     }
 
     // Validate file size (max 5MB)
@@ -24,8 +35,7 @@ export async function POST(request: NextRequest) {
         return NextResponse.json({ error: 'File size must be under 5MB' }, { status: 400 })
     }
 
-    // Generate unique filename
-    const fileExt = file.name.split('.').pop() || 'png'
+    // Generate unique filename derived from verified MIME type
     const fileName = `${randomUUID()}.${fileExt}`
 
     // Upload to Supabase Storage

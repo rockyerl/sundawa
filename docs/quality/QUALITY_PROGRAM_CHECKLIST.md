@@ -17,3 +17,4 @@
 | **P3** | Design consistency & visual tokens sync | **DONE (Tokens & Code)** · Live browser visual regression `NOT_RUN` | `DESIGN.md`, `app/globals.css`, `docs/brand/DESIGN_SYSTEM.md` |
 | **P4** | Blog editorial E-E-A-T, trade-offs & primary references | **DONE** | `src/features/blog/pinnedPosts.ts`, `BlogPostDetail.tsx` |
 | **P4** | Permanent documentation standard in `AGENTS.md` & `docs/` | **DONE** | `AGENTS.md`, `docs/{brand,content,marketing,quality}/` |
+| **P4** | Formal audit report, 20-domain backlog, changelog & reproducible test report | **DONE** | `docs/quality/WEBSITE_AUDIT_REPORT.md`, `docs/quality/WEBSITE_IMPROVEMENT_BACKLOG.md`, `docs/quality/TEST_REPORT.md`, `CHANGELOG.md` |

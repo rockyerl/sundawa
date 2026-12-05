@@ -110,26 +110,34 @@
       {
         "num": "04",
         "title": "Stay After Launch",
-        "body": "We can continue running, improving, and expanding the platform instead of disappearing after deployment."
+        "body": "We continue supporting operations, maintenance, and ongoing platform improvements after production release."
       }
     ]
   },
   "objections": {
-    "heading": "But replacing our system sounds risky.",
-    "reassuranceLead": "It can be, if modernization starts with rewriting everything.",
-    "reassuranceBody": "We start by understanding dependencies, critical workflows, existing data, and what your team already relies on. From there, the system can be modernized incrementally instead of forcing the business through an unnecessary big-bang replacement.",
+    "heading": "Modernizing existing systems can remain predictable and controlled.",
+    "reassuranceLead": "Staged modernization reduces operational risk compared with rewriting everything at once.",
+    "reassuranceBody": "We map system dependencies, critical workflows, live integrations, and historical records before engineering begins so business platforms evolve alongside live operations.",
     "items": [
       {
-        "question": "We can't stop operations while rebuilding.",
-        "answer": "Plan the transition around live operations."
+        "question": "Does daily operations need to pause during modernization or migration?",
+        "answer": "No. We plan staged rollouts and parallel runs around active operations, supported by documented rollback procedures."
       },
       {
-        "question": "Our old system contains years of important data.",
-        "answer": "Preserve and migrate what the business actually needs."
+        "question": "How do you protect years of historical business data during migration?",
+        "answer": "During discovery, we map legacy schemas, clean inconsistent records, and execute verified test migrations before production cutover."
       },
       {
-        "question": "We don't know exactly what should be rebuilt.",
-        "answer": "That's what the discovery stage determines."
+        "question": "Who owns the source code, architecture documentation, and custom IP?",
+        "answer": "For custom development engagements, bespoke source code, schemas, and technical documentation are transferred to the client under agreed Master Services Agreement (MSA) terms."
+      },
+      {
+        "question": "Can you deploy into our private cloud or on-premise infrastructure under an NDA?",
+        "answer": "Yes. Technical discovery can start under a mutual NDA, and solutions can deploy into client-managed cloud VPCs or on-premise environments."
+      },
+      {
+        "question": "What post-launch support and SLA coverage are available?",
+        "answer": "We offer structured Managed Product Engineering plans with written SLA scopes, incident escalation paths, and scheduled enhancement sprints."
       }
     ]
   },
@@ -286,10 +294,10 @@
         "num": "01",
         "name": "DACAR by UNDP",
         "client": "UNDP (United Nations Development Programme)",
-        "tag": "Digital Cash Disbursement Platform",
-        "problem": "Event-based cash fund distribution for organized field operations required strict compliance, rigorous recipient identity validation, and transparent audit trails with zero tolerance for delays or duplicate disbursements.",
-        "work": "Architected and engineered a comprehensive cross-platform digital ecosystem (field officer mobile app, administrative web portal, resilient backend services, and encrypted database infrastructure) ready for international cloud deployment standards.",
-        "result": "Successfully deployed an accountable digital disbursement platform featuring real-time recipient verification, complete transaction audit trails, and zero manual paper reconciliation in the field."
+        "tag": "Digital Cash Fund Distribution Platform",
+        "problem": "Extending an event-based cash fund distribution app into a broader digital platform required consistent recipient validation, synchronized web/mobile workflows, and audit readiness.",
+        "work": "Sundawa contributed to building the cross-platform application ecosystem (field officer mobile app, backoffice web portal, backend services, and cloud database infrastructure) across PM, system analysis, UI/UX, engineering, QA, and DevOps.",
+        "result": "Supported the expansion of digital cash fund distribution capabilities for organized operational events with centralized transaction tracking and structured verification flows."
       },
       {
         "slug": "e-office",
@@ -946,7 +954,7 @@
     "title": "About Sundawa Teknologi",
     "profileLabel": "Company Profile",
     "aboutP1": "PT Sundawa Teknologi Indonesia is a Bandung-based technology engineering company that designs and builds mission-critical applications, enterprise information systems, and digital platforms for corporations, government institutions, and international organizations.",
-    "aboutP2": "Sundawa was founded to bridge the gap between complex software engineering and genuine client peace of mind. We eliminate convoluted agency bureaucracies, opaque estimates, and handoffs to random subcontractors. We replace them with transparent senior-led collaboration, high-standard code quality, and dependable long-term accountability.",
+    "aboutP2": "Sundawa was founded to bridge the gap between complex software engineering and reliable client operations. Engagements are run with structured communication led directly by senior practitioners, transparent scoping and budgets, thorough architecture documentation, and long-term maintenance accountability.",
     "subtitle": "PT Sundawa Teknologi Indonesia is an engineering company designing applications and information systems for businesses and organizations. We help clients transform operational workflows into dependable software systems used daily by their teams.",
     "heroCtaPrimary": "Schedule Executive Discussion",
     "heroCtaSecondary": "Explore Products & Case Studies",
@@ -1181,23 +1189,23 @@
           }
         ],
         "caseStudy": {
-          "badge": "Reference Case Study · Phased Modernization",
+          "badge": "Reference Case Study · Structured Platform Expansion",
           "name": "DACAR by UNDP",
           "client": "United Nations Development Programme",
-          "problem": "Field emergency cash distribution previously relied on paper-based validation susceptible to double-disbursement and slow reconciliation cycles.",
-          "role": "Sundawa re-architected legacy infrastructure into modular microservices, field mobile applications, tiered verification backoffice, and encrypted databases.",
+          "problem": "Expanding an event-based digital cash fund distribution application required consistent field verification and synchronized administrative records across web and mobile clients.",
+          "role": "Sundawa contributed cross-platform engineering across web portal, backend services, mobile applications, QA, and DevOps aligned with program operations.",
           "metrics": [
             {
-              "value": "0",
-              "label": "Duplicate Disbursements"
+              "value": "Cross-Platform",
+              "label": "Web, Mobile & Backend Services"
             },
             {
-              "value": "100%",
-              "label": "Paperless & Transparent"
+              "value": "Auditable",
+              "label": "Structured Validation & Transaction Logs"
             },
             {
               "value": "Phased",
-              "label": "Controlled Cutover Execution"
+              "label": "Controlled Iterative Rollout"
             }
           ],
           "href": "/portfolio/dacar-by-undp"
@@ -1209,7 +1217,7 @@
         "title": "Workflow Automation & AI",
         "desc": "We transform approvals, reporting, document processing, data entry, and repetitive operational tasks into controlled automated workflows.",
         "outcome": "Less repetitive work. Faster operations. Fewer errors.",
-        "details": "Automation isn't just about eliminating manual work. It's about creating consistent, measurable, and monitorable workflows. We identify repetitive tasks, design automated flows, and integrate them with existing systems. AI is used when it truly adds value, not as a gimmick.",
+        "details": "Automation focuses on building consistent, measurable, and monitorable operational workflows. We map repetitive manual steps, design validated automated flows, and integrate them cleanly with existing platforms. AI is applied where it delivers verifiable operational value.",
         "deliverables": [
           {
             "title": "Workflow & Bottleneck Diagnostic Map",
@@ -1232,16 +1240,16 @@
           "role": "Sundawa developed an automated web workflow with systematic letter numbering, instant hierarchical routing, and indexed digital archiving.",
           "metrics": [
             {
-              "value": "10x",
-              "label": "Faster Routing Cycle"
+              "value": "Tiered",
+              "label": "Automated Disposition & Approval Flow"
             },
             {
-              "value": "100%",
-              "label": "Digital Status Audit Trail"
+              "value": "Indexed",
+              "label": "Digital Archive & Status Audit Trail"
             },
             {
-              "value": "0",
-              "label": "Lost Documents"
+              "value": "RBAC",
+              "label": "Role-Based Departmental Access Control"
             }
           ],
           "href": "/portfolio/e-office"
@@ -1276,16 +1284,16 @@
           "role": "Sundawa engineered bi-directional middleware bridging IoT flow meter sensors, GPS telematics, driver PWA apps, and central ERP REST APIs.",
           "metrics": [
             {
-              "value": "< 1 Sec [Load Test]",
-              "label": "IoT Webhook Transmission (Staging Latency Benchmark)"
+              "value": "IoT Webhook",
+              "label": "Telemetry Event Ingestion & Message Queues"
             },
             {
-              "value": "3 Systems",
-              "label": "Fully Integrated (IoT Sensors, GPS Telematics, ERP REST API)"
+              "value": "3 Layers",
+              "label": "Driver PWA, GPS Telematics & ERP REST API"
             },
             {
-              "value": "100% [Demo Test]",
-              "label": "Automated Reconciliation (Zero-Deviation Staging ERP Benchmark)"
+              "value": "Reconciled",
+              "label": "Scheduled OCR, Geofence & ERP Sync Logs"
             }
           ],
           "href": "/products/nawasanga"
@@ -1344,16 +1352,16 @@
           "role": "Sundawa designed an end-to-end custom workforce platform unifying IoT biometric clock-ins, dynamic shift scheduling, self-service ESS, and multi-tier payroll.",
           "metrics": [
             {
-              "value": "99.98%",
-              "label": "Payroll Precision (Internal Audit of 2,400+ Samples)"
+              "value": "Multi-Tier",
+              "label": "Payroll, Tax & Benefit Calculation"
             },
             {
-              "value": "10x",
-              "label": "HR Reconciliation Efficiency"
+              "value": "IoT Webhook",
+              "label": "Biometric Attendance Integration"
             },
             {
-              "value": "< 1 Sec",
-              "label": "Live IoT Biometric Sync"
+              "value": "ESS + RBAC",
+              "label": "Self-Service Portal & Tiered Approvals"
             }
           ],
           "href": "/products/sundawa-people"
@@ -1365,11 +1373,11 @@
         "title": "Managed Product Engineering",
         "desc": "We continue monitoring, maintaining, optimizing, and developing your platform after release.",
         "outcome": "One engineering partner that stays accountable for your system.",
-        "details": "Managed product engineering means we don't disappear after launch. We continue monitoring performance, fixing bugs, optimizing speed, and developing new features. You get a long-term engineering partner that understands your system and stays accountable for its quality.",
+        "details": "Managed product engineering means our responsibility continues after production release. We monitor system stability, resolve technical issues, optimize runtime speed, and deliver incremental enhancements under agreed governance and SLA terms.",
         "deliverables": [
           {
             "title": "Service Level Agreement (SLA) & Support Scope",
-            "desc": "Formal commitment covering uptime guarantees, incident response timeframes (15–30 mins for critical issues), and allocated engineering hours."
+            "desc": "Written commitment covering target availability, priority incident response timeframes, and allocated monthly engineering capacity."
           },
           {
             "title": "Dedicated Incident Desk & Escalation Matrix",
@@ -1384,20 +1392,20 @@
           "badge": "Reference Case Study · Managed Engineering & Reliability",
           "name": "Oetomo Hospital Website & Portal",
           "client": "RSGM Oetomo Hospital Bandung",
-          "problem": "Healthcare portal requires high availability for specialist scheduling and patient queries around the clock with zero tolerance for downtime.",
-          "role": "Sundawa manages continuous platform engineering, stability monitoring, high-speed performance tuning, and standby incident response.",
+          "problem": "Healthcare portal requires dependable availability for specialist scheduling and patient information supported by responsive ongoing maintenance.",
+          "role": "Sundawa manages continuous platform engineering, stability monitoring, performance tuning, and incident response.",
           "metrics": [
             {
-              "value": "99.99%",
-              "label": "Target Uptime Stability"
+              "value": "Written SLA",
+              "label": "Contracted Availability & Maintenance Scope"
             },
             {
-              "value": "< 15 Min",
-              "label": "Critical Response Target"
+              "value": "Escalation",
+              "label": "Scheduled Critical Incident Response"
             },
             {
-              "value": "24/7",
-              "label": "Continuous Security Monitoring"
+              "value": "Proactive",
+              "label": "Continuous Stability & Release Governance"
             }
           ],
           "href": "/portfolio/oetomo-hospital-website"
@@ -1777,24 +1785,24 @@
           "Offline Driver Mobile PWA + GPS / ERP Webhooks"
         ],
         "caseStudy": {
-          "subject": "Logistics Fleets, Heavy Mining, Palm Plantations & Industrial Operations (520+ Corporate Fleets)",
-          "challenge": "Diesel theft (fake SPBU receipts, fuel siphoning, and over-tank billing) drains fleet budgets, while manual spreadsheet Scope 1 GHG audits for POJK 51 and ISO 14064-1 take up to 4 months per reporting cycle.",
-          "solution": "Nawasanga combines an offline-ready Driver Mobile PWA (20-second receipt & odometer capture) with AI OCR verification, SPBU GPS geofencing, IPCC Tier-2 calculations (including B35/B40 biodiesel factors), and 1-click audit workpapers.",
+          "subject": "Logistics Fleets, Heavy Mining, Palm Plantations & Industrial Operations",
+          "challenge": "Fuel discrepancies (invalid receipts, off-route refueling, and tank capacity mismatches) increase fleet costs, while compiling POJK 51 & ISO 14064 Scope 1 GHG inventories across spreadsheets delays verification.",
+          "solution": "Nawasanga combines an offline-ready Driver Mobile PWA (receipt & odometer capture in the field) with AI OCR checks, refueling geofencing, IPCC Tier-2 calculations (including B35/B40 biodiesel factors), and structured audit workpaper exports.",
           "architecture": "Multi-tenant enterprise platform with Row-Level Security, 5-level RBAC, GPS telematics integrations (Geotab, Cartrack, EasyGo), ERP webhooks (SAP/Oracle), and OpenAPI/Swagger endpoints.",
-          "impact": "Unifies fueling anti-fraud telemetry, AI OCR, and Scope 1 B35/B40 reporting into one automated workflow. Scenario figures modeling 24.6% leakage reduction (IDR 840M/yr saved for 420 trucks) and 14.2% HSD efficiency (280 mining units) represent mathematical simulation models based on fleet consumption profiles.",
+          "impact": "Unifies fueling verification telemetry, AI OCR, and Scope 1 B35/B40 reporting into one integrated workflow. The scenarios below are illustrative workflow simulations (not historical customer outcome claims) used to demonstrate evaluation scope.",
           "highlights": [
-            "[Simulation] Projected fuel leakage mitigation up to IDR 4.8B/yr across aggregate 520+ fleet model",
-            "32,400 Tons CO₂e calculation audited under IPCC Tier-2 emission factors",
-            "ESG dossier automation cuts document preparation from 4 months to 3 minutes"
+            "[Simulation] Workflow modeling for fuel anomaly detection and geofenced receipt checks",
+            "IPCC Tier-2 Scope 1 GHG emission calculations including B35/B40 biodiesel factors",
+            "Structured audit dossier exports supporting KAN, POJK 51, and KLHK SIGN-SMART"
           ],
           "scenarios": [
             {
-              "title": "PT Nusantara Logistik Prima (Simulation Model: 420 Trucks)",
-              "outcome": "[Simulation Model] Modeled reduction of 24.6% fuel leakage (projected savings of IDR 840M/yr by preventing ~IDR 70M/mo fraudulent receipts), simulated 4 months → 3 mins audit prep, and Green Financing qualification."
+              "title": "Logistics Fleet Scenario (~420 Trucks · Workflow Simulation)",
+              "outcome": "[Workflow Simulation] Models anomaly alerts on refueling receipts via AI OCR + GPS geofence matching alongside structured Scope 1 GHG draft inventories."
             },
             {
-              "title": "PT Borneo Prima Mining (Simulation Model: 280 Heavy Units)",
-              "outcome": "[Simulation Model] Modeled 14.2% HSD waste reduction (projected efficiency of IDR 2.4B/quarter on 177,500 L/mo consumption base) aligned with SIMPEL reporting."
+              "title": "Heavy Mining Fleet Scenario (~280 Heavy Units · Workflow Simulation)",
+              "outcome": "[Workflow Simulation] Models offline-capable PWA HSD fuel capture in low-connectivity zones paired with periodic SIMPEL & PROPER reporting aggregation."
             }
           ]
         }
@@ -1840,23 +1848,23 @@
       },
       "sundawa-people": {
         "name": "SUNDAWA People",
-        "sector": "Enterprise Autonomous HR & Payroll",
+        "sector": "Enterprise HRIS & Payroll Operations",
         "tagline": "HR, Attendance & Payroll in One System",
-        "summary": "Enterprise HRIS and workforce operating system that automates multi-tier payroll, instant biometric IoT sync, intelligent shift scheduling, and self-service ESS with TLS 1.3 transport encryption, AES-256 data protection, and role-based access control.",
+        "summary": "HRIS and workforce operations platform managing multi-tier payroll, biometric attendance webhook sync, shift scheduling, and self-service ESS with role-based access control (RBAC) and encrypted transport configurations.",
         "badgeMetric": "Supports ISO/IEC 27001 Implementation",
-        "accessNote": "This application is a secured operational HRIS portal. The link leads to the official login gateway (TLS 1.3 & AES-256); full access is restricted to authorized employees and HR personnel.",
+        "accessNote": "This application is a protected operational HRIS portal. The link leads to the official login gateway over encrypted HTTPS/TLS transport; full access is restricted to authorized employees and HR personnel.",
         "modules": [
           "Multi-Tier Automated Payroll & Tax/Benefit Deductions",
           "Biometric IoT Webhook Attendance Sync & Geofenced Check-in",
           "Dynamic Shift Management & Multi-Branch Approval Flows",
-          "Employee Self-Service (ESS) Portal with Granular Access & TLS 1.3"
+          "Employee Self-Service (ESS) Portal with Role-Based Access Control"
         ],
         "caseStudy": {
           "subject": "Multi-branch enterprises, growing corporations, and national People Operations teams",
-          "challenge": "Managing distributed workforce operations with complex shift rotations, intricate payroll components (overtime, loan deductions, taxes), and disconnected biometric attendance logs causes operational lag and reconciliation errors.",
-          "solution": "SUNDAWA People delivers instant biometric IoT device synchronization (< 1 second), an automated payroll engine benchmarked at 99.98% accuracy (verified across 2,400+ pay slip calculations), multi-tier digital leave/overtime approvals, and encrypted Employee Self-Service (ESS).",
-          "architecture": "Modern enterprise Next.js architecture with end-to-end encryption (TLS 1.3 & AES-256), real-time IoT attendance event queues, and strict tenant data isolation. SUNDAWA People supports the implementation of organizational information security controls within the ISO/IEC 27001 framework, including through role-based access control and multi-tier approval workflows.",
-          "impact": "Accelerates monthly HR reconciliation cycles by up to 10x, eliminates manual payroll discrepancies, and provides real-time multi-branch workforce visibility.",
+          "challenge": "Managing distributed workforce operations with complex shift rotations, intricate payroll components (overtime, loan deductions, taxes), and disconnected biometric attendance logs increases manual reconciliation workload.",
+          "solution": "SUNDAWA People integrates automated biometric attendance webhooks, multi-tier payroll rules with centralized formula checks, digital leave/overtime approvals, and Employee Self-Service (ESS).",
+          "architecture": "Next.js web application architecture with tenant data isolation, encrypted HTTPS/TLS deployment transport, IoT attendance event queues, and role-based access control. SUNDAWA People supports the implementation of organizational information security controls within the ISO/IEC 27001 framework, including through role-based access control and multi-tier approval workflows.",
+          "impact": "Unifies multi-branch attendance records, approval workflows, and monthly payroll calculations inside one centralized platform, reducing manual spreadsheet reconciliation effort.",
           "highlights": [
             "Multi-tier payroll engine with verifiable approval audit trails",
             "Biometric IoT attendance webhook integration into HR records",
@@ -1865,11 +1873,11 @@
           "scenarios": [
             {
               "title": "Multi-Branch Operations & Complex Rotations",
-              "outcome": "Real-time attendance sync across dozens of branch sites directly to central HR without manual logs."
+              "outcome": "Consolidates attendance logs across distributed branches directly into central HR records without manual file exports."
             },
             {
-              "title": "Enterprise Monthly Payroll (Internal Benchmark)",
-              "outcome": "Base salary, overtime, tax/benefit deductions, and digital pay slips computed in minutes with 99.98% accuracy (based on internal audit across Jan–Sep 2026 evaluating 2,400+ employee pay slips, measuring calculation variance between automated formulas and manual HR verification)."
+              "title": "Multi-Branch Monthly Payroll Processing",
+              "outcome": "Base salary, overtime, tax/benefit deductions, and digital pay slips calculated through centralized rules with structured multi-tier HR review trails."
             }
           ]
         },
@@ -3202,7 +3210,7 @@
           "Phased Modernization Roadmap Without Plant Downtime"
         ],
         "proofTitle": "Reference Platform: SUNDAWA People HRIS & Industrial Workflow Modernization",
-        "proofSummary": "Proven capability automating multi-branch payroll and shift operations (internally benchmarked across 2,400+ pay slips) alongside industrial workflow integration.",
+        "proofSummary": "Experience delivering multi-branch HR/payroll automation through SUNDAWA People alongside industrial workflow integrations that replace manual reconciliation.",
         "proofCta": "Explore SUNDAWA People",
         "secondaryProofCta": "Calculate Legacy Costs"
       },
@@ -3312,10 +3320,10 @@
         "summary": "Partnering with international agencies, development programs, and global consulting partners to engineer resilient cross-platform ecosystems with verifiable field accountability.",
         "typicalSystems": "Digital Aid Disbursement, Field Officer Mobile Apps, Backoffice Verification Portals & Audit Trails.",
         "deploymentModel": "International Cloud Standards (Encrypted Multi-Region) & Field-Resilient Mobile Architecture.",
-        "governanceFocus": "Zero duplicate disbursements, strict beneficiary validation, transparent audit logs, and bilingual delivery.",
+        "governanceFocus": "Duplicate prevention checks, beneficiary identity validation, transparent audit logs, and bilingual delivery.",
         "challengePairs": [
           {
-            "challenge": "Field aid distribution requires rigorous beneficiary identity validation with zero tolerance for delays or duplicate payouts.",
+            "challenge": "Field aid distribution requires consistent beneficiary identity validation to prevent duplicate entries or data discrepancies.",
             "architecture": "Cross-platform field mobile apps paired with resilient backend services delivering real-time verification and immutable transaction audit trails."
           },
           {
@@ -3333,8 +3341,8 @@
           "English Architecture, Security & Handover Documentation",
           "Co-Delivery Support with International Program Teams"
         ],
-        "proofTitle": "Verified Track Record: DACAR by UNDP (Digital Cash Disbursement Platform)",
-        "proofSummary": "Sundawa architected and engineered the cross-platform DACAR ecosystem for UNDP (United Nations Development Programme) to enable accountable digital cash distribution.",
+        "proofTitle": "Track Record: DACAR by UNDP (Digital Cash Fund Distribution Platform)",
+        "proofSummary": "Sundawa contributed to the cross-platform DACAR digital ecosystem for UNDP (United Nations Development Programme) across PM, system analysis, UI/UX, web/mobile/backend engineering, QA, and DevOps.",
         "proofCta": "View DACAR by UNDP Portfolio",
         "secondaryProofCta": "Explore Partnership Program"
       }
