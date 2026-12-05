@@ -42,6 +42,7 @@ describe('system health assessment domain', () => {
 
         expect(result.priorityDimensions[0]).toBe('integration')
         expect(result.recommendedServiceKey).toBe('integration')
+        expect(result.weakQuestionIds).toEqual(['integration_manual', 'integration_visibility'])
         expect(getMaturityTier(39)).toBe('critical')
         expect(getMaturityTier(55)).toBe('fragmented')
         expect(getMaturityTier(75)).toBe('stabilizing')

@@ -14,6 +14,7 @@ import {
 import { captureSessionAttribution, getLeadAttributionSnapshot } from '@/lib/attribution'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
 import {
+    ASSESSMENT_METHODOLOGY,
     ASSESSMENT_QUESTIONS,
     buildAssessmentSummary,
     evaluateAssessment,
@@ -330,21 +331,62 @@ export default function AssessmentPage() {
                                 </div>
                             </div>
 
-                            {/* Priority Recommendations */}
+                            {/* Priority Recommendations (Tailored to user answers) */}
                             <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-                                {result.priorityDimensions.map((dimId) => (
-                                    <div key={dimId} className="border border-gold/20 bg-[#0E1E30] p-6">
-                                        <div className="mb-2 text-[0.62rem] font-bold tracking-[0.2em] text-sky uppercase">
-                                            {t('results.priorityBadge')} · {dimensionLabels[dimId]}
+                                {result.priorityDimensions.map((dimId) => {
+                                    const dimScore = result.dimensions.find((d) => d.dimension === dimId)
+                                    return (
+                                        <div key={dimId} className="border border-gold/20 bg-[#0E1E30] p-6">
+                                            <div className="mb-2 text-[0.62rem] font-bold tracking-[0.2em] text-sky uppercase">
+                                                {t('results.priorityBadge')} · {dimensionLabels[dimId]}
+                                            </div>
+                                            <h3 className="mb-2 text-lg font-black text-cream">
+                                                {t(`dimensions.${dimId}.recommendationTitle`)}
+                                            </h3>
+                                            <p className="text-xs leading-relaxed font-light text-cream/80 sm:text-sm">
+                                                {t(`dimensions.${dimId}.recommendationDesc`)}
+                                            </p>
+                                            {dimScore && dimScore.weakQuestionIds.length > 0 && (
+                                                <div className="mt-4 border-t border-gold/15 pt-3">
+                                                    <div className="mb-1.5 text-[0.62rem] font-extrabold tracking-[0.16em] text-gold uppercase">
+                                                        {t('results.tailoredActionsLabel')}
+                                                    </div>
+                                                    <ul className="space-y-1.5 text-xs text-cream/85">
+                                                        {dimScore.weakQuestionIds.map((qId) => (
+                                                            <li key={qId} className="flex items-start gap-2">
+                                                                <span
+                                                                    className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-sky"
+                                                                    aria-hidden="true"
+                                                                />
+                                                                <span>{t(`questionActions.${qId}`)}</span>
+                                                            </li>
+                                                        ))}
+                                                    </ul>
+                                                </div>
+                                            )}
                                         </div>
-                                        <h3 className="mb-2 text-lg font-black text-cream">
-                                            {t(`dimensions.${dimId}.recommendationTitle`)}
-                                        </h3>
-                                        <p className="text-xs leading-relaxed font-light text-cream/80 sm:text-sm">
-                                            {t(`dimensions.${dimId}.recommendationDesc`)}
-                                        </p>
-                                    </div>
-                                ))}
+                                    )
+                                })}
+                            </div>
+
+                            {/* Transparent Methodology & Diagnostic Scope Boundary */}
+                            <div className="border border-sky/25 bg-[#081320] p-6">
+                                <div className="mb-2 text-[0.65rem] font-extrabold tracking-[0.22em] text-sky uppercase">
+                                    {t('methodology.eyebrow')}
+                                </div>
+                                <h2 className="mb-2 text-base font-black text-cream">
+                                    {t('methodology.title')}
+                                </h2>
+                                <p className="text-xs leading-relaxed text-cream/80">
+                                    {t('methodology.summary', {
+                                        questions: ASSESSMENT_METHODOLOGY.questionCount,
+                                        dimensions: ASSESSMENT_METHODOLOGY.dimensionCount,
+                                        maxTotal: ASSESSMENT_METHODOLOGY.maxTotalScore,
+                                    })}
+                                </p>
+                                <p className="mt-2 text-xs leading-relaxed text-gold/90">
+                                    {t('methodology.scopeBoundary')}
+                                </p>
                             </div>
 
                             {/* Lead Capture Handoff */}

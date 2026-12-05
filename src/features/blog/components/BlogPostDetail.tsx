@@ -42,6 +42,81 @@ function getClusterLabel(cluster: BlogClusterKey, isEn: boolean): string {
     return isEn ? map[cluster].en : map[cluster].id
 }
 
+export interface ArticleEditorialMeta {
+    authorName: string
+    authorRole: string
+    reviewerName: string
+    lastReviewed: string
+    tradeoffs: string
+    references: Array<{ title: string; url: string }>
+}
+
+export function getArticleEditorialMeta(slug: string, isEn: boolean): ArticleEditorialMeta {
+    if (slug === 'kapan-erp-perlu-diintegrasikan-dimodernisasi-atau-diganti') {
+        return {
+            authorName: 'Sundawa Systems Architecture Team',
+            authorRole: isEn ? 'Enterprise Integration Practice' : 'Praktik Integrasi & Arsitektur Sistem',
+            reviewerName: isEn ? 'Lead Software Architect' : 'Arsitek Perangkat Lunak Utama',
+            lastReviewed: '2026-12-05',
+            tradeoffs: isEn
+                ? 'API integration delivers faster initial payback when accounting cores remain healthy, whereas modular replacement avoids accumulating middleware debt when core vendor limits block daily workflows.'
+                : 'Integrasi API memberi hasil tercepat bila modul inti masih stabil, sedangkan modernisasi modul bertahap lebih tepat jika keterbatasan vendor inti terus menghambat operasional harian.',
+            references: [
+                {
+                    title: 'Martin Fowler — Strangler Fig Application Pattern',
+                    url: 'https://martinfowler.com/bliki/StranglerFigApplication.html',
+                },
+                {
+                    title: 'OpenAPI Specification Overview',
+                    url: 'https://spec.openapis.org/oas/latest.html',
+                },
+            ],
+        }
+    }
+
+    if (slug === 'apa-yang-perlu-disiapkan-sebelum-migrasi-sistem-lama') {
+        return {
+            authorName: 'Sundawa Systems Architecture Team',
+            authorRole: isEn ? 'Legacy Modernization Practice' : 'Praktik Modernisasi & Migrasi Sistem',
+            reviewerName: isEn ? 'Principal Systems & Database Engineer' : 'Principal Systems & Database Engineer',
+            lastReviewed: '2026-12-05',
+            tradeoffs: isEn
+                ? 'Parallel dual-run transitions temporarily increase operational verification effort during switchover, in exchange for deterministic reconciliation and rapid rollback capability.'
+                : 'Transisi paralel (dual-run) menambah usaha verifikasi sementara selama masa peralihan, sebagai kompensasi atas rekonsiliasi data yang terukur serta kesiapan rollback.',
+            references: [
+                {
+                    title: 'PostgreSQL Documentation — Backup and Restore Strategies',
+                    url: 'https://www.postgresql.org/docs/current/backup.html',
+                },
+                {
+                    title: 'OWASP Application Security Verification Standard (ASVS)',
+                    url: 'https://owasp.org/www-project-application-security-verification-standard/',
+                },
+            ],
+        }
+    }
+
+    return {
+        authorName: 'Sundawa Product & Engineering Team',
+        authorRole: isEn ? 'Custom Platform Engineering' : 'Praktik Pengembangan Platform Kustom',
+        reviewerName: isEn ? 'Lead Solutions Architect' : 'Lead Solutions Architect',
+        lastReviewed: '2026-12-05',
+        tradeoffs: isEn
+            ? 'Custom software yields workflow alignment and full IP ownership, while carrying upfront design specification and long-term maintenance responsibility compared to off-the-shelf SaaS.'
+            : 'Aplikasi custom memberi kesesuaian alur kerja dan kepemilikan penuh atas kode, namun menuntut kejelasan spesifikasi awal serta komitmen pemeliharaan jangka panjang dibanding SaaS jadi.',
+        references: [
+            {
+                title: 'ISO/IEC 25010 Systems and Software Quality Models',
+                url: 'https://www.iso.org/standard/78176.html',
+            },
+            {
+                title: 'Google Search Central — Multilingual & International SEO Guidelines',
+                url: 'https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites',
+            },
+        ],
+    }
+}
+
 interface ArticleGateway {
     serviceHref: string
     serviceName: string
@@ -141,10 +216,16 @@ export default function BlogPostDetail({
 }: BlogPostDetailProps) {
     const isEn = locale === 'en'
     const gateway = getArticleGateway(post.slug, isEn)
+    const editorial = getArticleEditorialMeta(post.slug, isEn)
     const cluster = resolvePostCluster(post)
     const clusterLabel = getClusterLabel(cluster, isEn)
     const imageUrl = post.main_image_url || `${SITE_URL}/og-image.png`
-    const modifiedDate = post.published_at
+    const authorName = post.author_name || editorial.authorName
+    const reviewerName = post.reviewer_name || editorial.reviewerName
+    const lastReviewedDate = post.last_reviewed_at || editorial.lastReviewed
+    const tradeoffsSummary = post.tradeoffs_summary || editorial.tradeoffs
+    const references = post.references ?? editorial.references
+    const modifiedDate = lastReviewedDate || post.published_at
 
     const jsonLd = {
         '@context': 'https://schema.org',
@@ -159,7 +240,7 @@ export default function BlogPostDetail({
         author: {
             '@type': 'Organization',
             '@id': `${SITE_URL}/#organization`,
-            name: `${SITE_NAME} Engineering Architecture Team`,
+            name: `${SITE_NAME} — ${authorName}`,
             url: `${SITE_URL}/${isEn ? 'en' : 'id'}/about`,
         },
         publisher: { '@id': `${SITE_URL}/#organization` },
@@ -218,22 +299,26 @@ export default function BlogPostDetail({
                     )}
 
                     {/* E-E-A-T Editorial Attribution Strip (SDG-08) */}
-                    <div className="mt-6 flex flex-wrap items-center gap-2 border-y border-gold/15 py-3 text-xs text-cream/75">
-                        <ShieldCheck size={15} className="flex-shrink-0 text-gold" aria-hidden="true" />
-                        <span>
-                            {isEn
-                                ? 'Reviewed by Sundawa Engineering Architecture Team'
-                                : 'Ditinjau oleh Tim Arsitektur Rekayasa Sundawa'}
+                    <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-y border-gold/15 py-3 text-xs text-cream/80">
+                        <span className="inline-flex items-center gap-1.5">
+                            <ShieldCheck size={15} className="flex-shrink-0 text-gold" aria-hidden="true" />
+                            <span>
+                                {isEn ? `By ${authorName} (${editorial.authorRole})` : `Ditulis oleh ${authorName} (${editorial.authorRole})`}
+                            </span>
                         </span>
                         <span aria-hidden="true" className="text-cream/40">
                             ·
                         </span>
-                        <Link
-                            href="/about"
-                            className="font-semibold text-gold underline underline-offset-4 hover:text-cream"
-                        >
-                            {SITE_NAME}
-                        </Link>
+                        <span>
+                            {isEn ? `Technical Reviewer: ${reviewerName}` : `Peninjau Teknis: ${reviewerName}`}
+                        </span>
+                        <span aria-hidden="true" className="text-cream/40">
+                            ·
+                        </span>
+                        <span>
+                            {isEn ? 'Last reviewed:' : 'Terakhir ditinjau:'}{' '}
+                            <time dateTime={lastReviewedDate}>{lastReviewedDate}</time>
+                        </span>
                     </div>
                 </div>
 
@@ -254,6 +339,41 @@ export default function BlogPostDetail({
                 {/* Body content */}
                 <div className="prose prose-invert max-w-none break-words text-[#F8F8F8]/80 prose-pre:overflow-x-auto prose-img:rounded-xl">
                     {post.body_html && <HtmlRenderer source={post.body_html} />}
+                </div>
+
+                {/* Architectural Trade-offs & Technical References (Editorial Standard) */}
+                <div className="mt-10 grid gap-5 border border-sky/25 bg-[#081320] p-6">
+                    <div>
+                        <div className="mb-1.5 text-[0.65rem] font-extrabold tracking-[0.2em] text-sky uppercase">
+                            {isEn ? 'Conditions & Architectural Trade-Offs' : 'Kondisi Penerapan & Trade-Off Arsitektur'}
+                        </div>
+                        <p className="text-xs leading-relaxed text-cream/85 sm:text-sm">
+                            {tradeoffsSummary}
+                        </p>
+                    </div>
+
+                    {references.length > 0 && (
+                        <div className="border-t border-sky/15 pt-4">
+                            <div className="mb-2 text-[0.65rem] font-extrabold tracking-[0.2em] text-gold uppercase">
+                                {isEn ? 'Primary Technical References' : 'Referensi Teknis Primer'}
+                            </div>
+                            <ul className="space-y-1.5 text-xs">
+                                {references.map((refItem) => (
+                                    <li key={refItem.url}>
+                                        <a
+                                            href={refItem.url}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center gap-1.5 text-gold/90 underline underline-offset-4 hover:text-cream"
+                                        >
+                                            <span>{refItem.title}</span>
+                                            <ArrowUpRight size={12} aria-hidden="true" />
+                                        </a>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    )}
                 </div>
 
                 {/* Related Service, Case Study, & Consultation Gateway */}

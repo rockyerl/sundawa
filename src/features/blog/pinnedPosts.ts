@@ -14,7 +14,7 @@ Bagi banyak organisasi dan perusahaan yang sedang berkembang, sistem ERP (Enterp
 </p>
 
 <p>
-Mengganti sistem ERP secara menyeluruh adalah keputusan berbiaya tinggi dan berisiko tinggi. Implementasi ERP baru kerap memakan waktu 9 hingga 18 bulan, menyedot fokus tim inti, dan berpotensi memicu disrupsi operasional. Sebaliknya, membiarkan sistem lama yang kaku tanpa tindakan juga menguras biaya melalui pekerjaan manual dan keterlambatan pelaporan.
+Mengganti sistem ERP secara menyeluruh adalah keputusan berbiaya tinggi dan berisiko tinggi. Implementasi ERP baru kerap memerlukan siklus lintas kuartal hingga lebih dari setahun tergantung kompleksitas modul dan migrasi data, menyedot fokus tim inti, dan berpotensi memicu disrupsi operasional. Sebaliknya, membiarkan sistem lama yang kaku tanpa tindakan juga menguras biaya melalui pekerjaan manual dan keterlambatan pelaporan.
 </p>
 
 <p>
@@ -66,7 +66,7 @@ Modernisasi bertahap (sering menggunakan arsitektur <em>Strangler Fig pattern</e
         ⚡ Modul ERP Tertentu Lambat atau Sulit Digunakan?
     </p>
     <p style="margin: 0 0 0.75rem; color: rgba(248, 248, 248, 0.7); font-size: 0.92rem; line-height: 1.6;">
-        Ganti modul bermasalah satu per satu dengan arsitektur modern tanpa risiko downtime operasional bisnis Anda.
+        Ganti modul bermasalah satu per satu dengan arsitektur modern untuk menekan risiko downtime operasional saat transisi.
     </p>
     <a href="/id/services/modernisasi-sistem" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Pelajari Jasa Modernisasi Sistem Lama Sundawa &rarr;
@@ -167,7 +167,7 @@ Sebelum menerbitkan Term of Reference (TOR) pengadaan atau menandatangani kontra
         published_at: '2026-11-14T09:00:00.000Z',
         body_html: `
 <p class="lead">
-Studi industri teknologi menunjukkan bahwa lebih dari 65% proyek modernisasi perangkat lunak mengalami keterlambatan atau pembengkakan anggaran bukan karena kegagalan tim teknis dalam menulis kode, melainkan karena <strong>kurangnya persiapan data dan pemetaan ketergantungan sistem sebelum proyek dimulai</strong>.
+Dalam praktik rekayasa sistem, keterlambatan dan pembengkakan anggaran proyek modernisasi umumnya tidak berakar pada penulisan kode baru, melainkan karena <strong>kurangnya pemetaan ketergantungan data serta logika tersembunyi sebelum migrasi dimulai</strong>.
 </p>
 
 <p>
@@ -211,7 +211,7 @@ Di Sundawa, kami selalu merekomendasikan strategi berdampingan (dual-run) selama
         🛠️ Butuh Pendamping Teknis untuk Audit &amp; Migrasi Sistem?
     </p>
     <p style="margin: 0 0 0.75rem; color: rgba(248, 248, 248, 0.7); font-size: 0.92rem; line-height: 1.6;">
-        Sundawa membantu audit ketergantungan, pemisahan basis data, dan eksekusi dual-run tanpa mengganggu jam kerja operasional.
+        Sundawa membantu audit ketergantungan, pemisahan basis data, dan eksekusi dual-run dengan kontrol rollback yang terdokumentasi.
     </p>
     <a href="/id/services/modernisasi-sistem" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Eksplorasi Jasa Modernisasi Sistem Lama &rarr;
@@ -223,7 +223,7 @@ Di Sundawa, kami selalu merekomendasikan strategi berdampingan (dual-run) selama
 Definisi "sukses" harus disepakati secara tertulis antara tim IT, manajemen pimpinan, dan staf operasional yang menggunakan sistem sehari-hari.
 </p>
 <p>
-Contoh kriteria penerimaan yang konkret:
+Contoh ilustratif (bukan benchmark universal) kriteria penerimaan yang dapat disepakati:
 </p>
 <ul>
     <li><em>"Waktu generate laporan neraca akhir bulan berkurang dari 4 jam menjadi di bawah 3 menit."</em></li>
@@ -378,7 +378,7 @@ For many growing organizations and enterprises, the Enterprise Resource Planning
 </p>
 
 <p>
-Replacing an ERP system outright is an expensive, high-risk endeavor. New ERP implementations routinely take 9 to 18 months, consume core executive focus, and carry substantial risk of operational disruption. Conversely, leaving an outdated, rigid system unaddressed drains capital through manual labor and delayed reporting.
+Replacing an ERP system outright is an expensive, high-risk endeavor. Full ERP replacements typically span multiple quarters to over a year depending on module scope and data cleanup, consume core executive focus, and carry substantial risk of operational disruption. Conversely, leaving an outdated, rigid system unaddressed drains capital through manual labor and delayed reporting.
 </p>
 
 <p>
@@ -422,7 +422,7 @@ Gradual modular modernization (often adopting the <em>Strangler Fig pattern</em>
     <li>The enterprise cannot tolerate the operational downtime risk of a sudden monolithic switchover.</li>
 </ul>
 <p>
-<strong>The technical solution:</strong> Decouple and re-engineer bottleneck modules one by one into agile web/cloud services, reconnecting them back to the central database with zero business downtime.
+<strong>The technical solution:</strong> Decouple and re-engineer bottleneck modules one by one into agile web/cloud services, reconnecting them back to the central database while minimizing operational interruption during cutover.
 </p>
 
 <div style="background: rgba(219, 201, 119, 0.06); border: 1px solid rgba(219, 201, 119, 0.25); border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0;">
@@ -430,7 +430,7 @@ Gradual modular modernization (often adopting the <em>Strangler Fig pattern</em>
         ⚡ Are Specific ERP Modules Slow or Unusable for Your Team?
     </p>
     <p style="margin: 0 0 0.75rem; color: rgba(248, 248, 248, 0.7); font-size: 0.92rem; line-height: 1.6;">
-        Replace legacy bottleneck modules incrementally with modern architectures without risking operational downtime.
+        Replace legacy bottleneck modules incrementally with modern architectures while minimizing operational cutover interruption.
     </p>
     <a href="/en/services/system-modernization" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Learn About Sundawa Legacy System Modernization &rarr;
@@ -531,7 +531,7 @@ Before drafting a procurement Term of Reference (TOR) or locking into another mu
         published_at: '2026-11-14T09:00:00.000Z',
         body_html: `
 <p class="lead">
-Technology industry data indicates that over 65% of software modernization initiatives encounter delays or budget overruns not because engineers fail to write code, but due to <strong>inadequate data preparation and unmapped system dependencies prior to kickoff</strong>.
+In enterprise modernization engagements, schedule overruns and budget surprises rarely happen because teams struggle to write new code; they usually trace back to <strong>insufficient data cleanup and unmapped dependencies prior to kickoff</strong>.
 </p>
 
 <p>
@@ -553,7 +553,7 @@ Legacy software routinely harbors legacy stored procedures, hidden database trig
 Never move dirty data into a modern architecture. Migrating millions of deprecated log rows only bloats the new schema and degrades initial performance.
 </p>
 <ul>
-    <li><strong>Active Data:</strong> Data required for day-to-day operations (typically past 1–2 years, active accounts, product catalogs, and open balances). This must be cleansed and validated with 100% integrity.</li>
+    <li><strong>Active Data:</strong> Data required for day-to-day operations (typically past 1–2 years, active accounts, product catalogs, and open balances). This must be cleansed and validated for balance and referential integrity prior to switchover.</li>
     <li><strong>Historical Archive:</strong> Multi-year historical records retained strictly for regulatory audit compliance. Export this to an encrypted data lake or cold storage, avoiding operational overhead.</li>
 </ul>
 
@@ -575,7 +575,7 @@ At Sundawa, we advocate for structured dual-run execution during the transition 
         🛠️ Need an Engineering Partner for System Audit &amp; Migration?
     </p>
     <p style="margin: 0 0 0.75rem; color: rgba(248, 248, 248, 0.7); font-size: 0.92rem; line-height: 1.6;">
-        Sundawa assists enterprise teams with dependency audits, database segregation, and zero-downtime dual-run transitions.
+        Sundawa assists enterprise teams with dependency audits, database segregation, and staged dual-run transitions backed by documented rollback controls.
     </p>
     <a href="/en/services/system-modernization" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Explore Legacy System Modernization Services &rarr;
@@ -587,7 +587,7 @@ At Sundawa, we advocate for structured dual-run execution during the transition 
 The definition of project success must be agreed upon in writing between technology leads, executive stakeholders, and daily operational staff.
 </p>
 <p>
-Examples of concrete acceptance criteria:
+Illustrative examples (varies by target workload, not a universal SLA) of written acceptance criteria:
 </p>
 <ul>
     <li><em>"Month-end financial statement generation runtime decreases from 4 hours to under 3 minutes."</em></li>

@@ -4,6 +4,7 @@ import { useRef, useState } from 'react'
 import { MessageSquare, Palette, TestTube, Code2, Globe, Users, ArrowUpRight, X } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
+import { COMPANY_SCOPE_METRICS } from '@/lib/companyStats'
 
 const icons = [MessageSquare, TestTube, Globe, Code2, Users, Palette]
 
@@ -75,12 +76,20 @@ export default function ServicesSection() {
 
                         <motion.div initial={{ opacity: 0, y: 10 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.35 }}
                                     style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1px', background: 'rgba(219,201,119,0.12)', border: '1px solid rgba(219,201,119,0.12)', marginBottom: '2rem' }}>
-                            {stats.map((s) => (
-                                <div key={s.label} style={{ background: '#0E1E30', padding: '1.1rem 1rem' }}>
-                                    <div style={{ fontSize: '1.6rem', fontWeight: 900, color: '#DBC977', lineHeight: 1, marginBottom: '0.25rem' }}>{s.num}</div>
-                                    <div style={{ fontSize: '0.6rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(248,248,248,0.7)' }}>{s.label}</div>
-                                </div>
-                            ))}
+                            {stats.map((s, idx) => {
+                                const ssotNumbers = [
+                                    String(COMPANY_SCOPE_METRICS.coreEngineeringServices),
+                                    String(COMPANY_SCOPE_METRICS.creativeSupportingServices),
+                                    String(COMPANY_SCOPE_METRICS.industrySectors),
+                                    String(COMPANY_SCOPE_METRICS.coreEnterprisePlatforms),
+                                ]
+                                return (
+                                    <div key={s.label} style={{ background: '#0E1E30', padding: '1.1rem 1rem' }}>
+                                        <div style={{ fontSize: '1.6rem', fontWeight: 900, color: '#DBC977', lineHeight: 1, marginBottom: '0.25rem' }}>{ssotNumbers[idx] ?? s.num}</div>
+                                        <div style={{ fontSize: '0.6rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(248,248,248,0.75)' }}>{s.label}</div>
+                                    </div>
+                                )
+                            })}
                         </motion.div>
 
                         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>

@@ -22,8 +22,31 @@ describe('legacy system cost calculator domain', () => {
         expect(result.annualDowntimeLoss).toBe(48_000_000)
         expect(result.totalAnnualCost).toBe(418_000_000)
         expect(result.threeYearCumulativeCost).toBe(1_254_000_000)
+        expect(result.assumedEfficiencyGainPct).toBe(50)
+        expect(result.savingsRateLowPct).toBe(40)
+        expect(result.savingsRateHighPct).toBe(60)
+        expect(result.estimatedPointSavings).toBe(Math.round(418_000_000 * 0.5))
         expect(result.estimatedAnnualSavingsLow).toBe(Math.round(418_000_000 * 0.4))
         expect(result.estimatedAnnualSavingsHigh).toBe(Math.round(418_000_000 * 0.6))
+    })
+
+    it('recalculates efficiency savings dynamically when user adjusts efficiencyGainPct', () => {
+        const result = calculateLegacyCost({
+            staffCount: 10,
+            manualHoursPerWeek: 5,
+            hourlyCost: 100_000,
+            monthlyMaintenance: 10_000_000,
+            downtimeHoursPerMonth: 4,
+            downtimeCostPerHour: 1_000_000,
+            efficiencyGainPct: 30,
+        })
+
+        expect(result.assumedEfficiencyGainPct).toBe(30)
+        expect(result.savingsRateLowPct).toBe(20)
+        expect(result.savingsRateHighPct).toBe(40)
+        expect(result.estimatedPointSavings).toBe(Math.round(418_000_000 * 0.3))
+        expect(result.estimatedAnnualSavingsLow).toBe(Math.round(418_000_000 * 0.2))
+        expect(result.estimatedAnnualSavingsHigh).toBe(Math.round(418_000_000 * 0.4))
     })
 
     it('clamps negative or NaN values safely to zero', () => {

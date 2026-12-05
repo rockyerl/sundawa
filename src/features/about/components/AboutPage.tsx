@@ -6,6 +6,7 @@ import { motion, useInView } from 'framer-motion'
 import { ArrowRight, ArrowUpRight, CheckCircle2, Compass, FileDown, ShieldCheck, Target } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
+import { COMPANY_TRACK_RECORD } from '@/lib/companyStats'
 import { SITE_URL } from '@/lib/Seo'
 import SubpageNav from '@/src/shared/ui/SubpageNav'
 import { ABOUT_STUDIO_IMAGE } from '../team'
@@ -62,10 +63,10 @@ export default function AboutPage() {
     const ceoParagraphs = t.raw('ceoGreeting.paragraphs') as string[]
 
     const stats = [
-        { num: '30+', label: t('stats.projects') },
-        { num: '15+', label: t('stats.clients') },
-        { num: '5+', label: t('stats.years') },
-        { num: '10+', label: t('stats.professionals') },
+        { num: COMPANY_TRACK_RECORD.projectsCompleted, label: t('stats.projects') },
+        { num: COMPANY_TRACK_RECORD.activeClients, label: t('stats.clients') },
+        { num: COMPANY_TRACK_RECORD.yearsExperience, label: t('stats.years') },
+        { num: COMPANY_TRACK_RECORD.engineeringProfessionals, label: t('stats.professionals') },
     ]
 
     const jsonLd = {

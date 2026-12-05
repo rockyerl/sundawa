@@ -28,6 +28,9 @@ vi.mock('@/src/i18n/navigation', () => ({
 import ContactPage from '@/src/features/contact/components/ContactPage'
 import PartnerApplyPage from '@/src/features/partners/components/PartnerApplyPage'
 import BlogPostDetail from '@/src/features/blog/components/BlogPostDetail'
+import { COMPANY_SCOPE_METRICS, COMPANY_TRACK_RECORD, SUNDAWA_BRAND_ARCHITECTURE } from '@/lib/companyStats'
+import { CONTENT_EVIDENCE_REGISTRY } from '@/lib/evidenceRegistry'
+import { PINNED_POSTS, PINNED_POSTS_EN } from '@/src/features/blog/pinnedPosts'
 
 function collectKeys(obj: unknown, prefix = ''): string[] {
     if (!obj || typeof obj !== 'object' || Array.isArray(obj)) {
@@ -100,17 +103,20 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
         expect(enMessages.servicesPage.title).not.toBe('What We Offer')
     })
 
-    it('blocks AI-slop buzzwords across EN and ID dictionaries (SDG-02)', () => {
+    it('blocks AI-slop buzzwords and structural templates across EN and ID dictionaries (SDG-02)', () => {
         const bannedEn =
-            /\b(seamless|seamlessly|cutting-edge|world-class|revolutionary|revolutionize|game-changer|game-changing|next-level|unlock the power|synergy|delve|paradigm shift|unified intelligent ecosystem)\b/i
+            /\b(seamless|seamlessly|cutting-edge|world-class|revolutionary|revolutionize|game-changer|game-changing|next-level|unlock the power|synergy|delve|paradigm shift|unified intelligent ecosystem|not just)\b/i
         const bannedId =
-            /\b(revolusioner|kelas dunia|ekosistem cerdas|terdepan di dunia|sinergi tanpa batas)\b/i
+            /\b(revolusioner|kelas dunia|ekosistem cerdas|terdepan di dunia|sinergi tanpa batas|bukan sekadar)\b/i
 
         const enViolations = collectStrings(enMessages).filter(({ text }) => bannedEn.test(text))
         const idViolations = collectStrings(idMessages).filter(({ text }) => bannedId.test(text))
 
         expect(enViolations).toEqual([])
         expect(idViolations).toEqual([])
+        expect(JSON.stringify(enMessages.products)).not.toContain('Sub-Second')
+        expect(JSON.stringify(enMessages.products)).not.toContain('10x Faster')
+        expect(JSON.stringify(enMessages.products)).not.toContain('Built In-House')
     })
 
     it('renders complete consultation and partner forms in SSR HTML without Suspense null bailout (SDG-04, SDG-06)', () => {
@@ -171,24 +177,62 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
         expect(blogHtmlEn).toContain('English')
         expect(blogHtmlEn).not.toContain('Bahasa Indonesia')
         expect(blogHtmlEn).toContain('Enterprise Integration')
-        expect(blogHtmlEn).toContain('Reviewed by Sundawa Engineering Architecture Team')
+        expect(blogHtmlEn).toContain('Technical Reviewer:')
+        expect(blogHtmlEn).toContain('Last reviewed:')
+        expect(blogHtmlEn).toContain('Primary Technical References')
+
+        for (const p of [...PINNED_POSTS, ...PINNED_POSTS_EN]) {
+            expect(p.body_html).not.toContain('65%')
+        }
     })
 
-    it('verifies SDG-01..12 standards and growth tracking contracts exist on disk', () => {
+    it('enforces SSOT brand metrics, WCAG 24px/44px Trust Center accuracy, Evidence Registry, and permanent docs', () => {
+        expect(SUNDAWA_BRAND_ARCHITECTURE.coreBusinessCategory).toBe('Engineering')
+        expect(SUNDAWA_BRAND_ARCHITECTURE.supportingBusinessCategory).toBe('Creative')
+        expect(COMPANY_SCOPE_METRICS.coreEngineeringServices).toBe(5)
+        expect(COMPANY_SCOPE_METRICS.creativeSupportingServices).toBe(1)
+        expect(COMPANY_TRACK_RECORD.projectsCompleted).toBe('30+')
+        expect(CONTENT_EVIDENCE_REGISTRY.length).toBeGreaterThanOrEqual(8)
+
+        expect(idMessages.services.stats[0].num).toBe('5')
+        expect(enMessages.services.stats[0].num).toBe('5')
+        expect(idMessages.services.items).toHaveLength(6)
+        expect(enMessages.services.items).toHaveLength(6)
+        expect(enMessages.products.items['sundawa-people'].tagline).toBe(
+            'HR, Attendance & Payroll in One System',
+        )
+
+        const uxGateEn = enMessages.trustCenter.qualityGates.items.find((g) => g.code === 'UX-A11Y')
+        const uxGateId = idMessages.trustCenter.qualityGates.items.find((g) => g.code === 'UX-A11Y')
+        expect(uxGateEn?.desc).toContain('24×24')
+        expect(uxGateId?.desc).toContain('24×24')
+
         for (let i = 1; i <= 12; i++) {
             const num = String(i).padStart(2, '0')
-            const sdgPath = path.resolve(process.cwd(), `docs/standards/SDG-${num}.md`)
-            expect(fs.existsSync(sdgPath)).toBe(true)
+            expect(fs.existsSync(path.resolve(process.cwd(), `docs/standards/SDG-${num}.md`))).toBe(true)
         }
-        expect(
-            fs.existsSync(path.resolve(process.cwd(), 'docs/growth/analytics-tracking-plan.csv')),
-        ).toBe(true)
-        expect(
-            fs.existsSync(path.resolve(process.cwd(), 'docs/growth/keyword-mapping.csv')),
-        ).toBe(true)
+        for (const docPath of [
+            'docs/brand/BRAND_GUIDELINES.md',
+            'docs/brand/TONE_OF_VOICE.md',
+            'docs/brand/DESIGN_SYSTEM.md',
+            'docs/content/CONTENT_GUIDELINES.md',
+            'docs/content/ANTI_SLOP_RULES.md',
+            'docs/content/CONTENT_EVIDENCE_REGISTRY.md',
+            'docs/content/LOCALIZATION_GUIDELINES.md',
+            'docs/content/SEO_AEO_GEO_STANDARD.md',
+            'docs/marketing/CONVERSION_STRATEGY.md',
+            'docs/marketing/AB_TESTING_PLAN.md',
+            'docs/quality/WEBSITE_QUALITY_GATE.md',
+            'docs/quality/RELEASE_CHECKLIST.md',
+            'docs/quality/QUALITY_PROGRAM_CHECKLIST.md',
+            'docs/growth/analytics-tracking-plan.csv',
+            'docs/growth/keyword-mapping.csv',
+        ]) {
+            expect(fs.existsSync(path.resolve(process.cwd(), docPath))).toBe(true)
+        }
     })
 
-    it('registers Visual Design & Creative Production under Sundawa with showcase link to rgustara.my.id', () => {
+    it('keeps Rady Gustara Visual Design service under Sundawa and separate from software modernization', () => {
         expect(idMessages.servicesPage.detail.visualDesign.slug).toBe('desain-visual')
         expect(enMessages.servicesPage.detail.visualDesign.slug).toBe('visual-design')
         expect(idMessages.servicesPage.detail.visualDesign.externalService.liveUrl).toBe(
@@ -200,8 +244,8 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
         expect(
             idMessages.servicesPage.detail.visualDesign.externalService.separationNote,
         ).toContain('Sundawa')
-        expect(
-            JSON.stringify(idMessages.servicesPage.detail.modernization),
-        ).not.toContain('rgustara.my.id')
+        expect(JSON.stringify(idMessages.servicesPage.detail.modernization)).not.toContain(
+            'rgustara.my.id',
+        )
     })
 })

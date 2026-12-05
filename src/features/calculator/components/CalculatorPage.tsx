@@ -12,8 +12,11 @@ import {
     CALCULATOR_ASSUMPTIONS,
     CALCULATOR_CURRENCIES,
     calculateLegacyCost,
+    DEFAULT_EFFICIENCY_GAIN_PCT,
     DEFAULT_INPUTS_BY_CURRENCY,
     formatCurrencyAmount,
+    MAX_EFFICIENCY_GAIN_PCT,
+    MIN_EFFICIENCY_GAIN_PCT,
     type CalculatorCurrency,
     type LegacyCostInputs,
 } from '../domain'
@@ -61,6 +64,7 @@ export default function CalculatorPage() {
         manualWaste: formatCurrencyAmount(result.annualManualWaste, currency),
     })
 
+    const activeEfficiencyPct = inputs.efficiencyGainPct ?? DEFAULT_EFFICIENCY_GAIN_PCT
     const isLargeUnit = currency === 'IDR'
 
     return (
@@ -244,15 +248,50 @@ export default function CalculatorPage() {
                                         />
                                     </div>
                                 </div>
+
+                                {/* User-Adjustable Modernization Efficiency Gain Slider */}
+                                <div className="border-t border-gold/15 pt-5">
+                                    <div className="mb-2 flex items-center justify-between gap-3">
+                                        <label
+                                            htmlFor="calc-efficiency"
+                                            className="text-xs font-bold text-cream"
+                                        >
+                                            {t('fields.efficiencyGainPct.label')}
+                                        </label>
+                                        <span className="border border-gold/35 bg-gold/10 px-2.5 py-0.5 font-mono text-xs font-black text-gold">
+                                            {activeEfficiencyPct}%
+                                        </span>
+                                    </div>
+                                    <p className="mb-3 text-[0.72rem] font-light text-cream/75">
+                                        {t('fields.efficiencyGainPct.hint')}
+                                    </p>
+                                    <input
+                                        id="calc-efficiency"
+                                        type="range"
+                                        min={MIN_EFFICIENCY_GAIN_PCT}
+                                        max={MAX_EFFICIENCY_GAIN_PCT}
+                                        step={5}
+                                        value={activeEfficiencyPct}
+                                        onChange={(e) => updateField('efficiencyGainPct', e.target.value)}
+                                        className="h-2 w-full cursor-pointer accent-[#DBC977]"
+                                    />
+                                    <div className="mt-1.5 flex justify-between text-[0.65rem] text-cream/60">
+                                        <span>{MIN_EFFICIENCY_GAIN_PCT}%</span>
+                                        <span>
+                                            {DEFAULT_EFFICIENCY_GAIN_PCT}% ({t('fields.efficiencyGainPct.defaultTag')})
+                                        </span>
+                                        <span>{MAX_EFFICIENCY_GAIN_PCT}%</span>
+                                    </div>
+                                </div>
                             </div>
 
-                            {/* Transparent Formula & Assumptions Accordion */}
+                            {/* Transparent Formula & Assumptions (Always visible in Print/PDF) */}
                             <div className="border border-gold/15 bg-[#081320]">
                                 <button
                                     type="button"
                                     onClick={() => setShowAssumptions((prev) => !prev)}
                                     aria-expanded={showAssumptions}
-                                    className="flex min-h-[48px] w-full cursor-pointer items-center justify-between px-6 py-4 text-left text-xs font-bold tracking-[0.14em] text-gold uppercase"
+                                    className="print-hidden flex min-h-[48px] w-full cursor-pointer items-center justify-between px-6 py-4 text-left text-xs font-bold tracking-[0.14em] text-gold uppercase"
                                 >
                                     <span>{t('assumptions.toggle')}</span>
                                     <ChevronDown
@@ -261,14 +300,21 @@ export default function CalculatorPage() {
                                         className={`transition-transform duration-200 ${showAssumptions ? 'rotate-180' : ''}`}
                                     />
                                 </button>
-                                {showAssumptions && (
-                                    <div className="space-y-2 border-t border-gold/15 px-6 py-5 text-xs leading-relaxed text-cream/80">
-                                        <p>{t('assumptions.manualFormula', { weeks: CALCULATOR_ASSUMPTIONS.weeksPerYear })}</p>
-                                        <p>{t('assumptions.maintenanceFormula', { months: CALCULATOR_ASSUMPTIONS.monthsPerYear })}</p>
-                                        <p>{t('assumptions.downtimeFormula', { months: CALCULATOR_ASSUMPTIONS.monthsPerYear })}</p>
-                                        <p>{t('assumptions.savingsFormula')}</p>
-                                    </div>
-                                )}
+                                <div
+                                    className={`${showAssumptions ? 'block' : 'hidden print:block'} space-y-2 border-t border-gold/15 px-6 py-5 text-xs leading-relaxed text-cream/85`}
+                                >
+                                    <p>{t('assumptions.manualFormula', { weeks: CALCULATOR_ASSUMPTIONS.weeksPerYear })}</p>
+                                    <p>{t('assumptions.maintenanceFormula', { months: CALCULATOR_ASSUMPTIONS.monthsPerYear })}</p>
+                                    <p>{t('assumptions.downtimeFormula', { months: CALCULATOR_ASSUMPTIONS.monthsPerYear })}</p>
+                                    <p>
+                                        {t('assumptions.savingsFormula', {
+                                            pointPct: result.assumedEfficiencyGainPct,
+                                            lowPct: result.savingsRateLowPct,
+                                            highPct: result.savingsRateHighPct,
+                                        })}
+                                    </p>
+                                    <p className="text-sky">{t('assumptions.currencyNote', { currency })}</p>
+                                </div>
                             </div>
                         </div>
 
@@ -317,11 +363,18 @@ export default function CalculatorPage() {
 
                                 <div className="mt-6 border border-sky/30 bg-sky/[0.06] p-4">
                                     <div className="mb-1 text-[0.62rem] font-black tracking-[0.18em] text-sky uppercase">
-                                        {t('results.savingsLabel')}
+                                        {t('results.savingsLabel', {
+                                            lowPct: result.savingsRateLowPct,
+                                            highPct: result.savingsRateHighPct,
+                                        })}
                                     </div>
                                     <div className="text-base font-black text-cream sm:text-lg">
                                         {formatCurrencyAmount(result.estimatedAnnualSavingsLow, currency)} –{' '}
                                         {formatCurrencyAmount(result.estimatedAnnualSavingsHigh, currency)}
+                                    </div>
+                                    <div className="mt-1 text-xs font-semibold text-gold">
+                                        {t('results.pointEstimateLabel', { pct: result.assumedEfficiencyGainPct })}:{' '}
+                                        {formatCurrencyAmount(result.estimatedPointSavings, currency)}
                                     </div>
                                     <p className="mt-1.5 flex items-start gap-2 text-[0.72rem] leading-relaxed text-cream/80">
                                         <Info size={13} className="mt-0.5 flex-shrink-0 text-sky" aria-hidden="true" />

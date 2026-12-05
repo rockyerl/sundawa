@@ -5,6 +5,7 @@ import { motion, useInView } from 'framer-motion'
 import { ArrowUpRight } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { Link } from '@/src/i18n/navigation'
+import { COMPANY_SCOPE_METRICS } from '@/lib/companyStats'
 import { buildProducts, extractProductUiTranslations, filterProducts } from '../domain'
 import ProductCard from './ProductCard'
 
@@ -71,16 +72,23 @@ export default function ProductsSection() {
                         transition={{ delay: 0.25 }}
                         className="grid grid-cols-3 gap-[1px] border border-gold/15 bg-gold/15 lg:col-span-5"
                     >
-                        {translations.stats.map((stat) => (
-                            <div key={stat.label} className="bg-navy p-4">
-                                <div className="mb-1 text-2xl font-black leading-none text-gold sm:text-3xl">
-                                    {stat.num}
+                        {translations.stats.map((stat, idx) => {
+                            const ssotValues = [
+                                String(COMPANY_SCOPE_METRICS.productsAndShowcases),
+                                String(COMPANY_SCOPE_METRICS.industrySectors),
+                                String(COMPANY_SCOPE_METRICS.coreEnterprisePlatforms),
+                            ]
+                            return (
+                                <div key={stat.label} className="bg-navy p-4">
+                                    <div className="mb-1 text-2xl font-black leading-none text-gold sm:text-3xl">
+                                        {ssotValues[idx] ?? stat.num}
+                                    </div>
+                                    <div className="text-[0.58rem] font-bold tracking-[0.14em] text-cream/75 uppercase">
+                                        {stat.label}
+                                    </div>
                                 </div>
-                                <div className="text-[0.58rem] font-bold tracking-[0.14em] text-cream/75 uppercase">
-                                    {stat.label}
-                                </div>
-                            </div>
-                        ))}
+                            )
+                        })}
                     </motion.div>
                 </div>
 

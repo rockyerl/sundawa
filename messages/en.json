@@ -51,13 +51,13 @@
     }
   },
   "hero": {
-    "badge": "Software Modernization & Automation",
-    "line1": "Your old software",
-    "line2": "may be costing you more",
-    "line3": "than replacing it",
+    "badge": "Enterprise IT Services & Software Engineering",
+    "line1": "Enterprise software engineering,",
+    "line2": "system modernization,",
+    "line3": "and reliable integration",
     "line4": "",
-    "sub": "Enterprise system modernization, ERP integration, and custom business application engineering. We fix what slows your operations down without replacing what already works well.",
-    "ctaServices": "Discuss Your System",
+    "sub": "PT Sundawa Teknologi Indonesia engineers custom business platforms, modernizes legacy software incrementally, and connects ERP and operational data without disrupting workflows that still perform.",
+    "ctaServices": "Discuss Your Project",
     "ctaAbout": "View Case Studies",
     "scroll": "Scroll",
     "proof": "Verified Delivery",
@@ -71,28 +71,25 @@
     }
   },
   "problem": {
-    "label": "The Real Problem",
-    "heading1": "The problem usually isn't one broken system.",
-    "heading2": "It's everything around it.",
+    "label": "Operational Bottlenecks",
+    "heading1": "Bottlenecks rarely come from a single broken app;",
+    "heading2": "they grow inside the gaps between systems.",
     "points": [
-      "Your ERP handles one part of the business.",
-      "Excel handles another.",
-      "Teams copy information between systems.",
-      "Reports arrive late.",
-      "Old software becomes harder to change.",
-      "And every new tool adds another layer instead of removing one."
+      "Your core ERP handles accounting, while daily approvals, field tracking, and exception handling still rely on disconnected spreadsheets.",
+      "Operations teams re-enter identical records across departments, delaying management reporting and introducing manual reconciliation errors.",
+      "Business process updates stall because tightly coupled legacy code lacks documentation or relies on rigid third-party vendor schedules."
     ],
-    "closing": "Eventually, your team spends more time working around the software than the software spends working for them.",
-    "transition": "That's where we come in."
+    "closing": "We map your highest-cost operational bottlenecks first, preserve what continues to work reliably, and modernize or integrate only the components holding back your team.",
+    "transition": "Every engineering decision is structured for maintainability and measurable operational impact."
   },
   "about": {
     "label": "How We Work",
-    "heading1": "Not Just",
-    "heading2": "Another Team",
-    "heading3": "That Only Writes Code",
-    "p1": "You need people who can understand why the system is failing, decide what should change, build it without creating another layer of complexity, and stay responsible after launch.",
-    "p2": "We start with how your business actually operates, not with a preferred framework or a prepackaged product.",
-    "quote": "Software your team stops fighting with.",
+    "heading1": "Software Engineering",
+    "heading2": "Grounded in Operations",
+    "heading3": "and Post-Release Accountability",
+    "p1": "Our engineers diagnose where workflows stall before writing new code, keep system boundaries maintainable, and stay accountable through production support.",
+    "p2": "Engagements begin with how your business actually operates rather than forcing a prepackaged template or rigid framework.",
+    "quote": "Maintainable systems backed by clear documentation, auditable code quality, and full client ownership.",
     "ctaAboutPage": "Company Profile & Leadership",
     "missions": [
       {
@@ -137,16 +134,16 @@
     ]
   },
   "finalCta": {
-    "heading": "What's the system your team complains about every week?",
+    "heading": "Start with the operational system slowing your team down",
     "points": [
-      "The spreadsheet everyone depends on.",
-      "The application nobody wants to touch.",
-      "The workflow that takes five steps when it should take one.",
-      "The systems that should talk to each other but don't."
+      "Critical operational workflows that still require manual spreadsheet consolidation across teams.",
+      "Legacy applications that feel brittle whenever business rules, pricing, or compliance requirements change.",
+      "Disconnected ERP and field platforms causing double-entry and delayed executive visibility.",
+      "Core business processes constrained by rigid off-the-shelf licensing or missing custom workflows."
     ],
-    "startThere": "Start there.",
-    "cta": "Show Us What's Slowing You Down",
-    "supporting": "Tell us what's happening. We'll help determine whether it needs modernization, integration, automation, or something entirely new."
+    "startThere": "Recommended first step",
+    "cta": "Discuss Your Requirements",
+    "supporting": "Share what is happening inside your current workflow. Our engineering leads will help determine whether modernization, API integration, automation, or custom engineering fits best."
   },
   "values": {
     "label": "The Shift",
@@ -180,21 +177,21 @@
         "withSundawa": "Architecture addresses the underlying problem"
       }
     ],
-    "closing": "We don't replace technology simply because it's old. We understand your operation first, keep what still works, connect what should work together, and rebuild what is holding you back.",
-    "cta": "Tell Us Where Your System Breaks Down"
+    "closing": "We preserve legacy components that still perform reliably, integrate systems that must share data, and rebuild bottlenecks that limit operational scale.",
+    "cta": "Discuss Your Operational Bottlenecks"
   },
   "services": {
     "label": "Modernization",
     "heading1": "What Needs",
     "heading2": "To Change",
-    "sub": "Five reasons businesses reach the point where existing software can no longer carry the operation forward.",
-    "ctaContact": "Tell Us Where It Breaks Down",
+    "sub": "Five core Sundawa software engineering capabilities, complemented by one supporting visual design and creative production practice.",
+    "ctaContact": "Discuss Your Requirements",
     "ctaOutsource": "Calculate IT Team Cost",
     "ctaProcess": "See How We Work",
     "outcomeLabel": "Outcome",
     "viewDetail": "View details",
     "close": "Close",
-    "transition": "And these aren't capabilities we added to a sales page. They're the kind of systems we've already been trusted to build.",
+    "transition": "Each capability reflects production systems we design, integrate, and support for corporate and institutional clients.",
     "items": [
       {
         "num": "01",
@@ -239,12 +236,12 @@
       {
         "num": "06",
         "problem": "Brand identity, product visuals, and corporate creative assets lack consistency",
-        "tag": "Visual Design",
+        "tag": "Supporting Creative",
         "title": "Visual Design & Creative Production",
         "desc": "Visual communication design, commercial photo and video production, precision color grading, and social media art direction under the Sundawa ecosystem.",
         "outcome": "Publication-ready corporate, product, and campaign visuals.",
         "externalPartner": {
-          "badge": "Sundawa Creative Unit · rgustara.my.id",
+          "badge": "Supporting Creative Unit · rgustara.my.id",
           "domain": "rgustara.my.id",
           "liveUrl": "https://rgustara.my.id",
           "ctaLabel": "View Visual Showcase"
@@ -253,20 +250,20 @@
     ],
     "stats": [
       {
-        "num": "30+",
-        "label": "Projects Done"
-      },
-      {
         "num": "5",
-        "label": "Core Services"
+        "label": "Core Engineering Services"
       },
       {
-        "num": "15+",
-        "label": "Active Clients"
+        "num": "1",
+        "label": "Supporting Creative Unit"
       },
       {
-        "num": "5+",
-        "label": "Years Experience"
+        "num": "6",
+        "label": "Industry Verticals"
+      },
+      {
+        "num": "4",
+        "label": "Enterprise Platforms"
       }
     ]
   },
@@ -744,7 +741,7 @@
         "num": "03",
         "tag": "Development",
         "title": "Iterative Development",
-        "desc": "Progress you can track, not just wait for.",
+        "desc": "Transparent engineering progress tracked through testable sprint releases.",
         "points": [
           "Weekly / bi-weekly sprints",
           "Regular progress demos",
@@ -852,12 +849,12 @@
     "impact": "Impact",
     "backToPortfolio": "Back to Portfolio",
     "ctaEyebrow": "Consultation & Transformation",
-    "ctaTitle": "Have a Similar System Requirement?",
+    "ctaTitle": "Planning a Similar System Engagement?",
     "ctaDacarTitle": "Ready to Build a Distribution Platform or Data Integration?",
     "ctaSubtitle": "Consult your system architecture, API integration, or technology transformation roadmap with Sundawa software engineers.",
-    "ctaIntegrationButton": "Discuss Your Integration Needs",
-    "ctaModernizationButton": "Discuss Your Modernization Needs",
-    "ctaDefaultButton": "Discuss Your System Needs"
+    "ctaIntegrationButton": "Discuss a Similar Project",
+    "ctaModernizationButton": "Discuss a Similar Project",
+    "ctaDefaultButton": "Discuss a Similar Project"
   },
   "contactPage": {
     "navBack": "Back",
@@ -1153,9 +1150,9 @@
   "servicesPage": {
     "navBack": "Back",
     "navTitle": "Our Services",
-    "eyebrow": "Enterprise IT Services",
+    "eyebrow": "Core Engineering & Supporting Creative Services",
     "title": "Software Engineering, Modernization & System Integration",
-    "subtitle": "Six capabilities under the Sundawa ecosystem: spanning enterprise software engineering and system integration through visual design and creative production.",
+    "subtitle": "Five core Sundawa software engineering capabilities as our primary practice, complemented by one supporting visual design unit.",
     "viewDetail": "View Details",
     "backToServices": "Back to Services",
     "challenge": "Challenge",
@@ -1180,7 +1177,7 @@
           },
           {
             "title": "Phased Migration Plan & Runbook",
-            "desc": "Milestone rollout strategy (Strangler Fig pattern) with zero-downtime cutover procedures and safety-first rollback plans."
+            "desc": "Milestone rollout strategy (Strangler Fig pattern) structured to minimize operational downtime with documented rollback procedures."
           }
         ],
         "caseStudy": {
@@ -1199,8 +1196,8 @@
               "label": "Paperless & Transparent"
             },
             {
-              "value": "0 Min",
-              "label": "Migration Downtime"
+              "value": "Phased",
+              "label": "Controlled Cutover Execution"
             }
           ],
           "href": "/portfolio/dacar-by-undp"
@@ -1414,7 +1411,7 @@
         "outcome": "Curated, publication-ready visual assets formatted across 1:1, 4:5, 9:16, and 16:9.",
         "details": "Delivered under the Sundawa creative practice and led by visual producer Rady Yusuf Gustara (10+ years of industry experience), every project follows four structured stages: Pre-Production (creative brief, moodboard, shot list, and storyboard), Production (commercial photo and video capture), Post-Production (retouching and DCI-P3 / Rec.709 color grading), and Final Delivery.",
         "externalService": {
-          "badge": "Creative Service Under Sundawa · Showcase at rgustara.my.id",
+          "badge": "Supporting Creative Service Under Sundawa · Showcase rgustara.my.id",
           "providerName": "Sundawa Creative & Visual Production — Rady Gustara",
           "domain": "rgustara.my.id",
           "liveUrl": "https://rgustara.my.id",
@@ -1451,7 +1448,7 @@
       }
     },
     "deliverablesLabel": "What You Receive (Tangible Deliverables)",
-    "ctaProjectEstimate": "Request Project Estimate",
+    "ctaProjectEstimate": "Discuss Your Requirements",
     "caseStudyLabel": "Verified Delivery & Reference Case Study",
     "caseStudyView": "View Full Case Study"
   },
@@ -1565,15 +1562,15 @@
     "stats": [
       {
         "num": "7",
-        "label": "Products & Initiatives"
+        "label": "Products & Showcases"
       },
       {
-        "num": "5+",
+        "num": "6",
         "label": "Industry Sectors"
       },
       {
-        "num": "100%",
-        "label": "Built In-House"
+        "num": "4",
+        "label": "Core Enterprise Platforms"
       }
     ],
     "categories": {
@@ -1582,15 +1579,15 @@
       "saas": "SaaS & Mobility"
     },
     "statuses": {
-      "liveSaas": "Production",
-      "enterpriseB2B": "Demo",
-      "prototype": "Prototype",
+      "liveSaas": "Production Product",
+      "enterpriseB2B": "Capability Demo",
+      "prototype": "Product Prototype",
       "authPortal": "Production (Auth-Gated)",
-      "livePlatform": "Production"
+      "livePlatform": "Active Operations"
     },
     "actions": {
       "viewCaseStudy": "View Case Study",
-      "visitSite": "Open Platform",
+      "visitSite": "Open Live Showcase / Portal",
       "fullDetail": "Full Case Study",
       "close": "Close",
       "backToProducts": "Back to Products",
@@ -1614,7 +1611,8 @@
         "liveDomain": "Live Domain",
         "techStack": "Stack & Capabilities",
         "complianceNote": "Security & Compliance"
-      }
+      },
+      "ctaButton": "Request a Demo"
     },
     "items": {
       "sewaka": {
@@ -1636,9 +1634,9 @@
           "architecture": "Next.js SaaS application equipped with Email/Password & Google OAuth authentication, Row-Level Security (RLS) for couple and family workspace isolation, and real-time progress and budget allocation tracking.",
           "impact": "Consolidates vendor tracking, real-time budgets, QR guest invites, and traditional ceremony rundowns in one workspace. Published showcase stories on the Sewaka site illustrate up to 60 preparation hours and IDR 18 million saved.",
           "highlights": [
-            "60 hours saved (Rina & Budi · Javanese Custom)",
-            "IDR 18M budget saved (Dewi & Andi · Madurese Custom)",
-            "100% on-schedule Day-H (Sari & Reza · Sundanese Custom)"
+            "[Scenario Example] Structured cultural task & ceremony checklist",
+            "[Scenario Example] Centralized budget and vendor milestone tracking",
+            "[Scenario Example] Shared Day-H rundown alignment for families & vendors"
           ],
           "scenarios": [
             {
@@ -1651,7 +1649,7 @@
             },
             {
               "title": "Sari & Reza (Bandung · Sundanese Custom)",
-              "outcome": "Executed complex multi-family Day-H Sundanese ceremony rundowns 100% on schedule."
+              "outcome": "[Illustrative Scenario] Event timeline kept aligned across family coordinators and vendors."
             }
           ]
         }
@@ -1806,7 +1804,7 @@
         "sector": "Smart Mobility & Car Rental",
         "tagline": "Pick a car. Ready to roll.",
         "summary": "Deposit-free car rental platform serving Greater Bandung, Cimahi, and Padalarang, featuring a 14+ late-model fleet catalog, real-time rate calculator, free Whoosh Padalarang pickup, and WhatsApp booking.",
-        "badgeMetric": "4.95/5 Rating · 1,200+ Renters",
+        "badgeMetric": "Active Operations · Greater Bandung",
         "modules": [
           "14+ Unit Fleet Catalog (MPV, SUV & City Car)",
           "Real-Time Weekday / Weekend Rate Calculator",
@@ -1818,11 +1816,11 @@
           "challenge": "High-speed rail passengers and family travelers frequently face steep cash security deposits, unclear weekday vs. weekend rate cards, and station pickup delays upon arrival.",
           "solution": "Abo Rent Car publishes transparent pricing across 14 vehicles (2022–2024 models, from IDR 275k/day self-drive or +IDR 200k/day chauffeur) with Zero Cash Deposit (KTP & SIM only), a Whoosh train-number & pickup calculator, and instant WhatsApp booking.",
           "architecture": "High-conversion web platform with vehicle category filtering, dynamic multi-day rate calculator with preset pickup hubs, dedicated /b2b corporate route, and 10-minute dispatch staging near Whoosh Padalarang.",
-          "impact": "Maintains a 4.95/5 rating across 1,200+ renters with 100% on-time station pickups, 15-minute pre-arrival vehicle staging, and 5-minute KTP/SIM document handover.",
+          "impact": "Supports 1,200+ service bookings (internal operator records) featuring scheduled vehicle staging prior to Whoosh Padalarang arrival and streamlined ID verification.",
           "highlights": [
-            "4.95/5 customer rating across 1,200+ renters",
-            "14+ late-model vehicles (2022–2024) · 100% on-time pickup",
-            "Zero cash deposit · 5-minute document handover"
+            "Transparent route-based pricing calculator & booking portal",
+            "14+ operational fleet units (2022–2024) with scheduled station staging",
+            "Direct WhatsApp booking flow & streamlined handover checklist"
           ],
           "scenarios": [
             {
@@ -1849,7 +1847,7 @@
         "accessNote": "This application is a secured operational HRIS portal. The link leads to the official login gateway (TLS 1.3 & AES-256); full access is restricted to authorized employees and HR personnel.",
         "modules": [
           "Multi-Tier Automated Payroll & Tax/Benefit Deductions",
-          "Sub-Second Biometric IoT Live Sync & Geofenced Attendance",
+          "Biometric IoT Webhook Attendance Sync & Geofenced Check-in",
           "Dynamic Shift Management & Multi-Branch Approval Flows",
           "Employee Self-Service (ESS) Portal with Granular Access & TLS 1.3"
         ],
@@ -1860,9 +1858,9 @@
           "architecture": "Modern enterprise Next.js architecture with end-to-end encryption (TLS 1.3 & AES-256), real-time IoT attendance event queues, and strict tenant data isolation. SUNDAWA People supports the implementation of organizational information security controls within the ISO/IEC 27001 framework, including through role-based access control and multi-tier approval workflows.",
           "impact": "Accelerates monthly HR reconciliation cycles by up to 10x, eliminates manual payroll discrepancies, and provides real-time multi-branch workforce visibility.",
           "highlights": [
-            "99.98% Payroll Precision (Internal Audit Q1–Q3 2026, sample of 2,400+ pay slips)",
-            "Sub-Second Live Sync IoT Biometric Webhook",
-            "10x Faster HR Efficiency with Multi-Tier Approvals"
+            "Multi-tier payroll engine with verifiable approval audit trails",
+            "Biometric IoT attendance webhook integration into HR records",
+            "Role-based leave, overtime, and reimbursement approval workflows"
           ],
           "scenarios": [
             {
@@ -1927,7 +1925,7 @@
     "commitmentBox": {
       "label": "Pre-Engagement Verification",
       "desc": "Need our standard mutual NDA, vendor security questionnaire response, or an architecture review with our technical leadership?",
-      "ctaNda": "Request NDA & Security Review"
+      "ctaNda": "Request Security Review"
     },
     "transparencyNotice": {
       "title": "Transparency & Non-Certification Notice",
@@ -1944,7 +1942,7 @@
         "title": "Information Security & Data Protection",
         "summary": "Defense-in-depth data protection across application, network, and database tiers from day-one architecture design.",
         "controls": [
-          "Encryption in transit (TLS 1.3) and protected handling of sensitive records at rest",
+          "In-transit encryption (HTTPS / TLS 1.2–1.3 per deployment edge) and encrypted at-rest storage verified per target system architecture",
           "Role-Based Access Control (RBAC) and database Row-Level Security (RLS) enforcement",
           "Fail-fast environment variable validation with zero hardcoded credentials in source code",
           "Strict separation between development, staging, and production environments"
@@ -1971,7 +1969,7 @@
           "Automated unit & domain contract tests (Vitest) paired with strict TypeScript checking",
           "Static analysis (ESLint) enforced inside continuous integration pipelines",
           "Written Acceptance Criteria and structured User Acceptance Testing (UAT) sign-offs",
-          "WCAG 2.2 AA accessibility and cross-device ergonomic verification"
+          "WCAG 2.2 Level AA target (24×24 CSS px minimum target size compliance, with 44×44 CSS px applied internally on primary controls)"
         ]
       },
       {
@@ -1981,7 +1979,7 @@
         "summary": "Security engineered directly into discovery, coding, and deployment—never bolted on after release.",
         "controls": [
           "Early threat modeling covering authentication, authorization, and API integration surfaces",
-          "Pre-release security verification aligned with OWASP ASVS & WSTG checklists",
+          "Pre-release security verification mapped to OWASP ASVS v4.0 (Level 1/2 baseline) and OWASP WSTG scope per application boundary",
           "Dependency hygiene and CI/CD supply-chain safeguards",
           "Server-side input validation and structured audit logging for critical administrative actions"
         ]
@@ -1993,7 +1991,7 @@
         "summary": "Operational resilience and flexible deployment topologies tailored to regulated enterprise sectors.",
         "controls": [
           "Flexible hosting models: On-Premise, Private Cloud, or sovereign institutional infrastructure",
-          "Automated encrypted database backup routines with documented recovery procedures",
+          "Automated encrypted backup procedures and disaster recovery runbooks aligned to project-specific SLA, RPO, and RTO targets",
           "Reproducible infrastructure and environment setup documentation",
           "Structured post-launch support and incident escalation aligned with agreed SLAs"
         ]
@@ -2049,26 +2047,26 @@
         {
           "framework": "ISO/IEC 27001",
           "scope": "Information Security & Access",
-          "practice": "Tiered RBAC, encrypted transport & sessions, isolated environment secrets, and mutual NDA controls.",
-          "statusLabel": "Internal Reference Controls"
+          "practice": "Tiered RBAC, isolated environment secrets, mutual NDA workflows, and access revocation — maintained as an internal control reference (not a formal certification claim).",
+          "statusLabel": "Reference Only (Non-Certified)"
         },
         {
           "framework": "ISO/IEC 25010",
           "scope": "Software Product Quality",
-          "practice": "Modular feature-first architecture, strict type safety, automated contract tests, and WCAG AA compliance.",
-          "statusLabel": "Internal Engineering Standard"
+          "practice": "Mapped directly to observable checks: Vitest domain & SSR contract suites, TypeScript strict typing, server validation boundaries, and responsive UI checks.",
+          "statusLabel": "Mapped to Actual Checks"
         },
         {
-          "framework": "OWASP ASVS / WSTG",
+          "framework": "OWASP ASVS v4.0 / WSTG",
           "scope": "Application & API Security",
-          "practice": "Server payload validation, HMAC session protection, XSS/CSRF mitigation, and pre-release security reviews.",
-          "statusLabel": "Active Verification Checklist"
+          "practice": "Scoped server payload validation, HMAC session protection, rate limiting, XSS/CSRF mitigation, and pre-release review per application boundary.",
+          "statusLabel": "Scoped Verification Baseline"
         },
         {
           "framework": "COBIT 2019 / COBIT 7",
           "scope": "IT Governance & Release Risk",
-          "practice": "Mandatory release quality gates, review separation of duties, and traceable release evidence.",
-          "statusLabel": "Governance Alignment"
+          "practice": "Provisional governance reference covering mandatory release gates, separation of review duties, and risk traceability (no self-assigned ISACA scores claimed).",
+          "statusLabel": "Provisional Governance Mapping"
         }
       ]
     },
@@ -2099,8 +2097,8 @@
         },
         {
           "code": "UX-A11Y",
-          "name": "UX & WCAG 2.2 AA Gate",
-          "desc": "Validates color contrast, keyboard navigation, 44px touch targets, and assistive semantics."
+          "name": "UX & WCAG 2.2 AA Target Gate",
+          "desc": "Audits color contrast, keyboard navigation, WCAG 2.2 AA minimum 24×24 CSS px target size (44×44 CSS px internal target for primary controls), and ARIA semantics."
         },
         {
           "code": "BUILD-INTEGRITY",
@@ -2112,14 +2110,14 @@
     "cta": {
       "heading": "Ready for a Vendor Security & Governance Review?",
       "sub": "Share your organization security questionnaire or schedule a 30-minute architecture walkthrough with our technical leads.",
-      "primary": "Request NDA & Technical Review",
+      "primary": "Request Security Review",
       "secondary": "Discuss via WhatsApp",
       "whatsappMessage": "Hello Sundawa team, we would like to discuss your Enterprise Trust Center, Mutual NDA, and security practices for an upcoming project."
     },
     "dueDiligence": {
       "eyebrow": "Due Diligence Evidence Pack (Under NDA)",
       "heading": "Verifiable Control Artifacts for Enterprise Procurement",
-      "sub": "To support corporate vendor assessments and IT security due diligence, PT Sundawa Teknologi Indonesia provides the following artifact pack upon Mutual NDA execution:",
+      "sub": "To support enterprise vendor due diligence, PT Sundawa Teknologi Indonesia prepares scoped copies of the following artifacts upon Mutual NDA execution:",
       "items": [
         {
           "title": "Security & Architecture Overview",
@@ -2129,7 +2127,7 @@
         {
           "title": "Release Quality Gate Reports",
           "format": "CI/CD EVIDENCE",
-          "desc": "Sample outputs covering static linting, strict TypeScript checks, automated Vitest suites, and OWASP checklists."
+          "desc": "Representative pipeline verification outputs (ESLint, strict TypeScript checking, Vitest suites) aligned with internal quality gates."
         },
         {
           "title": "Backup, DR & Handover SOP",
@@ -2274,7 +2272,8 @@
     "results": {
       "scoreLabel": "System Health Score",
       "breakdownTitle": "4-Dimension Readiness Breakdown",
-      "priorityBadge": "Top Priority"
+      "priorityBadge": "Top Priority",
+      "tailoredActionsLabel": "Prioritized Actions From Your Answers"
     },
     "leadForm": {
       "eyebrow": "Executive Next Step",
@@ -2283,7 +2282,7 @@
       "nameLabel": "Full Name",
       "emailLabel": "Work Email",
       "companyLabel": "Company / Organization",
-      "submit": "Submit Score & Schedule Review",
+      "submit": "Discuss Your Assessment Results",
       "submitting": "Sending Assessment Snapshot...",
       "successTitle": "Assessment Snapshot Received",
       "successBody": "Sundawa engineering leads have received your readiness score and will follow up within 1 business day with initial recommendations.",
@@ -2301,6 +2300,22 @@
       "header": "System Health Assessment Result",
       "company": "Company",
       "priority": "Priority Areas"
+    },
+    "questionActions": {
+      "legacy_maintenance": "Isolate the highest-maintenance legacy modules first for phased decoupling instead of ongoing firefighting.",
+      "legacy_release": "Introduce automated regression checks and CI pipelines to make business workflow releases predictable.",
+      "integration_manual": "Deploy API or webhook integration middleware to eliminate manual spreadsheet re-entry across ERP modules.",
+      "integration_visibility": "Consolidate cross-department operational data pipelines so leadership avoids multi-day reporting lags.",
+      "security_access": "Enforce role-based access controls (RBAC) and tamper-evident audit logging across business-critical modules.",
+      "security_recovery": "Define explicit RPO/RTO recovery targets and establish scheduled restoration testing for encrypted backups.",
+      "operations_bottleneck": "Automate repetitive multi-step approvals and billing reconciliations constraining transaction growth.",
+      "operations_ownership": "Ensure full source code repository access, schemas, and architectural documentation are contractually secured."
+    },
+    "methodology": {
+      "eyebrow": "Scoring Methodology & Scope Boundary",
+      "title": "How This Readiness Diagnostic Is Calculated",
+      "summary": "The evaluation scores {questions} operational indicators across {dimensions} equal-weight dimensions (0–3 scale per question, {maxTotal} total points). Your full score, tier, and prioritized recommendations display immediately without requiring email submission.",
+      "scopeBoundary": "Scope boundary: This tool provides an initial self-assessment for planning discussions and does not replace a formal software architecture review or information security audit."
     }
   },
   "partnersPage": {
@@ -2438,6 +2453,11 @@
       "downtimeCostPerHour": {
         "label": "Estimated Cost per Downtime Hour ({currency})",
         "hint": "Delayed billing, idle teams, SLA penalties, or overtime recovery cost per hour."
+      },
+      "efficiencyGainPct": {
+        "label": "Assumed Modernization Efficiency Gain (%)",
+        "hint": "Adjust this slider to test conservative or moderate automation impact for your organization (±10% sensitivity band computed automatically).",
+        "defaultTag": "Model Default"
       }
     },
     "results": {
@@ -2447,8 +2467,9 @@
       "manualWaste": "Manual Workarounds & Reconciliation",
       "maintenanceDrain": "Legacy Maintenance & Patch Drain",
       "downtimeLoss": "Operational Downtime Impact",
-      "savingsLabel": "[Model Estimate] Potential Annual Efficiency Gain (40%–60%)",
-      "modelNote": "Figures above are modeled estimates derived from your inputs to support internal business-case planning, not guaranteed financial outcomes."
+      "savingsLabel": "[Model Estimate] Potential Annual Efficiency Gain ({lowPct}%–{highPct}%)",
+      "modelNote": "Figures above are modeled estimates derived from your inputs to support internal business-case planning, not guaranteed financial outcomes.",
+      "pointEstimateLabel": "Selected Point Estimate ({pct}%)"
     },
     "cta": {
       "primary": "Discuss Modernization ROI",
@@ -2461,7 +2482,8 @@
       "manualFormula": "• Annual Manual Workarounds = Affected Staff × Weekly Manual Hours × {weeks} Working Weeks × Loaded Hourly Cost.",
       "maintenanceFormula": "• Annual Legacy Maintenance = Monthly Legacy Maintenance & Licensing × {months} Months.",
       "downtimeFormula": "• Annual Downtime Exposure = Monthly Unplanned Downtime Hours × {months} Months × Cost per Downtime Hour.",
-      "savingsFormula": "• Efficiency Gain Range (40%–60%) represents a conservative modeled benchmark from workflow automation and system stabilization; actual savings depend on scope."
+      "savingsFormula": "• Efficiency Gain ({pointPct}% midpoint, {lowPct}%–{highPct}% band) is a user-adjustable planning benchmark; realized savings depend on implementation scope and adoption.",
+      "currencyNote": "• Multi-Currency Baseline ({currency}): Presets reflect standalone regional operational cost defaults rather than live foreign-exchange conversion."
     }
   },
   "resourcesPage": {
@@ -2525,7 +2547,7 @@
         "checklist": [
           "Clear ownership of bespoke source code (excluding third-party licenses & pre-existing libraries) and live Git transparency",
           "Willingness to sign a standard Mutual NDA prior to initial technical discovery",
-          "Verifiable production track record (Problem → Execution → Results), not just UI mockups",
+          "Verifiable production delivery track record (Problem, Architecture, and Verified Outcomes)",
           "Automated QA testing, strict type checking, and enforced CI/CD release quality gates",
           "Direct involvement of named senior architects and technical leads—not bait-and-switch",
           "Support for on-premise/private cloud deployment built on open standards designed to minimize vendor lock-in",

@@ -1,3 +1,8 @@
+export interface PostReference {
+    title: string
+    url: string
+}
+
 export interface Post {
     id: string
     title: string
@@ -6,6 +11,12 @@ export interface Post {
     excerpt?: string
     main_image_url?: string
     published_at?: string
+    last_reviewed_at?: string
+    author_name?: string
+    author_role?: string
+    reviewer_name?: string
+    tradeoffs_summary?: string
+    references?: readonly PostReference[]
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {

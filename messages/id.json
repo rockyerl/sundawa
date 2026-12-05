@@ -51,13 +51,13 @@
     }
   },
   "hero": {
-    "badge": "Modernisasi & Otomatisasi Perangkat Lunak",
-    "line1": "Sistem lama Anda",
-    "line2": "bisa jadi lebih mahal",
-    "line3": "daripada menggantinya",
+    "badge": "Enterprise IT Services & Software Engineering",
+    "line1": "Rekayasa software enterprise,",
+    "line2": "modernisasi sistem,",
+    "line3": "dan integrasi operasional",
     "line4": "",
-    "sub": "Jasa modernisasi sistem, integrasi ERP, dan pengembangan aplikasi bisnis custom untuk perusahaan. Kami memperbaiki apa yang menghambat operasional Anda tanpa mengganti apa yang masih berfungsi dengan baik.",
-    "ctaServices": "Diskusikan Sistem Anda",
+    "sub": "PT Sundawa Teknologi Indonesia merancang aplikasi bisnis khusus, memodernisasi sistem lama secara bertahap, serta menghubungkan ERP dan alur data perusahaan tanpa mengganggu sistem yang masih berjalan baik.",
+    "ctaServices": "Diskusikan Proyek Anda",
     "ctaAbout": "Lihat Studi Kasus",
     "scroll": "Scroll",
     "proof": "Bukti Pengerjaan",
@@ -71,28 +71,25 @@
     }
   },
   "problem": {
-    "label": "Masalah Sesungguhnya",
-    "heading1": "Masalahnya biasanya bukan satu sistem yang rusak.",
-    "heading2": "Tapi semua hal di sekitarnya.",
+    "label": "Akar Hambatan Operasional",
+    "heading1": "Kendala jarang berasal dari satu aplikasi saja,",
+    "heading2": "melainkan celah antar-sistem di sekitarnya.",
     "points": [
-      "ERP Anda menangani satu bagian bisnis.",
-      "Excel menangani bagian lainnya.",
-      "Tim menyalin informasi antar sistem secara manual.",
-      "Laporan datang terlambat.",
-      "Perangkat lunak lama makin sulit diubah.",
-      "Dan setiap alat baru justru menambah satu lapisan, bukan menghilangkannya."
+      "Sistem ERP hanya mencakup sebagian transaksi, sementara proses persetujuan dan rekonsiliasi masih berjalan di spreadsheet terpisah.",
+      "Tim operasional harus memasukkan ulang data antar-aplikasi secara manual sehingga laporan konsolidasi tertunda hingga akhir pekan atau akhir bulan.",
+      "Perubahan proses bisnis terhambat karena kode lama sulit dimodifikasi, minim dokumentasi, dan bergantung pada vendor terdahulu."
     ],
-    "closing": "Pada akhirnya, tim Anda menghabiskan lebih banyak waktu menyiasati perangkat lunak, dibanding perangkat lunak itu bekerja untuk tim Anda.",
-    "transition": "Di sinilah kami hadir."
+    "closing": "Kami membantu memetakan titik hambat paling mahal terlebih dahulu, menjaga modul yang masih efektif, serta memodernisasi atau mengintegrasikan bagian yang memperlambat tim Anda.",
+    "transition": "Fokus kami adalah perbaikan operasional yang dapat diukur dan dipelihara jangka panjang."
   },
   "about": {
-    "label": "Cara Kami Bekerja",
-    "heading1": "Bukan Hanya",
-    "heading2": "Tim yang",
-    "heading3": "Menulis Kode",
-    "p1": "Anda butuh tim yang memahami mengapa sistem gagal, menentukan apa yang perlu diubah, membangunnya tanpa menambah lapisan kerumitan baru, dan tetap bertanggung jawab setelah peluncuran.",
-    "p2": "Kami mulai dari cara bisnis Anda benar-benar berjalan, bukan dari kerangka kerja favorit atau produk jadi yang dipaksakan.",
-    "quote": "Perangkat lunak yang tidak lagi dilawan oleh tim Anda.",
+    "label": "Pendekatan Kerja",
+    "heading1": "Rekayasa Perangkat Lunak",
+    "heading2": "Berbasis Operasional",
+    "heading3": "dan Tanggung Jawab Rilis",
+    "p1": "Tim kami memetakan mengapa sebuah sistem terhambat sebelum menulis baris kode baru, menjaga struktur arsitektur tetap bersih, dan mendampingi pemeliharaan pasca-peluncuran.",
+    "p2": "Setiap proyek dimulai dari alur operasional aktual perusahaan Anda, bukan memaksakan kerangka kerja atau paket produk seragam.",
+    "quote": "Sistem terstruktur dengan dokumentasi lengkap, kode yang dapat diaudit, dan kepemilikan penuh di tangan klien.",
     "ctaAboutPage": "Profil Perusahaan & Tim Pimpinan",
     "missions": [
       {
@@ -137,16 +134,16 @@
     ]
   },
   "finalCta": {
-    "heading": "Sistem mana yang terus dikeluhkan tim Anda setiap minggu?",
+    "heading": "Mulai dari sistem yang paling memperlambat tim Anda",
     "points": [
-      "Spreadsheet yang semua orang andalkan.",
-      "Aplikasi yang tidak ingin disentuh siapa pun.",
-      "Alur kerja lima langkah yang seharusnya cukup satu langkah.",
-      "Sistem-sistem yang seharusnya saling terhubung, tapi tidak."
+      "Spreadsheet operasional yang terus direkonsiliasi manual setiap minggu oleh beberapa divisi.",
+      "Aplikasi lama yang berisiko tinggi setiap kali ada penyesuaian fitur atau regulasi baru.",
+      "Sistem ERP dan aplikasi lapangan yang belum terhubung sehingga memicu input data berulang.",
+      "Kebutuhan platform khusus ketika perangkat lunak siap pakai membatasi alur kerja internal Anda."
     ],
-    "startThere": "Mulai dari situ.",
-    "cta": "Tunjukkan yang Memperlambat Anda",
-    "supporting": "Ceritakan apa yang sedang terjadi. Kami bantu tentukan apakah itu butuh modernisasi, integrasi, otomatisasi, atau sesuatu yang sepenuhnya baru."
+    "startThere": "Langkah berikutnya",
+    "cta": "Diskusikan Kebutuhan Anda",
+    "supporting": "Bagikan konteks sistem yang sedang berjalan. Tim arsitek kami akan membantu mengevaluasi opsi modernisasi, integrasi API, otomatisasi, atau pengembangan bertahap."
   },
   "values": {
     "label": "Transformasi",
@@ -180,21 +177,21 @@
         "withSundawa": "Arsitektur menyelesaikan akar masalah"
       }
     ],
-    "closing": "Kami tidak mengganti teknologi hanya karena usianya sudah lama. Kami pahami operasional Anda terlebih dahulu, pertahankan yang masih berjalan, hubungkan yang seharusnya saling terhubung, dan bangun ulang yang menghambat Anda.",
-    "cta": "Ceritakan di Mana Sistem Anda Bermasalah"
+    "closing": "Kami menjaga komponen lama yang masih stabil, menghubungkan sistem yang perlu bertukar data, dan memodernisasi bagian yang membatasi pertumbuhan bisnis.",
+    "cta": "Diskusikan Hambatan Sistem Anda"
   },
   "services": {
     "label": "Modernisasi",
     "heading1": "Apa yang",
     "heading2": "Perlu Diubah",
-    "sub": "Lima alasan umum bisnis mencapai titik di mana perangkat lunak yang ada sudah tidak mampu lagi menopang operasional.",
-    "ctaContact": "Sampaikan Titik Masalah Anda",
+    "sub": "Lima layanan utama rekayasa perangkat lunak Sundawa, ditambah satu layanan pendukung desain visual dan produksi kreatif.",
+    "ctaContact": "Diskusikan Kebutuhan Anda",
     "ctaOutsource": "Hitung Biaya Tim IT",
     "ctaProcess": "Lihat Cara Kerja Kami",
     "outcomeLabel": "Hasil",
     "viewDetail": "Lihat detail",
     "close": "Tutup",
-    "transition": "Dan ini bukan sekadar kemampuan yang kami tambahkan ke halaman penjualan. Ini adalah jenis sistem yang sudah dipercayakan kepada kami untuk dibangun.",
+    "transition": "Setiap layanan di atas dirancang berdasarkan alur kerja nyata yang kami tangani pada proyek klien korporat dan institusi.",
     "items": [
       {
         "num": "01",
@@ -239,12 +236,12 @@
       {
         "num": "06",
         "problem": "Identitas visual, konten produk, dan materi kreatif korporat belum tergarap optimal",
-        "tag": "Desain Visual",
+        "tag": "Pendukung Kreatif",
         "title": "Desain Visual & Produksi Kreatif",
         "desc": "Layanan desain komunikasi visual, fotografi & video komersial, olah warna presisi, serta arahan konten media sosial di bawah ekosistem Sundawa.",
         "outcome": "Materi visual korporat & produk berstandar tinggi yang siap dipublikasikan.",
         "externalPartner": {
-          "badge": "Unit Kreatif Sundawa · rgustara.my.id",
+          "badge": "Layanan Pendukung Kreatif · rgustara.my.id",
           "domain": "rgustara.my.id",
           "liveUrl": "https://rgustara.my.id",
           "ctaLabel": "Lihat Karya Visual"
@@ -253,20 +250,20 @@
     ],
     "stats": [
       {
-        "num": "30+",
-        "label": "Proyek Selesai"
-      },
-      {
         "num": "5",
-        "label": "Layanan Inti"
+        "label": "Layanan Inti Engineering"
       },
       {
-        "num": "15+",
-        "label": "Klien Aktif"
+        "num": "1",
+        "label": "Unit Pendukung Kreatif"
       },
       {
-        "num": "5+",
-        "label": "Tahun Pengalaman"
+        "num": "6",
+        "label": "Sektor Industri Target"
+      },
+      {
+        "num": "4",
+        "label": "Platform Enterprise"
       }
     ]
   },
@@ -744,7 +741,7 @@
         "num": "03",
         "tag": "Pengembangan",
         "title": "Pengembangan Iteratif",
-        "desc": "Kemajuan yang bisa Anda pantau, bukan hanya ditunggu.",
+        "desc": "Kemajuan sprint yang transparan dengan rilis bertahap yang dapat diuji sejak awal.",
         "points": [
           "Sprint mingguan / dua mingguan",
           "Demo kemajuan rutin",
@@ -852,12 +849,12 @@
     "impact": "Dampak",
     "backToPortfolio": "Kembali ke Portfolio",
     "ctaEyebrow": "Konsultasi & Transformasi",
-    "ctaTitle": "Punya Kebutuhan Sistem Serupa?",
+    "ctaTitle": "Memiliki Kebutuhan Proyek Serupa?",
     "ctaDacarTitle": "Siap Membangun Platform Distribusi atau Integrasi Data?",
     "ctaSubtitle": "Konsultasikan arsitektur sistem, integrasi API, atau rencana transformasi teknologi Anda bersama tim rekayasa perangkat lunak Sundawa.",
-    "ctaIntegrationButton": "Diskusikan Kebutuhan Integrasi Anda",
-    "ctaModernizationButton": "Diskusikan Modernisasi Sistem Anda",
-    "ctaDefaultButton": "Diskusikan Kebutuhan Sistem Anda"
+    "ctaIntegrationButton": "Diskusikan Proyek Serupa",
+    "ctaModernizationButton": "Diskusikan Proyek Serupa",
+    "ctaDefaultButton": "Diskusikan Proyek Serupa"
   },
   "contactPage": {
     "navBack": "Kembali",
@@ -1153,9 +1150,9 @@
   "servicesPage": {
     "navBack": "Kembali",
     "navTitle": "Layanan Kami",
-    "eyebrow": "Layanan Rekayasa Enterprise",
+    "eyebrow": "Layanan Utama Engineering & Pendukung Kreatif",
     "title": "Layanan Pengembangan, Modernisasi & Integrasi Sistem",
-    "subtitle": "Enam kapabilitas di bawah ekosistem Sundawa: mulai dari rekayasa perangkat lunak enterprise dan integrasi sistem hingga desain visual & produksi kreatif.",
+    "subtitle": "Lima layanan inti rekayasa perangkat lunak Sundawa sebagai fokus utama, dilengkapi satu layanan pendukung desain visual di bawah ekosistem Sundawa.",
     "viewDetail": "Lihat Detail",
     "backToServices": "Kembali ke Layanan",
     "challenge": "Tantangan",
@@ -1180,7 +1177,7 @@
           },
           {
             "title": "Rencana Migrasi Bertahap (Phased Rollout Runbook)",
-            "desc": "Jadwal dan strategi rilis bertahap (Strangler Fig pattern) dengan rencana rollback aman tanpa downtime pada operasional bisnis aktif."
+            "desc": "Strategi rilis bertahap (pola Strangler Fig) yang dirancang untuk meminimalkan gangguan operasional dengan prosedur rollback terdokumentasi."
           }
         ],
         "caseStudy": {
@@ -1199,8 +1196,8 @@
               "label": "Nirkertas & Transparan"
             },
             {
-              "value": "0 Menit",
-              "label": "Downtime Saat Migrasi"
+              "value": "Bertahap",
+              "label": "Cutover Terjadwal Tanpa Gangguan"
             }
           ],
           "href": "/portfolio/dacar-by-undp"
@@ -1414,7 +1411,7 @@
         "outcome": "Aset visual terkurasi dalam multi-format (1:1, 4:5, 9:16, 16:9) yang siap tayang di seluruh kanal.",
         "details": "Sebagai bagian dari layanan kreatif di bawah Sundawa yang dipimpin oleh produser visual Rady Yusuf Gustara (10+ tahun pengalaman industri), setiap produksi dijalankan terstruktur melalui empat tahap: Pra-Produksi (brief kreatif, moodboard, shot list, & storyboard), Produksi (pengambilan foto & video komersial), Pasca-Produksi (retouching & kalibrasi warna DCI-P3 / Rec.709), hingga Penyerahan Akhir.",
         "externalService": {
-          "badge": "Layanan Kreatif di Bawah Sundawa · Showcase di rgustara.my.id",
+          "badge": "Layanan Pendukung Kreatif di Bawah Sundawa · Showcase rgustara.my.id",
           "providerName": "Sundawa Creative & Visual Production — Rady Gustara",
           "domain": "rgustara.my.id",
           "liveUrl": "https://rgustara.my.id",
@@ -1451,7 +1448,7 @@
       }
     },
     "deliverablesLabel": "Yang Anda Dapatkan (Contoh Keluaran Nyata)",
-    "ctaProjectEstimate": "Minta Estimasi Proyek",
+    "ctaProjectEstimate": "Diskusikan Kebutuhan Anda",
     "caseStudyLabel": "Bukti Pengerjaan & Studi Kasus Terverifikasi",
     "caseStudyView": "Lihat Studi Kasus Lengkap"
   },
@@ -1565,15 +1562,15 @@
     "stats": [
       {
         "num": "7",
-        "label": "Produk & Inisiatif"
+        "label": "Produk & Showcase"
       },
       {
-        "num": "5+",
+        "num": "6",
         "label": "Sektor Industri"
       },
       {
-        "num": "100%",
-        "label": "Built In-House"
+        "num": "4",
+        "label": "Platform Inti Enterprise"
       }
     ],
     "categories": {
@@ -1582,15 +1579,15 @@
       "saas": "SaaS & Mobilitas"
     },
     "statuses": {
-      "liveSaas": "Produksi",
-      "enterpriseB2B": "Demo",
-      "prototype": "Prototipe",
-      "authPortal": "Produksi (Terproteksi)",
-      "livePlatform": "Produksi"
+      "liveSaas": "Produk Produksi",
+      "enterpriseB2B": "Demo / Capability Showcase",
+      "prototype": "Prototipe Inisiatif",
+      "authPortal": "Sistem Produksi (Terproteksi)",
+      "livePlatform": "Operasional Aktif"
     },
     "actions": {
       "viewCaseStudy": "Lihat Case Study",
-      "visitSite": "Buka Platform",
+      "visitSite": "Lihat Showcase / Portal",
       "fullDetail": "Halaman Detail",
       "close": "Tutup",
       "backToProducts": "Kembali ke Produk",
@@ -1614,7 +1611,8 @@
         "liveDomain": "Domain Aktif",
         "techStack": "Teknologi & Kapabilitas",
         "complianceNote": "Keamanan & Kepatuhan"
-      }
+      },
+      "ctaButton": "Ajukan Demo Produk"
     },
     "items": {
       "sewaka": {
@@ -1636,9 +1634,9 @@
           "architecture": "Aplikasi web Next.js dengan autentikasi Email/Password & Google OAuth, Row-Level Security (RLS) untuk isolasi ruang kerja pasangan dan keluarga, serta pelacakan progres persiapan dan alokasi anggaran secara real-time.",
           "impact": "Menyatukan manajemen vendor, anggaran, QR tamu, dan rundown adat dalam satu workspace. Contoh skenario yang ditampilkan pada situs Sewaka mencantumkan penghematan 60 jam persiapan seserahan dan efisiensi anggaran Rp 18 juta.",
           "highlights": [
-            "60 jam dihemat (Rina & Budi · Adat Jawa)",
-            "Rp 18 Jt budget tersimpan (Dewi & Andi · Adat Madura)",
-            "100% sesuai jadwal (Sari & Reza · Adat Sunda)"
+            "[Contoh Skenario] Penyusunan daftar tugas adat lebih terstruktur",
+            "[Contoh Skenario] Kontrol anggaran dan pembayaran vendor dalam satu portal",
+            "[Contoh Skenario] Rundown prosesi terpusat untuk keluarga & vendor"
           ],
           "scenarios": [
             {
@@ -1651,7 +1649,7 @@
             },
             {
               "title": "Sari & Reza (Bandung · Adat Sunda)",
-              "outcome": "Eksekusi rundown hari H adat Sunda berjalan 100% sesuai jadwal tanpa keterlambatan prosesi."
+              "outcome": "[Ilustrasi Skenario] Seluruh susunan acara adat tersinkronisasi antara keluarga dan koordinator."
             }
           ]
         }
@@ -1806,7 +1804,7 @@
         "sector": "Mobilitas & Rental Cerdas",
         "tagline": "Pilih mobil. Siap jalan.",
         "summary": "Platform rental mobil wilayah Bandung Raya, Cimahi, dan Padalarang tanpa deposit tunai. Dilengkapi katalog 14+ unit, kalkulator biaya real-time, gratis antar-jemput Whoosh Padalarang, dan booking WhatsApp.",
-        "badgeMetric": "Rating 4,95/5 · 1.200+ Penyewa",
+        "badgeMetric": "Operasional Aktif · Bandung Raya",
         "modules": [
           "Katalog 14+ Armada (MPV, SUV, & City Car)",
           "Kalkulator Sewa Weekday / Weekend Real-Time",
@@ -1818,11 +1816,11 @@
           "challenge": "Pelancong dan penyewa lokal sering terhambat keharusan deposit tunai besar, tarif weekday/weekend yang kurang transparan, serta waktu tunggu serah terima mobil yang lama ketika turun di stasiun.",
           "solution": "Abo Rent Car mempublikasikan katalog 14 unit (2022–2024, mulai Rp275rb/hari lepas kunci atau +Rp200rb/hari plus supir) dengan syarat Tanpa Deposit Tunai (KTP & SIM), kalkulator lokasi jemput + nomor kereta Whoosh, serta konfirmasi instan WhatsApp.",
           "architecture": "Aplikasi web konversi tinggi dengan filter kategori unit, kalkulator tarif multi-hari & preset lokasi jemput, kanal korporat /b2b, serta operasional pool 10 menit dari Stasiun Whoosh Padalarang.",
-          "impact": "Mencapai kepuasan pelanggan 4,95/5 dari 1.200+ penyewa dengan ketepatan waktu penjemputan stasiun 100%, unit disiagakan 15 menit sebelum kereta tiba, dan serah terima dokumen dalam 5 menit.",
+          "impact": "Mencatat 1.200+ transaksi layanan (data operasional internal pengelola) dengan kesiapan unit terjadwal sebelum kedatangan di Stasiun Whoosh Padalarang serta verifikasi KTP/SIM sekitar 5 menit.",
           "highlights": [
-            "Rating 4,95/5 dari 1.200+ penyewa di Bandung Raya",
-            "14+ unit tahun 2022–2024 & 100% antar-jemput tepat waktu",
-            "Tanpa deposit tunai · Serah terima dokumen 5 menit"
+            "Sistem reservasi & kalkulator tarif transparan per rute",
+            "14+ unit kendaraan operasional (2022–2024) dengan penjadwalan stasiun",
+            "Alur pemesanan WhatsApp & verifikasi dokumen ringkas"
           ],
           "scenarios": [
             {
@@ -1849,7 +1847,7 @@
         "accessNote": "Aplikasi ini merupakan portal HRIS operasional terproteksi. Tautan mengarah ke gerbang login resmi (TLS 1.3 & AES-256); akses penuh diperuntukkan bagi karyawan dan tim HR berwenang.",
         "modules": [
           "Otomatisasi Payroll Multi-Tier & Perhitungan PPh21/BPJS",
-          "Live Sync Biometrik IoT < 1 Detik & Geofence Presensi",
+          "Sinkronisasi Webhook Perangkat Absensi Biometrik IoT & Geofencing",
           "Manajemen Shift & Multi-Branch Approval Workflow",
           "Portal ESS Mandiri & Hak Akses Berperan / TLS 1.3"
         ],
@@ -1860,9 +1858,9 @@
           "architecture": "Arsitektur Next.js enterprise modern terenkripsi end-to-end (TLS 1.3 & AES-256), antrean data presensi IoT real-time, dan isolasi data perusahaan tingkat tinggi. SUNDAWA People mendukung penerapan kontrol keamanan informasi organisasi dalam kerangka ISO/IEC 27001, antara lain melalui pengaturan hak akses berdasarkan peran dan persetujuan berjenjang.",
           "impact": "Mempercepat siklus rekapitulasi HR hingga 10x lebih cepat, meniadakan selisih payroll manual, dan menghadirkan visibilitas kehadiran ribuan staf secara real-time antar-cabang.",
           "highlights": [
-            "Akurasi Payroll 99,98% (Audit Internal Q1–Q3 2026, sampel 2.400+ slip gaji)",
-            "Live Sync < 1 Detik IoT Webhook Biometrik",
-            "Efisiensi HR 10x Lebih Cepat Multi-Tier Approvals"
+            "Perhitungan payroll bertingkat dengan audit log & jejak persetujuan",
+            "Sinkronisasi webhook perangkat absensi biometrik IoT ke modul SDM",
+            "Alur persetujuan lembur, cuti, dan klaim berbasis peran (RBAC)"
           ],
           "scenarios": [
             {
@@ -1927,7 +1925,7 @@
     "commitmentBox": {
       "label": "Verifikasi Sebelum Penjajakan",
       "desc": "Butuh dokumen NDA timbal balik, kuesioner keamanan vendor, atau diskusi arsitektur dengan tim pimpinan teknis kami?",
-      "ctaNda": "Minta NDA & Review Keamanan"
+      "ctaNda": "Minta Review Keamanan"
     },
     "transparencyNotice": {
       "title": "Catatan Transparansi & Non-Sertifikasi",
@@ -1944,7 +1942,7 @@
         "title": "Keamanan Informasi & Perlindungan Data",
         "summary": "Perlindungan data lintas lapisan aplikasi, jaringan, dan basis data sejak tahap desain arsitektur.",
         "controls": [
-          "Enkripsi data dalam transmisi (TLS 1.3) dan perlindungan data sensitif saat tersimpan",
+          "Enkripsi saat transit (HTTPS / TLS 1.2–1.3 sesuai konfigurasi edge) dan enkripsi penyimpanan data sensitif yang diverifikasi per arsitektur sistem",
           "Kontrol akses berbasis peran (RBAC) dan Row-Level Security (RLS) di lapisan basis data",
           "Validasi ketat variabel lingkungan (fail-fast) tanpa kredensial tertanam di repositori kode",
           "Pemisahan lingkungan development, staging, dan production secara tegas"
@@ -1971,7 +1969,7 @@
           "Pengujian otomatis unit & kontrak domain (Vitest) serta pemeriksaan tipe ketat (TypeScript strict)",
           "Pemeriksaan kualitas kode statis (ESLint) terintegrasi ke pipeline CI/CD",
           "Kriteria penerimaan tertulis (Acceptance Criteria) & User Acceptance Testing (UAT) terstruktur",
-          "Verifikasi aksesibilitas WCAG 2.2 AA dan ergonomi responsif lintas perangkat"
+          "Target aksesibilitas WCAG 2.2 Level AA (termasuk ukuran target sentuh minimum 24×24 CSS px, serta standar internal 44×44 px pada kontrol utama)"
         ]
       },
       {
@@ -1981,7 +1979,7 @@
         "summary": "Keamanan diintegrasikan ke dalam siklus pengembangan, bukan ditambal setelah sistem berjalan di produksi.",
         "controls": [
           "Identifikasi ancaman awal (threat modeling) untuk autentikasi, otorisasi, dan integrasi API",
-          "Verifikasi kontrol berdasarkan daftar periksa OWASP ASVS & WSTG (XSS, CSRF, injeksi, sesi)",
+          "Verifikasi keamanan pra-rilis mengacu pada checklist OWASP ASVS v4.0 (Level 1/2 baseline) dan cakupan pengujian OWASP WSTG per batas aplikasi",
           "Audit dependensi pihak ketiga dan kebersihan rantai pasok CI/CD",
           "Validasi input sisi server dan pencatatan jejak audit (audit trail) untuk aksi kritis"
         ]
@@ -1993,7 +1991,7 @@
         "summary": "Kesiapan pemulihan operasional dan fleksibilitas penempatan infrastruktur sesuai regulasi sektor klien.",
         "controls": [
           "Opsi deployment fleksibel: On-Premise, Private Cloud, maupun Sovereign Cloud instansi",
-          "Strategi pencadangan basis data terenkripsi berkala dan prosedur pemulihan teruji",
+          "Prosedur backup terenkripsi dan pemulihan bencana (DR) yang selaras dengan target SLA, RPO, dan RTO yang disepakati pada kontrak proyek",
           "Konfigurasi infrastruktur terdokumentasi untuk reproduktibilitas lingkungan cepat",
           "Skema dukungan pasca-rilis dan eskalasi insiden berdasarkan SLA yang disepakati"
         ]
@@ -2048,27 +2046,27 @@
       "rows": [
         {
           "framework": "ISO/IEC 27001",
-          "scope": "Keamanan Informasi & Akses",
-          "practice": "RBAC berjenjang, enkripsi sesi & transport, isolasi rahasia lingkungan, dan prosedur NDA.",
-          "statusLabel": "Praktik Terkelola (Referensi Internal)"
+          "scope": "Kontrol Keamanan Informasi & Akses",
+          "practice": "RBAC berjenjang, kontrol rahasia lingkungan terpisah, NDA timbal balik, dan tata kelola akses — dijalankan sebagai referensi kontrol internal (bukan klaim sertifikasi).",
+          "statusLabel": "Referensi Internal (Non-Sertifikasi)"
         },
         {
           "framework": "ISO/IEC 25010",
-          "scope": "Kualitas Produk Perangkat Lunak",
-          "practice": "Arsitektur modular feature-first, type-safety ketat, uji kontrak otomatis, dan standar WCAG AA.",
-          "statusLabel": "Standar Rekayasa Internal"
+          "scope": "Karakteristik Kualitas Perangkat Lunak",
+          "practice": "Dipetakan ke verifikasi aktual: test kontrak domain & SSR (Vitest), TypeScript strict mode, batas keamanan server, serta uji responsif lintas viewport.",
+          "statusLabel": "Dipetakan ke Verifikasi CI"
         },
         {
-          "framework": "OWASP ASVS / WSTG",
+          "framework": "OWASP ASVS v4.0 / WSTG",
           "scope": "Keamanan Aplikasi & API",
-          "practice": "Validasi payload server, proteksi HMAC sesi admin, mitigasi XSS/CSRF, dan review keamanan pre-rilis.",
+          "practice": "Cakupan validasi input server, proteksi sesi HMAC, rate-limit, mitigasi XSS/CSRF, dan checklist review keamanan sebelum rilis.",
           "statusLabel": "Checklist Verifikasi Aktif"
         },
         {
           "framework": "COBIT 2019 / COBIT 7",
-          "scope": "Tata Kelola TI & Risiko Rilis",
-          "practice": "Release quality gates wajib, pemisahan kewenangan review, dan bukti rilis yang terdokumentasi.",
-          "statusLabel": "Penyelarasan Tata Kelola"
+          "scope": "Tata Kelola IT & Kontrol Rilis",
+          "practice": "Referensi pemetaan tata kelola untuk quality gate rilis, pemisahan peran review, dan catatan risiko proyek (bukan klaim skor kapabilitas resmi ISACA).",
+          "statusLabel": "Referensi Tata Kelola Provisonal"
         }
       ]
     },
@@ -2099,8 +2097,8 @@
         },
         {
           "code": "UX-A11Y",
-          "name": "Gerbang UX & WCAG 2.2 AA",
-          "desc": "Kontras warna, navigasi keyboard, target sentuh 44px, dan semantik asistif."
+          "name": "Gate UX & Target WCAG 2.2 AA",
+          "desc": "Memeriksa kontras warna, navigasi keyboard, target sentuh minimum WCAG AA 24×24 px (dengan target internal 44×44 px pada aksi utama), serta semantik asistif."
         },
         {
           "code": "BUILD-INTEGRITY",
@@ -2112,14 +2110,14 @@
     "cta": {
       "heading": "Siap Melakukan Vendor Security & Governance Review?",
       "sub": "Bagikan kuesioner keamanan organisasi Anda atau jadwalkan sesi teknis 30 menit bersama tim arsitektur Sundawa.",
-      "primary": "Ajukan NDA & Diskusi Teknis",
+      "primary": "Minta Review Keamanan",
       "secondary": "Hubungi via WhatsApp",
       "whatsappMessage": "Halo tim Sundawa, kami ingin berdiskusi mengenai Enterprise Trust Center, Mutual NDA, dan standar keamanan untuk rencana proyek kami."
     },
     "dueDiligence": {
       "eyebrow": "Bukti Due Diligence (Under NDA)",
       "heading": "Artefak Kontrol yang Dapat Diverifikasi Tim Pengadaan",
-      "sub": "Untuk kebutuhan evaluasi vendor dan audit TI korporat, PT Sundawa Teknologi Indonesia dapat membagikan paket artefak berikut setelah penandatanganan Mutual NDA:",
+      "sub": "Untuk mendukung asesmen pengadaan korporat, PT Sundawa Teknologi Indonesia menyiapkan paket dokumen berikut berdasarkan lingkup proyek setelah penandatanganan Mutual NDA:",
       "items": [
         {
           "title": "Ringkasan Arsitektur & Keamanan",
@@ -2129,7 +2127,7 @@
         {
           "title": "Laporan Release Quality Gates",
           "format": "BUKTI CI/CD",
-          "desc": "Contoh keluaran pipeline ESLint, TypeScript strict, automated unit test Vitest, dan review checklist OWASP."
+          "desc": "Contoh hasil keluaran pipeline aktual (ESLint, TypeScript strict check, Vitest domain & SSR suites) sesuai standar kualitas internal."
         },
         {
           "title": "SOP Backup, Recovery & Handover",
@@ -2274,7 +2272,8 @@
     "results": {
       "scoreLabel": "Skor Kesehatan Sistem",
       "breakdownTitle": "Rincian 4 Dimensi Kesiapan",
-      "priorityBadge": "Prioritas Utama"
+      "priorityBadge": "Prioritas Utama",
+      "tailoredActionsLabel": "Fokus Tindak Lanjut Berdasarkan Jawaban Anda"
     },
     "leadForm": {
       "eyebrow": "Tindak Lanjut Eksekutif",
@@ -2283,7 +2282,7 @@
       "nameLabel": "Nama Lengkap",
       "emailLabel": "Email Perusahaan",
       "companyLabel": "Nama Perusahaan / Instansi",
-      "submit": "Kirim Hasil & Jadwalkan Review",
+      "submit": "Diskusikan Hasil Evaluasi Anda",
       "submitting": "Mengirim Hasil Assessment...",
       "successTitle": "Hasil Assessment Diterima",
       "successBody": "Tim arsitektur Sundawa telah menerima profil skor sistem Anda dan akan menghubungi Anda dalam 1 hari kerja dengan rekomendasi awal.",
@@ -2301,6 +2300,22 @@
       "header": "Hasil Diagnostik Kesehatan Sistem",
       "company": "Perusahaan / Instansi",
       "priority": "Area Prioritas"
+    },
+    "questionActions": {
+      "legacy_maintenance": "Lakukan audit modul berbiaya perawatan tertinggi untuk diisolasi dan dimodernisasi bertahap lebih dulu.",
+      "legacy_release": "Terapkan pipeline CI terotomasi dan pemisahan modul inti untuk mempercepat rilis tanpa risiko downtime.",
+      "integration_manual": "Bangun lapisan API/webhook middleware guna menghentikan input ulang manual antara ERP dan spreadsheet.",
+      "integration_visibility": "Satukan pipeline pelaporan operasional terjadwal agar manajemen memperoleh visibilitas lintas divisi tepat waktu.",
+      "security_access": "Tegakkan kontrol akses berbasis peran (RBAC) dan audit trail terpusat pada seluruh modul sensitif.",
+      "security_recovery": "Tetapkan target RPO/RTO tertulis serta jadwalkan uji pemulihan backup terenkripsi secara berkala.",
+      "operations_bottleneck": "Otomatiskan alur persetujuan dan rekonsiliasi berulang yang saat ini menghambat ekspansi transaksi.",
+      "operations_ownership": "Amankan kepemilikan penuh kode sumber, repositori Git, dan dokumentasi teknis dalam kontrak proyek."
+    },
+    "methodology": {
+      "eyebrow": "Metodologi Penilaian & Batasan Cakupan",
+      "title": "Cara Skor Diagnostik Ini Dihitung",
+      "summary": "Penilaian terdiri atas {questions} pertanyaan terstruktur pada {dimensions} dimensi ber-bobot setara (skala 0–3 per item, total maksimal {maxTotal} poin). Persentase keseluruhan dan skor per dimensi langsung terbuka tanpa memerlukan pengiriman email.",
+      "scopeBoundary": "Batasan: Perangkat ini merupakan diagnostik kesiapan awal untuk membantu penyusunan prioritas internal, bukan pengganti audit arsitektur perangkat lunak maupun audit keamanan informasi profesional."
     }
   },
   "partnersPage": {
@@ -2438,6 +2453,11 @@
       "downtimeCostPerHour": {
         "label": "Dampak Kerugian per Jam Downtime ({currency})",
         "hint": "Estimasi tertundanya transaksi, lembur tim, atau keterlambatan layanan per jam."
+      },
+      "efficiencyGainPct": {
+        "label": "Asumsi Potensi Efisiensi Modernisasi (%)",
+        "hint": "Sesuaikan persentase estimasi penghematan yang realistis untuk kondisi organisasi Anda (rentang sensitivitas ±10% otomatis dihitung).",
+        "defaultTag": "Default Model"
       }
     },
     "results": {
@@ -2447,8 +2467,9 @@
       "manualWaste": "Beban Kerja Manual & Rekonsiliasi",
       "maintenanceDrain": "Biaya Pemeliharaan Sistem Lama",
       "downtimeLoss": "Estimasi Dampak Gangguan / Downtime",
-      "savingsLabel": "[Estimasi Model] Potensi Penghematan Tahunan (40%–60%)",
-      "modelNote": "Angka di atas adalah pemodelan estimasi berdasarkan input Anda untuk kebutuhan penyusunan business case awal, bukan jaminan penghematan tetap."
+      "savingsLabel": "[Estimasi Model] Potensi Efisiensi Tahunan ({lowPct}%–{highPct}%)",
+      "modelNote": "Angka di atas adalah pemodelan estimasi berdasarkan input Anda untuk kebutuhan penyusunan business case awal, bukan jaminan penghematan tetap.",
+      "pointEstimateLabel": "Titik Acuan ({pct}%)"
     },
     "cta": {
       "primary": "Diskusikan ROI Modernisasi",
@@ -2461,7 +2482,8 @@
       "manualFormula": "• Beban Kerja Manual Tahunan = Jumlah Staf × Jam Manual/Minggu × {weeks} Minggu Kerja × Biaya Staf/Jam.",
       "maintenanceFormula": "• Biaya Pemeliharaan Tahunan = Biaya Maintenance & Lisensi Bulanan × {months} Bulan.",
       "downtimeFormula": "• Dampak Downtime Tahunan = Jam Downtime/Bulan × {months} Bulan × Dampak Kerugian/Jam.",
-      "savingsFormula": "• Kisaran Potensi Efisiensi (40%–60%) merupakan tolok ukur pemodelan konservatif dari otomatisasi rekonsiliasi & stabilisasi sistem; hasil aktual bergantung pada ruang lingkup modernisasi."
+      "savingsFormula": "• Potensi Efisiensi ({pointPct}%, rentang {lowPct}%–{highPct}%) merupakan parameter simulasi yang dapat Anda sesuaikan; realisasi aktual bergantung pada lingkup dan kesiapan adopsi.",
+      "currencyNote": "• Catatan Multi-Mata Uang ({currency}): Preset default per mata uang menggunakan acuan biaya operasional tersendiri, bukan konversi kurs valuta asing otomatis."
     }
   },
   "resourcesPage": {
@@ -2525,7 +2547,7 @@
         "checklist": [
           "Kepemilikan penuh kode khusus proyek (di luar lisensi pihak ketiga/komponen prabangun) & akses Git transparan",
           "Kesediaan menandatangani Mutual NDA sebelum sesi discovery dimulai",
-          "Rekam jejak sistem produksi nyata (Masalah → Eksekusi → Hasil), bukan sekadar mockup UI",
+          "Rekam jejak sistem produksi terverifikasi (Masalah, Arsitektur, dan Hasil Kerja)",
           "Keberadaan proses QA otomatis, strict type-checking, dan gerbang mutu rilis (CI/CD)",
           "Kejelasan arsitek & pimpinan teknis yang terlibat langsung dalam pengerjaan proyek",
           "Kesiapan opsi deployment on-premise/private cloud dengan arsitektur terbuka yang meminimalkan ketergantungan vendor",

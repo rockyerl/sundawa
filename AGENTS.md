@@ -37,10 +37,11 @@ When asked to review, validate, develop, test, or audit software in this reposit
 | **Analytics & Attribution** | Consent-gated GA4 events, PII-free payloads, CRM funnel (`SDG-09`, `SDG-10`) | `.agents/skills/analytics-validator`, `.agents/skills/revenue-attribution` |
 | **Experimentation** | Sample-size feasibility, preregistered A/B protocols (`SDG-05`) | `.agents/skills/experimentation`, `.agents/skills/growth-reviewer` |
 
-### Digital Growth & Website Engineering Standard v1.0 (`docs/standard.md`)
-- **Primary Business Goal**: Qualified enterprise leads, sales pipeline, and revenue — never vanity traffic. Preserve Enterprise IT Services positioning, EN/ID parity, and Sundawa visual identity (`DESIGN.md`, `app/globals.css`).
-- **Evidence & Non-Fabrication**: Read `docs/standard.md` and applicable `docs/standards/SDG-01..12.md` before changing URLs, metadata, tracking, schemas, or business claims. Keep unverified metrics/volumes/tests explicitly marked `UNKNOWN` or `NOT_RUN`.
-- **Privacy & Lead Safety**: Never send PII or free-text form inputs to GA4, URLs, or production logs (`SDG-09`). Persist valid leads durably before firing `generate_lead` (`SDG-04`). Do not launch live A/B tests without approved sample feasibility (`SDG-05`).
+### Digital Growth & Website Quality Standard v1.0 (`docs/standard.md`)
+- **Primary Business Goal**: Qualified enterprise leads, sales pipeline, and revenue — never vanity traffic. Preserve Brand Hierarchy (`docs/brand/BRAND_GUIDELINES.md`: Master Brand -> Core Engineering -> Products -> Supporting Creative), EN/ID parity (`docs/content/LOCALIZATION_GUIDELINES.md`), and Sundawa visual identity (`DESIGN.md`, `app/globals.css`, `docs/brand/DESIGN_SYSTEM.md`).
+- **Single Source of Truth & Evidence**: Read `lib/companyStats.ts`, `lib/contact.ts`, `lib/evidenceRegistry.ts`, `docs/content/ANTI_SLOP_RULES.md`, and `docs/standards/SDG-01..12.md` before changing URLs, metadata, tracking, schemas, or business claims. Register every numerical or compliance claim; keep unverified metrics explicitly marked `UNKNOWN`, `REQUIRES_OWNER_EVIDENCE`, or `NOT_RUN`.
+- **Privacy & Lead Safety**: Never send PII or free-text form inputs to GA4, URLs, or production logs (`SDG-09`). Persist valid leads durably before firing `generate_lead` (`SDG-04`, `docs/marketing/CONVERSION_STRATEGY.md`). Do not launch live A/B tests without approved sample feasibility (`SDG-05`, `docs/marketing/AB_TESTING_PLAN.md`).
+- **Quality Program Gates**: Verify `docs/quality/WEBSITE_QUALITY_GATE.md` and `docs/quality/RELEASE_CHECKLIST.md` before release.
 
 ### Release Quality Gates (`config/quality-gates.json`)
 `sundawa-web` operates under the **`web`** and **`enterprise`** quality profiles:
