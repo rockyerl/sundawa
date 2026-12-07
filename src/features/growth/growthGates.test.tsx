@@ -369,8 +369,68 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
             '100% Hak Cipta',
             'Source Code Penuh',
             'Client-Centric Comfort',
+            'LAYANAN INTI',
         ]) {
             expect(pdfBytes).not.toContain(forbiddenPdfTerm)
         }
+        expect(pdfBytes).toContain('LAYANAN UTAMA REKAYASA')
+    })
+
+    it('enforces v1.3 editorial polish, balanced Hero build/integrate/modernize messaging, official ASVS 5.0.0 chapters, and softened claims', () => {
+        const enJson = JSON.stringify(enMessages)
+        const idJson = JSON.stringify(idMessages)
+
+        for (const staleIdPhrase of [
+            'Bangun Khusus',
+            'Operasi Terkelola',
+            'Proyek Klien Terdeliver',
+            'Legal & Kepercayaan',
+            'Layanan Inti Engineering',
+            'Dossier Audit Terstruktur',
+            'business case',
+            'Business Case',
+            'olah warna presisi',
+            'Olah warna presisi',
+            'Kebersihan rantai pasok',
+            'Showcase Kapabilitas',
+            'Hierarki kebenaran',
+            'Provisonal',
+            'Klien Aktif',
+        ]) {
+            expect(idJson).not.toContain(staleIdPhrase)
+        }
+
+        expect(enJson).not.toContain('Executive alignment briefing')
+        expect(enJson).not.toContain('executive alignment briefing')
+        expect(enJson).not.toContain('Active Clients')
+        expect(enJson).not.toContain('precision color grading')
+
+        // Balanced Hero copy + localized Phone & business-day SLA labels
+        expect(idMessages.hero.line1).toContain('Bangun, integrasikan')
+        expect(enMessages.hero.line1).toContain('Build, integrate, and modernize')
+        expect(idMessages.contact.phoneLabel).toBe('Telepon')
+        expect(enMessages.contact.phoneLabel).toBe('Phone')
+        expect(idMessages.contact.emailDesc).toContain('1 hari kerja')
+        expect(enMessages.contact.emailDesc).toContain('1 business day')
+        expect(idMessages.clients.stats[0].label).toBe('Klien Terlayani')
+        expect(enMessages.clients.stats[0].label).toBe('Clients Served')
+        expect(idMessages.aboutPage.stats.clients).toBe('Klien Terlayani')
+        expect(enMessages.aboutPage.stats.clients).toBe('Clients Served')
+
+        // Official OWASP ASVS 5.0.0 chapter nomenclature in Trust Center
+        for (const asvsChapter of [
+            'Encoding & Sanitization',
+            'Validation & Business Logic',
+            'Configuration & Data Protection',
+            'Secure Coding & Architecture',
+            'Security Logging & Error Handling',
+            'WebRTC',
+        ]) {
+            expect(idJson).toContain(asvsChapter)
+            expect(enJson).toContain(asvsChapter)
+        }
+        expect(idMessages.trustCenter.standardsTable.rows[3].statusLabel).toBe(
+            'Referensi Tata Kelola Sementara',
+        )
     })
 })

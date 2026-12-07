@@ -1,9 +1,10 @@
 # SUNDAWA Website Quality Program — Master Status Tracker
 
-**Standard:** SUNDAWA Website Quality Standard v1.0 & Remaining Backlog v1.2 (`2026-12-07`)
+**Standard:** SUNDAWA Website Quality Standard v1.0 & Final Backlog v1.3 (`2026-12-07`)
 
 | Phase | Scope Item | Status in Repo | Evidence / Location |
 |---|---|---|---|
+| **P0/P1/P2 (v1.3)** | Final Backlog v1.3: Hero build/integrate/modernize balance, 14 editorial polish terms, `Klien Terlayani` (`EVD-002`), official OWASP ASVS `5.0.0` (`V1–V17`) nomenclature, claim softening & `Next.js 16.5.0` verification | **DONE (Code/Local)** · Owner clearances & live deploy external | `messages/*.json`, `ContactSection.tsx`, `company-profile.pdf`, `growthGates.test.tsx`, `WEBSITE_AUDIT_REPORT.md` |
 | **P0** | Verify claims & create Evidence Registry | **IMPLEMENTED (Code)** · Owner docs pending (`REQUIRES_OWNER_EVIDENCE` flagged) | `lib/evidenceRegistry.ts`, `lib/companyStats.ts`, `docs/content/CONTENT_EVIDENCE_REGISTRY.md` |
 | **P0** | Validate product & project classifications | **DONE** | `messages/*.json`, `src/features/products/`, `src/features/services/` |
 | **P0** | Audit legal & Trust Center compliance wording (WCAG 24px/44px, ISO/COBIT/OWASP/TLS/SLA) | **DONE** | `messages/*.json` (`trustCenter`), `src/features/trust-center/` |
@@ -20,4 +21,4 @@
 | **P3** | Design consistency & visual tokens sync | **DONE (Tokens & Code)** · Live browser visual regression `NOT_RUN` | `DESIGN.md`, `app/globals.css`, `docs/brand/DESIGN_SYSTEM.md` |
 | **P4** | Blog editorial E-E-A-T, trade-offs & primary references | **DONE** | `src/features/blog/pinnedPosts.ts`, `BlogPostDetail.tsx` |
 | **P4** | Permanent documentation standard in `AGENTS.md` & `docs/` | **DONE** | `AGENTS.md`, `docs/{brand,content,marketing,quality}/` |
-| **P4** | Formal audit report, 20-domain backlog, changelog & reproducible test report | **DONE** | `docs/quality/WEBSITE_AUDIT_REPORT.md`, `docs/quality/WEBSITE_IMPROVEMENT_BACKLOG.md`, `docs/quality/TEST_REPORT.md`, `CHANGELOG.md` |
+| **P4** | Formal audit report, 23-domain backlog, changelog & reproducible test report | **DONE** | `docs/quality/WEBSITE_AUDIT_REPORT.md`, `docs/quality/WEBSITE_IMPROVEMENT_BACKLOG.md`, `docs/quality/TEST_REPORT.md`, `CHANGELOG.md` |

@@ -52,11 +52,11 @@
   },
   "hero": {
     "badge": "Enterprise IT Services & Software Engineering",
-    "line1": "Build and modernize",
+    "line1": "Build, integrate, and modernize",
     "line2": "your business systems",
     "line3": "",
     "line4": "",
-    "sub": "PT Sundawa Teknologi Indonesia engineers custom business platforms, modernizes legacy software incrementally, and connects ERP and operational data without disrupting workflows that still perform.",
+    "sub": "We develop custom business software, connect existing applications, and automate operational workflows around your business needs.",
     "ctaServices": "Schedule Consultation",
     "ctaAbout": "View Case Studies",
     "scroll": "Scroll",
@@ -64,8 +64,8 @@
     "proofDacar": "DACAR by UNDP (Digital Cash Fund Distribution)",
     "proofEoffice": "E-Office (Office Administration)",
     "variantB": {
-      "line1": "Connect and modernize",
-      "line2": "core business software",
+      "line1": "Build custom apps,",
+      "line2": "connect and modernize systems",
       "line3": "",
       "line4": ""
     }
@@ -120,8 +120,8 @@
     "reassuranceBody": "Dependencies, active integrations, and historical record integrity are mapped upfront so teams continue operating reliably throughout transition.",
     "items": [
       {
-        "question": "Does daily operations need to pause during modernization or migration?",
-        "answer": "No. We plan staged rollouts and parallel runs around active operations, supported by documented rollback procedures."
+        "question": "Do daily operations need to pause during modernization or migration?",
+        "answer": "Downtime requirements depend on your system architecture and chosen migration strategy. Wherever architecture allows, we plan staged rollouts and parallel runs backed by documented rollback procedures to keep operational disruption minimal."
       },
       {
         "question": "How do you protect years of historical business data during migration?",
@@ -142,16 +142,16 @@
     ]
   },
   "finalCta": {
-    "heading": "When to modernize your core internal systems",
+    "heading": "When to build, connect, or modernize core systems",
     "points": [
+      "New internal processes requiring digitalization from scratch or custom SaaS/MVP builds.",
       "Critical operational workflows that still require manual spreadsheet consolidation across teams.",
-      "Legacy applications that feel brittle whenever business rules, pricing, or compliance requirements change.",
       "Disconnected ERP and field platforms causing double-entry and delayed executive visibility.",
-      "Core business processes constrained by rigid off-the-shelf licensing or missing custom workflows."
+      "Legacy systems or off-the-shelf software constraining your proprietary workflows and compliance rules."
     ],
     "startThere": "Recommended first step",
     "cta": "Schedule Consultation",
-    "supporting": "Share what is happening inside your current workflow. Our engineering leads will help determine whether modernization, API integration, automation, or custom engineering fits best."
+    "supporting": "Share what you are building or where current workflows stall. Our engineering leads will help determine whether a new build, API integration, automation, or staged modernization fits best."
   },
   "values": {
     "label": "Problems & Shift",
@@ -230,7 +230,7 @@
         "problem": "Off-the-shelf software doesn't fit",
         "tag": "Custom Build",
         "title": "Custom Business Platforms",
-        "desc": "Build operational software around how your business actually works. From internal systems and customer portals to SaaS platforms.",
+        "desc": "Build operational software from scratch around how your business actually works, from internal platforms and portals to tailored SaaS/MVP products.",
         "outcome": "Software adapts to your operation instead of forcing your operation to adapt to software."
       },
       {
@@ -246,7 +246,7 @@
         "problem": "Brand identity, product visuals, and corporate creative assets lack consistency",
         "tag": "Supporting Creative",
         "title": "Visual Design & Creative Production",
-        "desc": "Visual communication design, commercial photo and video production, precision color grading, and social media art direction under the Sundawa ecosystem.",
+        "desc": "Visual communication design, commercial photo and video production, color grading, and social media art direction under the Sundawa ecosystem.",
         "outcome": "Publication-ready corporate, product, and campaign visuals.",
         "externalPartner": {
           "badge": "Supporting Creative Unit · rgustara.my.id",
@@ -339,7 +339,7 @@
     "stats": [
       {
         "num": "15+",
-        "label": "Active Clients"
+        "label": "Clients Served"
       },
       {
         "num": "30+",
@@ -663,16 +663,17 @@
   "contact": {
     "label": "Contact Us",
     "ctaForm": "Schedule Consultation",
-    "readyToStart": "Project & Modernization Advisory",
+    "readyToStart": "Project & Advisory Discussion",
     "line1": "ENGINEER SYSTEMS",
     "line2": "BUILT FOR",
     "line3": "RELIABILITY",
+    "phoneLabel": "Phone",
     "phoneDesc": "Mon–Fri, 9am–6pm WIB",
-    "emailDesc": "Response within 24 hours",
+    "emailDesc": "Response within 1 business day (Mon–Fri)",
     "linkedinDesc": "Follow us on LinkedIn",
     "location": "Bandung, West Java, Indonesia",
     "waTooltip": "Chat on WhatsApp",
-    "waMessage": "Hello Sundawa Teknologi, I'd like to talk about modernizing our systems."
+    "waMessage": "Hello Sundawa Teknologi, I'd like to discuss building, integrating, or modernizing our systems."
   },
   "outsource": {
     "navBack": "Back",
@@ -896,7 +897,7 @@
     "whatsapp": "Or chat directly with the Sundawa team",
     "whatsappButton": "WhatsApp Chat (0823 1808 7980)",
     "emailLabel": "Official Email",
-    "emailDesc": "Response within 24 business hours",
+    "emailDesc": "Response within 1 business day",
     "phoneLabel": "Phone / WhatsApp",
     "phoneDesc": "Mon–Fri, 9:00 AM–6:00 PM WIB",
     "linkedinLabel": "LinkedIn",
@@ -1170,14 +1171,14 @@
     },
     "stats": {
       "projects": "Completed Projects",
-      "clients": "Active Clients",
+      "clients": "Clients Served",
       "years": "Years of Experience",
       "professionals": "Professionals"
     },
     "cta": {
       "eyebrow": "Strategic & Enterprise Partnerships",
       "title": "Ready to Discuss Your Organization's Mission-Critical Systems?",
-      "subtitle": "From core modernization to cross-institution platforms, schedule an executive alignment briefing directly with Sundawa's leadership team.",
+      "subtitle": "From greenfield custom builds and integrations to core system modernization, schedule an initial consultation directly with Sundawa's leadership team.",
       "button": "Schedule Consultation",
       "secondaryButton": "Explore Sundawa Products"
     },
@@ -1443,7 +1444,7 @@
         "slug": "visual-design",
         "problem": "Corporate brand identity, product campaigns, and commercial visuals need cohesive execution",
         "title": "Visual Design & Creative Production",
-        "desc": "Commercial photography, corporate video production, visual communication design, precision color grading, and social media art direction under Sundawa to strengthen your product and brand presence.",
+        "desc": "Commercial photography, corporate video production, visual communication design, color grading, and social media art direction under Sundawa to strengthen your product and brand presence.",
         "outcome": "Curated, publication-ready visual assets formatted across 1:1, 4:5, 9:16, and 16:9.",
         "details": "Delivered under the Sundawa creative practice and led by visual producer Rady Yusuf Gustara (10+ years of industry experience), every project follows four structured stages: Pre-Production (creative brief, moodboard, shot list, and storyboard), Production (commercial photo and video capture), Post-Production (retouching and DCI-P3 / Rec.709 color grading), and Final Delivery.",
         "externalService": {
@@ -1473,7 +1474,7 @@
             "desc": "Product visuals, food & beverage, architectural/interior shoots, corporate profiles, event documentation, and brand lookbooks from pre-production to final cut."
           },
           {
-            "title": "Precision Color Grading, Retouching & Graphic Design",
+            "title": "Color Grading, Retouching & Graphic Design",
             "desc": "Digital photo compositing, calibrated color grading (Lightroom, Photoshop, Premiere Pro, DaVinci Resolve), and corporate marketing design."
           },
           {
@@ -1809,7 +1810,7 @@
         "modules": [
           "Sentinel Diesel Anti-Fraud (AI OCR + Geofence)",
           "IPCC Tier-2 Scope 1 GHG Engine (B35/B40)",
-          "Structured KAN & KLHK SIGN-SMART Audit Dossier",
+          "Structured KAN & KLHK SIGN-SMART Audit Documents",
           "Offline Driver Mobile PWA + GPS / ERP Webhooks"
         ],
         "caseStudy": {
@@ -1821,7 +1822,7 @@
           "highlights": [
             "Workflow model for fuel anomaly detection & geofenced receipt validation",
             "IPCC Tier-2 Scope 1 GHG calculations including B35/B40 biodiesel factors",
-            "Structured audit dossier exports supporting KAN, POJK 51, and KLHK SIGN-SMART"
+            "Structured audit document exports supporting KAN, POJK 51, and KLHK SIGN-SMART"
           ],
           "scenarios": [
             {
@@ -1979,7 +1980,7 @@
         "summary": "Defense-in-depth data protection across application, network, and database tiers from day-one architecture design.",
         "controls": [
           "In-transit encryption (HTTPS / TLS 1.2–1.3 per deployment edge) and encrypted at-rest storage verified per target system architecture",
-          "Role-Based Access Control (RBAC) and database Row-Level Security (RLS) enforcement",
+          "Role-Based Access Control (RBAC) paired with database isolation controls such as Row-Level Security (RLS) per system architecture",
           "Fail-fast environment variable validation with zero hardcoded credentials in source code",
           "Strict separation between development, staging, and production environments"
         ]
@@ -2002,7 +2003,7 @@
         "title": "Quality Assurance Framework",
         "summary": "Stack-agnostic, layered verification safeguarding functional reliability, security, and UI consistency across delivery technologies.",
         "controls": [
-          "Automated unit, integration & domain contract test suites paired with strict static type checking per target stack",
+          "Automated unit, integration & domain contract test suites paired with static analysis or type checking per target language and stack",
           "Automated static code analysis & linting enforced inside continuous integration pipelines prior to merge",
           "Written Acceptance Criteria and structured User Acceptance Testing (UAT) sign-offs",
           "WCAG 2.2 Level AA target (24×24 CSS px minimum target size compliance, with 44×44 CSS px applied internally on primary controls)"
@@ -2050,7 +2051,7 @@
         "title": "NDA & Client Confidentiality",
         "summary": "Strict confidentiality protecting business logic, operational data, and sensitive institutional identities.",
         "controls": [
-          "Standard Mutual NDA executed prior to technical discovery and architecture sharing",
+          "Standard Mutual NDA available prior to technical discovery and governed by project contract terms",
           "Strict isolation of credentials, repositories, and project environments across clients",
           "Public case studies anonymized by default unless explicit written publication approval exists",
           "Prompt revocation of temporary Sundawa access upon project handover or retainer completion"
@@ -2089,27 +2090,27 @@
         {
           "framework": "ISO/IEC 25010",
           "scope": "Software Product Quality",
-          "practice": "Mapped directly to observable checks: automated unit/integration and contract test suites, strict static type checks, server validation boundaries, and responsive UI checks.",
+          "practice": "Mapped directly to observable checks: automated unit/integration and contract test suites, stack-appropriate static analysis/type checks, server validation boundaries, and responsive UI checks.",
           "statusLabel": "Mapped to Actual Checks"
         },
         {
           "framework": "OWASP ASVS 5.0.0 / WSTG",
-          "scope": "Application, API & Session Security (V1–V17)",
-          "practice": "Risk-profiled controls (Level 1/2/3): input/business validation (V1–V2), web/API/file security (V3–V5), authentication/session/authorization (V6–V8), cryptography/TLS (V11–V12), and configuration & SSDLC (V13–V16).",
+          "scope": "Application, API, Configuration & Data Security (V1–V17)",
+          "practice": "Risk-profiled controls (Level 1/2/3 across V1–V17): Encoding & Sanitization (V1), Validation & Business Logic (V2), Web Frontend, API & File Handling (V3–V5), Authentication, Session, Authorization, Self-Contained Tokens & OAuth/OIDC (V6–V10), Cryptography & Secure Communication (V11–V12), Configuration & Data Protection (V13–V14), Secure Coding & Architecture (V15), Security Logging & Error Handling (V16), plus WebRTC (V17) where applicable.",
           "statusLabel": "ASVS 5.0.0 Verification Reference"
         },
         {
           "framework": "COBIT 2019 / COBIT 7",
           "scope": "IT Governance & Release Risk",
-          "practice": "Provisional governance reference covering mandatory release gates, separation of review duties, and risk traceability (no self-assigned ISACA scores claimed).",
+          "practice": "Provisional governance reference covering release quality gates, separation of review duties, and risk traceability (no self-assigned ISACA scores claimed).",
           "statusLabel": "Provisional Governance Mapping"
         }
       ]
     },
     "qualityGates": {
       "eyebrow": "Sundawa AI Engineering Standards v1.1.0",
-      "heading": "Mandatory Release Quality Gates",
-      "sub": "Every production release must pass automated and peer-reviewed verification gates before promotion.",
+      "heading": "Release Quality Gates",
+      "sub": "For repositories and projects governed under our CI/CD quality gates (including this web platform), releases undergo automated checks and peer review prior to production promotion.",
       "items": [
         {
           "code": "REQ-TRACE",
@@ -2128,8 +2129,8 @@
         },
         {
           "code": "DB-SAFETY",
-          "name": "Database & RLS Safety",
-          "desc": "Reviews schema migrations, query indexing, and Row-Level Security policies."
+          "name": "Database & Data Isolation Safety",
+          "desc": "Reviews schema migrations, query indexing, and access-isolation controls such as Row-Level Security (RLS) per database architecture."
         },
         {
           "code": "UX-A11Y",
@@ -2139,7 +2140,7 @@
         {
           "code": "BUILD-INTEGRITY",
           "name": "CI Build & Test Integrity",
-          "desc": "Zero static-analysis errors, clean strict type checks, full automated test passes, and clean production build artifacts."
+          "desc": "Zero static-analysis errors, clean language-appropriate type checks, passing automated test suites, and clean production build artifacts."
         }
       ]
     },
@@ -2584,7 +2585,7 @@
           "Clear ownership of bespoke source code (excluding third-party licenses & pre-existing libraries) & contractual Git access",
           "Willingness to sign a standard Mutual NDA prior to initial technical discovery",
           "Verifiable production delivery track record (Problem, Architecture, and Verified Outcomes)",
-          "Automated QA testing, strict static type checking, and enforced CI/CD release quality gates",
+          "Automated QA testing, stack-appropriate static analysis/type checking, and CI/CD release quality gates per contract",
           "Direct involvement of designated senior architects and technical leads scoped to the engagement",
           "Support for on-premise/private cloud deployment built on open standards designed to minimize vendor lock-in",
           "Structured handover documentation, team training, and post-launch SLA support options",
@@ -2630,7 +2631,7 @@
       "cta": "Calculate Legacy Cost"
     },
     "trustStrip": {
-      "text": "Every engagement is backed by standard Mutual NDA, MSA-governed bespoke source-code ownership, and controls aligned with ISO 27001 & OWASP ASVS 5.0.0.",
+      "text": "Mutual NDA protection is available prior to technical discovery per contract terms, alongside MSA-governed bespoke source-code ownership and controls aligned with ISO 27001 & OWASP ASVS 5.0.0.",
       "cta": "Open Enterprise Trust Center"
     }
   },
@@ -3249,7 +3250,7 @@
         "summary": "Giving logistics, mining, plantation, and heavy-fleet operators verifiable control over diesel expenditure, driver field reporting, GPS/ERP sync, and GHG emissions auditing.",
         "typicalSystems": "GPS Telematics, Fleet Management (FMS), Logistics ERP, Fuel Procurement & GHG Emissions Reporting.",
         "deploymentModel": "Enterprise Cloud / Private Cloud + Driver Mobile PWA for Field Operations.",
-        "governanceFocus": "AI OCR + Geofence anti-fraud verification, audit-ready emissions dossiers, and signed webhook pipelines.",
+        "governanceFocus": "AI OCR + Geofence anti-fraud verification, audit-ready emissions documents, and signed webhook pipelines.",
         "challengePairs": [
           {
             "challenge": "Fuel leakage goes undetected because paper receipts and odometer readings are submitted manually without location validation.",
@@ -3261,7 +3262,7 @@
           },
           {
             "challenge": "Scope 1 GHG emissions reporting (ISO 14064-1 / POJK 51) requires painstaking annual manual spreadsheet consolidation.",
-            "architecture": "Automated IPCC Tier-2 Scope 1 emissions engine computed directly from verified fuel consumption with exportable audit dossiers."
+            "architecture": "Automated IPCC Tier-2 Scope 1 emissions engine computed directly from verified fuel consumption with exportable audit documents."
           }
         ],
         "deliverables": [

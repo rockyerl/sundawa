@@ -120,7 +120,7 @@ function buildPage1() {
         ['Situs Resmi', 'https://sundawa.net'],
         ['Model Tata Kelola Proyek', 'Senior-Led Core Team (Didampingi langsung Principal CEO/CTO/COO)'],
         ['Kepemilikan Kode Khusus (MSA)', 'Kode khusus proyek & dokumentasi sesuai kontrak MSA (di luar lisensi pihak ketiga/OSS & pustaka prabangun)'],
-        ['Kerahasiaan Data (NDA)', 'Mutual NDA standar tersedia sejak tahap Discovery & Scoping'],
+        ['Kerahasiaan Data (NDA)', 'Mutual NDA standar tersedia sejak tahap Discovery sesuai kontrak proyek'],
     ]
 
     for (const [k, v] of legalItems) {
@@ -132,7 +132,7 @@ function buildPage1() {
     y -= 10
 
     // Section 2: 6 LAYANAN REKAYASA TEKNOLOGI
-    s += `BT\n/F2 11 Tf 0.1 0.25 0.45 rg 40 ${y} Td (2. LAYANAN INTI & SPESIFIKASI SOLUSI) Tj ET\n`
+    s += `BT\n/F2 11 Tf 0.1 0.25 0.45 rg 40 ${y} Td (2. LAYANAN UTAMA REKAYASA & SOLUSI) Tj ET\n`
     y -= 6
     s += `0.86 0.79 0.47 RG 1 w 40 ${y} 515 0 re S\n`
     y -= 16
@@ -233,7 +233,7 @@ function buildPage2() {
         ],
         [
             '5. LAKUPANDAI by Sundawa (Arsitektur Perbankan Keagenan)',
-            'Showcase Kapabilitas Arsitektur Enterprise (Opsi On-Premise)',
+            'Showcase Demonstrasi Kemampuan Arsitektur Enterprise (Opsi On-Premise)',
             'Cakupan: Referensi arsitektur aplikasi agen Flutter, kontrol Maker-Checker, rekonsiliasi 4-arah, hardware key binding, dan adaptor ISO 8583 / ISO 20022.'
         ]
     ]

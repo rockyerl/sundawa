@@ -41,7 +41,7 @@ export default function ContactSection() {
     }, [])
 
     const contacts: { icon: IconComponent; label: string; value: string; href: string; desc: string }[] = [
-        { icon: Phone, label: 'Phone', value: COMPANY_CONTACT.phoneDisplay, href: COMPANY_CONTACT.telHref, desc: t('phoneDesc') },
+        { icon: Phone, label: t('phoneLabel'), value: COMPANY_CONTACT.phoneDisplay, href: COMPANY_CONTACT.telHref, desc: t('phoneDesc') },
         { icon: Mail, label: 'Email', value: COMPANY_CONTACT.email, href: COMPANY_CONTACT.emailHref, desc: t('emailDesc') },
         { icon: LinkedInIcon, label: 'LinkedIn', value: 'Sundawa Teknologi Indonesia', href: COMPANY_CONTACT.linkedinUrl, desc: t('linkedinDesc') },
     ]

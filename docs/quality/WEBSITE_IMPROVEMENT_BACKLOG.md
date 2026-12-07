@@ -10,7 +10,7 @@
 
 ---
 
-## Domain Summary (22 Backlog Domains · 244 Tracked Items)
+## Domain Summary (23 Backlog Domains · 261 Tracked Items)
 
 ### 1. Content & Anti-Slop (`CNT-01` – `CNT-12`)
 
@@ -365,3 +365,25 @@
 | `V12-21` | P2 | Test Core Web Vitals and WCAG 2.2 AA compliance | `In Progress` | `/id` (`TTFB 21ms`, `LCP 918ms`, `CLS 0.00`, Lighthouse `100/100/100/100`) & `/id/outsource` (`100/100/100/100`, `55/55` & `35/35`) verified after fixes; `NVDA`/`VoiceOver` & live origin PSI remain `Open` |
 | `V12-22` | P2 | Validate analytics pre-consent gate and conversion tracking | `In Progress` | Verified `0` pre-consent GA4/GTM network calls on `/id` & `/en` + `analytics.test.ts`; live production GA4 DebugView & Supabase attribution `NOT_RUN` |
 | `V12-23` | P2 | Execute security review and final regression testing | `Verified` | Upgraded `next` & `eslint-config-next` to `16.5.0` (`npm audit --omit=dev`: `0` CVEs), `eslint` (`0` warnings), `tsc`, `77/77` Vitest, `115/115` routes, & `/admin` (`0` errors) verified; external `SEC-08`/`EVD` tracked separately |
+
+### 23. Final Backlog v1.3 Remediation (`V13-01` – `V13-17`)
+
+| ID | Priority | Final Backlog v1.3 Item (`7 Desember 2026`) | Status | Evidence / Blocker Notes |
+|---|---|---|---|---|
+| `V13-01` | P0 | Verify publication clearances for `SI-GEOMEDIK` and client portfolio | `Blocked` | External signed client/owner permissions tracked in `EVD-011` & `PRT-08` (`REQUIRES_OWNER_EVIDENCE`) |
+| `V13-02` | P0 | Validate all company statistics (`30+`, `15+`, `5+`, `10+`) | `Blocked` | Refined `15+ Klien Aktif` -> `15+ Klien Terlayani` (`Clients Served`) in UI & `EVD-002`; signed handover/roster records remain external |
+| `V13-03` | P0 | Verify evidence of engineering standards and security control application | `In Progress` | Repo CI (`eslint`, `tsc`, `78/78` Vitest, `115/115` build, `npm audit --omit=dev = 0`) verified; external ZAP scan, live RLS & owner logs pending |
+| `V13-04` | P0 | Fix absolute claims on migration downtime, security, and SLA | `Verified` | Scoped migration downtime (`objections[0]`), `1 hari kerja` response SLA, RLS & static typing by project architecture/stack, and quality gates per contract |
+| `V13-05` | P1 | Resolve remaining awkward EN/ID terminology | `Verified` | Applied all 14 terms across `messages/*.json`, `ContactSection.tsx` (`Telepon`), `LOCALIZATION_GUIDELINES.md`, and `company-profile.pdf` (`10,464` bytes) |
+| `V13-06` | P1 | Balance greenfield custom system development and modernization narrative | `Verified` | Hero balanced to `"Bangun, integrasikan, dan modernisasi sistem bisnis Anda"` / `"Build, integrate, and modernize your business systems"` + balanced `finalCta`, `aboutPage.cta`, `services.items[3]` |
+| `V13-07` | P1 | Reduce message repetition on homepage | `Verified` | Deduplicated `hero`, `finalCta`, `problem`, `about`, and `values` + verified live in Chrome |
+| `V13-08` | P1 | Fix spelling and capitalization typos | `Verified` | Fixed `Provisonal` -> `Sementara`/`Provisional`, `"Phone"` -> `"Telepon"`, `"Kepemilikan penuh"` -> `"Kepemilikan"`, plus `growthGates.test.tsx` regression checks |
+| `V13-09` | P1 | Validate OWASP ASVS `5.0.0` official chapter nomenclature (`V1–V17`) | `Verified` | Synced official `V1–V17` chapter titles (`V13 Configuration`, `V14 Data Protection`, `V15 Secure Coding and Architecture`, `V16 Security Logging and Error Handling`, `V17 WebRTC`) in Trust Center & Skills Pack |
+| `V13-10` | P1 | Standardize NDA, source code ownership, and Git repo access clauses | `Verified` | Aligned NDA availability, MSA bespoke IP ownership, and contractual Git visibility consistently across web, PDF, and governance checklists |
+| `V13-11` | P2 | Ensure deployment serves latest consistent EN/ID content | `In Progress` | Verified clean on local rebuilt preview `localhost:3100`; production push + CDN purge required so `sundawa.net` stops serving stale cached layers |
+| `V13-12` | P2 | Validate SEO metadata, canonical, `hreflang`, sitemap, and robots | `Verified` | Verified `/robots.txt` (`200`), `/sitemap.xml` (`140` URLs), canonical/`hreflang`, & JSON-LD live on `localhost:3100` |
+| `V13-13` | P2 | Test forms, navigation, calculators, and CTAs | `Verified` | Verified `/contact`, `/outsource`, `/calculator`, `/assessment`, `/products/si-geomedik` demo CTA, & `/admin` -> `/id` cleanly |
+| `V13-14` | P2 | Execute visual regression, responsive, and accessibility testing | `Verified` | `/id` & `/id/outsource` Lighthouse **`100/100/100/100`**, `/admin` `0` errors, mobile `390×844` drawer verified; `NVDA`/`VoiceOver` tracked in `UX-03` |
+| `V13-15` | P2 | Measure Core Web Vitals | `Verified` | `/id` trace verified **`TTFB = 29 ms`, `LCP = 831 ms`, `CLS = 0.00`**; post-deploy external origin PSI tracked in `PER-08` |
+| `V13-16` | P2 | Validate analytics and conversion tracking | `In Progress` | `0` pre-consent GA4/GTM network calls + `analytics.test.ts` verified; live GA4 DebugView + production Supabase attribution pending deploy |
+| `V13-17` | P2 | Execute final security review and regression testing | `Verified` | `npm audit --omit=dev` `0` CVEs (`next@16.5.0`), `eslint` `0` warnings, `tsc` `0` errors, `78/78` Vitest tests, `115/115` static routes |

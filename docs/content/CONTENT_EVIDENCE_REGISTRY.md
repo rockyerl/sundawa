@@ -14,7 +14,7 @@ No numerical benchmark, rating, client claim, SLA guarantee, or standard alignme
 5. **Status (`VERIFIED_REPO`, `SCOPED_REFERENCE_ONLY`, `REWRITTEN_TO_FACTUAL`, `REQUIRES_OWNER_EVIDENCE`)**
 
 ## Active Governance Boundaries (`v1.2`)
-- **Track Record Stats (`EVD-001..004`):** `30+`, `15+`, `5+`, `10+` remain centralized in `lib/companyStats.ts` and require signed internal handover/roster confirmation before formal assurance sign-off.
+- **Track Record Stats (`EVD-001..004`):** `30+`, `15+ Clients Served / Klien Terlayani`, `5+`, `10+` remain centralized in `lib/companyStats.ts` and require signed internal handover/roster confirmation before formal assurance sign-off.
 - **Unverified Operational Numbers (`EVD-008`, `EVD-013`):** Unverified booking totals (`1,200+`) and visual client counts (`17+`) were removed from public copy until verifiable primary exports are archived.
 - **Confidential & Access-Gated Systems (`EVD-011` `SI-GEOMEDIK`):** Kept anonymized (no unauthorized defense institution attribution) and presented publicly as an access-gated geospatial architecture showcase while live status & client publication clearance stay tracked internally under `REQUIRES_OWNER_EVIDENCE`.
 - **Product Ecosystem (`EVD-012`):** Public UI classifies offerings transparently (`SaaS Digital Product`, `Enterprise Architecture Showcase`, `Product Prototype`, `Access-Gated Portal`, `Dedicated Mobility Platform`), while live deployment telemetry verification stays internal here.

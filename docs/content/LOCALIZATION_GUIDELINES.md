@@ -74,4 +74,16 @@ Use these canonical pairs across UI labels, headings, metadata, blog summaries, 
 | Brief Proyek *(in form CTA)* | Permintaan Konsultasi | Standardizes lead-capture intent across funnel pages |
 | Enterprise & Gov | Enterprise & Institusi | Clear formal bilingual equivalent for corporate + public buyers |
 | 100% / Zero downtime / 24/7 SLA | Terverifikasi / Meminimalkan gangguan operasional / Dukungan sesuai SLA kontrak | Prohibits unverified absolutes (`SDG-02`) |
+| Bangun Khusus / Operasi Terkelola | Pengembangan Aplikasi / Pengelolaan Sistem | Natural B2B Indonesian service tags |
+| Proyek Klien Terdeliver | Pengalaman Proyek Klien | Natural EYD V framing for delivered projects |
+| Legal & Kepercayaan | Hukum dan Tata Kelola | Formal footer & legal group title |
+| Layanan Inti Engineering | Layanan Utama Rekayasa Sistem | Natural formal Indonesian capability heading |
+| Dossier Audit Terstruktur / Business Case *(ID)* | Dokumen Audit Terstruktur / Kajian Investasi | Avoids unnecessary foreign corporate jargon in Indonesian UI |
+| Olah warna presisi / Kebersihan rantai pasok | Pengolahan warna / Keamanan rantai pasok CI/CD | Direct factual terminology |
+| Showcase Kapabilitas Teknis | Demonstrasi Kemampuan Teknis | Natural Indonesian showcase heading |
+| Hierarki kebenaran tertulis / Referensi Tata Kelola Provisonal | Urutan Prioritas Acuan Proyek / Referensi Tata Kelola Sementara | Clear formal governance wording without typos |
+| Executive alignment briefing *(EN)* | Initial consultation | Concise B2B scheduling copy |
+| Phone *(ID UI)* | Telepon | Full Indonesian localization (`ContactSection`) |
+| Klien Aktif *(stats)* | Klien Terlayani (`Clients Served`) | Accurate cumulative client definition (`EVD-002`) |
+| Respons dalam 24 jam | Respons dalam 1 hari kerja (Sen–Jum) | Clarifies business-day response SLA |
 

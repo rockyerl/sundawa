@@ -16,7 +16,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 4605 >>
+<< /Length 4615 >>
 stream
 0.04 0.08 0.15 rg 0 740 595.28 102 re f
 0.86 0.79 0.47 RG 2 w 0 740 595.28 0 re S
@@ -64,9 +64,9 @@ BT
 BT
 /F2 8 Tf 0.2 0.2 0.2 rg 45 571 Td (Kerahasiaan Data \(NDA\):) Tj ET
 BT
-/F1 8 Tf 0.3 0.3 0.3 rg 210 571 Td (Mutual NDA standar tersedia sejak tahap Discovery & Scoping) Tj ET
+/F1 8 Tf 0.3 0.3 0.3 rg 210 571 Td (Mutual NDA standar tersedia sejak tahap Discovery sesuai kontrak proyek) Tj ET
 BT
-/F2 11 Tf 0.1 0.25 0.45 rg 40 547 Td (2. LAYANAN INTI & SPESIFIKASI SOLUSI) Tj ET
+/F2 11 Tf 0.1 0.25 0.45 rg 40 547 Td (2. LAYANAN UTAMA REKAYASA & SOLUSI) Tj ET
 0.86 0.79 0.47 RG 1 w 40 541 515 0 re S
 BT
 /F2 8.5 Tf 0.1 0.2 0.35 rg 45 525 Td (A. Modernisasi Sistem Lama \(Legacy System Modernization\)) Tj ET
@@ -113,7 +113,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 4880 >>
+<< /Length 4890 >>
 stream
 0.04 0.08 0.15 rg 0 780 595.28 62 re f
 0.86 0.79 0.47 RG 1 w 0 780 595.28 0 re S
@@ -151,7 +151,7 @@ BT
 BT
 /F2 8.5 Tf 0.1 0.2 0.35 rg 45 583 Td (5. LAKUPANDAI by Sundawa \(Arsitektur Perbankan Keagenan\)) Tj ET
 BT
-/F2 7.5 Tf 0.4 0.4 0.4 rg 55 572 Td (Kategori: Showcase Kapabilitas Arsitektur Enterprise \(Opsi On-Premise\)) Tj ET
+/F2 7.5 Tf 0.4 0.4 0.4 rg 55 572 Td (Kategori: Showcase Demonstrasi Kemampuan Arsitektur Enterprise \(Opsi On-Premise\)) Tj ET
 BT
 /F1 7.5 Tf 0.3 0.3 0.3 rg 55 562 Td (Cakupan: Referensi arsitektur aplikasi agen Flutter, kontrol Maker-Checker, rekonsiliasi 4-arah, hardware key binding, dan adaptor ISO 8583 / ISO 20022.) Tj ET
 BT
@@ -206,10 +206,10 @@ xref
 0000000224 00000 n 
 0000000326 00000 n 
 0000000468 00000 n 
-0000005125 00000 n 
-0000005267 00000 n 
+0000005135 00000 n 
+0000005277 00000 n 
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-10199
+10219
 %%EOF

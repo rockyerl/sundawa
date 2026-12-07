@@ -4,6 +4,17 @@ All notable engineering, quality, security, localization, SEO/GEO, and conversio
 
 ---
 
+## [1.3.0] — 2026-12-07 (Final Backlog v1.3 — Balanced Positioning, Editorial Polish & Official OWASP ASVS 5.0.0 Nomenclature)
+
+### Hero Positioning, Copy Balance & Claim Refinement (`P0` / `P1`)
+- Rebalanced Hero (`messages/id.json`, `messages/en.json`), `finalCta`, `aboutPage.cta`, and `services.items[3]` so custom system development from scratch, SaaS/MVP builds, ERP/API integration, and workflow automation carry equal weight alongside legacy modernization (`"Bangun, integrasikan, dan modernisasi sistem bisnis Anda"` / `"Build, integrate, and modernize your business systems"`).
+- Resolved all 14 remaining editorial polish terms & typos: `"Bangun Khusus"` -> `"Pengembangan Aplikasi"`, `"Operasi Terkelola"` -> `"Pengelolaan Sistem"`, `"Proyek Klien Terdeliver"` -> `"Pengalaman Proyek Klien"`, `"Legal & Kepercayaan"` -> `"Hukum dan Tata Kelola"`, `"Layanan Inti Engineering"` -> `"Layanan Utama Rekayasa Sistem"`, `"Dossier Audit Terstruktur"` -> `"Dokumen Audit Terstruktur"`, `"business case"` -> `"kajian investasi"`, `"Olah warna presisi"` -> `"Pengolahan warna"`, `"Kebersihan rantai pasok"` -> `"Keamanan rantai pasok CI/CD"`, `"Showcase Kapabilitas"` -> `"Demonstrasi Kemampuan"`, `"Hierarki kebenaran"` -> `"Urutan Prioritas Acuan Proyek"`, `"Provisonal"` -> `"Sementara"`, `"Executive alignment briefing"` -> `"initial consultation"`, and localized hardcoded `"Phone"` via `contact.phoneLabel` (`"Telepon"` / `"Phone"`) in `src/features/home/components/ContactSection.tsx`.
+- Softened absolute operational/technical claims across `messages/*.json`, `lib/evidenceRegistry.ts`, `docs/content/CONTENT_EVIDENCE_REGISTRY.md`, `docs/growth/templates/claim-register.csv`, and `docs/content/LOCALIZATION_GUIDELINES.md`: `"15+ Klien Aktif"` -> `"15+ Klien Terlayani"` / `"15+ Clients Served"`, `"Respons dalam 24 jam"` -> `"1 hari kerja (Sen–Jum)"`, architecture-dependent migration downtime (`objections[0]`), stack-appropriate static/type analysis, architecture-scoped RLS, CI-scoped release gates, and contract-governed NDA wording, plus regenerated `public/company-profile.pdf` (`10,464` bytes).
+
+### Official OWASP ASVS `5.0.0` Nomenclature & Quality Verification (`P1` / `P2`)
+- Updated Trust Center (`messages/*.json`) and Security Auditor checklists (`skills/security-auditor/references/checklist.md` + `.agents/`) to official OWASP ASVS `5.0.0` chapter titles (`V1–V17` including `V13 Configuration`, `V14 Data Protection`, `V15 Secure Coding and Architecture`, `V16 Security Logging and Error Handling`, `V17 WebRTC`).
+- Added v1.3 regression guards in `src/features/growth/growthGates.test.tsx` (`11` tests) and verified `npm run check` (`eslint` `0` warnings, `tsc` `0` errors, Vitest `22` files / `78` tests passed in `3.31s`), `npm run build` (`115/115` routes on `Next.js 16.5.0`), and Chrome verification on `localhost:3100` (`LCP = 831 ms`, `CLS = 0.00`, Lighthouse `100/100/100/100`, `0` console/network errors).
+
 ## [1.2.0] — 2026-12-07 (Remaining Backlog v1.2, OWASP ASVS 5.0.0 Governance, About Separation & PDF/CTA Standardization)
 
 ### Credibility, Non-Disclosure, About Us & MSA Alignment (`P0`)

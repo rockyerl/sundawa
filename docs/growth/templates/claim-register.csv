@@ -5,7 +5,7 @@ CLM-003,/products/si-geomedik,SI-GEOMEDIK — Anonymized Access-Gated Geospatial
 CLM-004,/products/laku-pandai,LAKUPANDAI by Sundawa — Enterprise Banking Architecture Showcase,src/features/products/data.ts,INTERNAL_SHOWCASE,Product Lead,2026-12-07,VERIFIED_LABELED
 CLM-005,/trust-center,"SSDLC aligned with ISO/IEC 27001, ISO/IEC 25010, OWASP ASVS 5.0.0 / WSTG, and COBIT 2019/7 (internal reference only, non-certified)",messages/*.json & /disclaimer,PUBLIC_POLICY,Security/Legal,2026-12-07,VERIFIED_BOUNDED
 CLM-006,/services/desain-visual,Visual Design & Creative Production under Sundawa ecosystem (rgustara.my.id),messages/*.json & https://rgustara.my.id,SUPPORTING_CREATIVE_UNIT,Creative Lead,2026-12-07,VERIFIED_LIVE
-CLM-007,/clients & /about,"30+ completed projects, 15+ active clients, 5+ years, 10+ professionals",lib/companyStats.ts (EVD-001..004),INTERNAL_COMPANY,Management / HR / Delivery,2026-12-07,REQUIRES_OWNER_EVIDENCE
+CLM-007,/clients & /about,"30+ completed projects, 15+ clients served, 5+ years, 10+ professionals",lib/companyStats.ts (EVD-001..004),INTERNAL_COMPANY,Management / HR / Delivery,2026-12-07,REQUIRES_OWNER_EVIDENCE
 CLM-008,/products/abo-rentcar,Abo Rent Car booking flow (unverified 1200+ count moved out of public copy),lib/evidenceRegistry.ts (EVD-008),INTERNAL_COMPANY,Product Owner,2026-12-07,REWRITTEN_TO_FACTUAL
 CLM-009,/products/sundawa-people,SUNDAWA People HRIS supporting ISO/IEC 27001 role/approval workflows,messages/*.json & EVD-006,INTERNAL_COMPANY,Product Lead,2026-12-07,REWRITTEN_TO_FACTUAL
 CLM-010,/products,7 Ecosystem Products & Showcases operational classification & live portal status,lib/evidenceRegistry.ts (EVD-012),INTERNAL_COMPANY,Product & Engineering Leads,2026-12-07,REQUIRES_OWNER_EVIDENCE
