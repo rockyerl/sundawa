@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 — 2026-12-07
+
+- Migrated security audit baseline and checklist controls to **OWASP ASVS 5.0.0** (`V1–V17`, cumulative `L1`/`L2`/`L3` risk profiles, canonical `v5.0.0-<ch>.<sec>.<req>` IDs).
+- Expanded `security-auditor` checklist with explicit upload/SVG CSP sandboxing, PII-free telemetry checks, dependency reachability gates, and contractual repo boundaries.
+- Updated `cicd-security-auditor` checklist (`11`) and `governance/PROJECT-INTAKE.md` (`repository_access_contract` & `asvs_profile`) so repository visibility and collaborator access strictly match active `MSA`/`SOW`/`NDA` project contracts.
+- Reconciled `governance/FEATURE-STANDARDS-AUDIT-REPORT.md` to current quality-gate truth (honest `BLOCKED` release status on open CVEs and external owner clearances).
+
 ## 1.1.0 — 2026-11-23
 
 - Added **cobit-governance-auditor** with field checklist (13 skills total).

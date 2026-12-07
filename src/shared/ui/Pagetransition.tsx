@@ -84,8 +84,8 @@ export default function PageTransition({ children }: { children: React.ReactNode
                 )}
             </AnimatePresence>
 
-            {/* Quick crossfade — tied to real navigation, capped at ~300ms total */}
-            <AnimatePresence mode="wait">
+            {/* Quick crossfade — tied to real navigation, without hiding initial SSR paint */}
+            <AnimatePresence mode="wait" initial={false}>
                 <motion.div
                     key={pathname}
                     initial={{ opacity: 0, y: 8 }}

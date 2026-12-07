@@ -1,7 +1,13 @@
 claim_id,url_or_asset,claim_text,evidence_location,publication_permission,owner,review_date,status
-CLM-001,/portfolio/dacar-by-undp,DACAR by UNDP — Multi-Platform Digital Aid Distribution Platform,messages/en.json & Supabase portfolio,PUBLIC_PORTFOLIO,Delivery Lead,2026-12-04,VERIFIED_REPO
-CLM-002,/portfolio/e-office,E-Office — Integrated Enterprise Administration Platform,messages/en.json & Supabase portfolio,PUBLIC_PORTFOLIO,Delivery Lead,2026-12-04,VERIFIED_REPO
-CLM-003,/products/si-geomedik,SI-GEOMEDIK — Anonymized Defense Geospatial & Healthcare System (NDA),src/features/products/data.ts,NDA_ANONYMIZED,Legal/Delivery,2026-12-04,VERIFIED_ANONYMIZED
-CLM-004,/products/laku-pandai,LAKUPANDAI by Sundawa — Enterprise Banking Capability Showcase (Demo),src/features/products/data.ts,INTERNAL_SHOWCASE,Product Lead,2026-12-04,VERIFIED_LABELED
-CLM-005,/trust-center,"SSDLC aligned with ISO/IEC 27001, OWASP ASVS, and COBIT 2019 (alignment only, not certification)",messages/en.json & /disclaimer,PUBLIC_POLICY,Security/Legal,2026-12-04,VERIFIED_BOUNDED
-CLM-006,/services/desain-visual,Rady Gustara (rgustara.my.id) — Independent Visual Design & Creative Production Studio,messages/id.json & https://rgustara.my.id,INDEPENDENT_PARTNER_LINK,Creative Partner,2026-12-04,VERIFIED_LIVE
+CLM-001,/portfolio/dacar-by-undp,DACAR by UNDP — Cross-Platform Digital Cash Fund Distribution Contribution,messages/*.json & Supabase portfolio,PUBLIC_PORTFOLIO,Delivery Lead,2026-12-07,VERIFIED_REPO
+CLM-002,/portfolio/e-office,E-Office — Integrated Office Administration System,messages/*.json & Supabase portfolio,PUBLIC_PORTFOLIO,Delivery Lead,2026-12-07,VERIFIED_REPO
+CLM-003,/products/si-geomedik,SI-GEOMEDIK — Anonymized Access-Gated Geospatial Healthcare Resource Portal (NDA; attribution withheld pending clearance),lib/evidenceRegistry.ts (EVD-011),NDA_ANONYMIZED,Management & Legal,2026-12-07,REQUIRES_OWNER_EVIDENCE
+CLM-004,/products/laku-pandai,LAKUPANDAI by Sundawa — Enterprise Banking Architecture Showcase,src/features/products/data.ts,INTERNAL_SHOWCASE,Product Lead,2026-12-07,VERIFIED_LABELED
+CLM-005,/trust-center,"SSDLC aligned with ISO/IEC 27001, ISO/IEC 25010, OWASP ASVS 5.0.0 / WSTG, and COBIT 2019/7 (internal reference only, non-certified)",messages/*.json & /disclaimer,PUBLIC_POLICY,Security/Legal,2026-12-07,VERIFIED_BOUNDED
+CLM-006,/services/desain-visual,Visual Design & Creative Production under Sundawa ecosystem (rgustara.my.id),messages/*.json & https://rgustara.my.id,SUPPORTING_CREATIVE_UNIT,Creative Lead,2026-12-07,VERIFIED_LIVE
+CLM-007,/clients & /about,"30+ completed projects, 15+ active clients, 5+ years, 10+ professionals",lib/companyStats.ts (EVD-001..004),INTERNAL_COMPANY,Management / HR / Delivery,2026-12-07,REQUIRES_OWNER_EVIDENCE
+CLM-008,/products/abo-rentcar,Abo Rent Car booking flow (unverified 1200+ count moved out of public copy),lib/evidenceRegistry.ts (EVD-008),INTERNAL_COMPANY,Product Owner,2026-12-07,REWRITTEN_TO_FACTUAL
+CLM-009,/products/sundawa-people,SUNDAWA People HRIS supporting ISO/IEC 27001 role/approval workflows,messages/*.json & EVD-006,INTERNAL_COMPANY,Product Lead,2026-12-07,REWRITTEN_TO_FACTUAL
+CLM-010,/products,7 Ecosystem Products & Showcases operational classification & live portal status,lib/evidenceRegistry.ts (EVD-012),INTERNAL_COMPANY,Product & Engineering Leads,2026-12-07,REQUIRES_OWNER_EVIDENCE
+CLM-011,/services/desain-visual,Visual production client list (17+ numeric multiplier removed pending archive),lib/evidenceRegistry.ts (EVD-013),INTERNAL_COMPANY,Creative Lead,2026-12-07,REWRITTEN_TO_FACTUAL
+CLM-012,/trust-center & /company-profile.pdf,Bespoke project source code ownership & repo access governed by signed MSA/SOW contract,messages/*.json & company-profile.pdf,PUBLIC_POLICY,Legal & Delivery,2026-12-07,VERIFIED_BOUNDED

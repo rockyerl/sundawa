@@ -19,6 +19,12 @@ interface SectorProofItem {
     proof: string
 }
 
+interface ArchitectureShowcaseItem {
+    badge: string
+    title: string
+    desc: string
+}
+
 interface PillarItem {
     num: string
     tag: string
@@ -49,6 +55,7 @@ export default function AboutPage() {
     const inView = useInView(ref, { once: true, margin: '-80px' })
 
     const sectors = t.raw('criticalSectors.items') as SectorProofItem[]
+    const architectureShowcases = t.raw('architectureShowcases.items') as ArchitectureShowcaseItem[]
     const governanceItems = t.raw('governance.items') as GovernanceItem[]
     const pillars = t.raw('howWeWork.pillars') as PillarItem[]
     const missions = t.raw('visionMission.missions') as MissionPoint[]
@@ -248,10 +255,11 @@ export default function AboutPage() {
                         </div>
                     </div>
 
-                    {/* Regulated & Critical Sectors Proof Strip */}
+                    {/* Delivered Client Projects by Sector vs Architecture Showcases */}
                     <div className="mb-20">
                         <AboutSectionHeader
                             label={t('criticalSectors.label')}
+                            heading={t('criticalSectors.heading')}
                             action={
                                 <Link
                                     href="/portfolio"
@@ -263,15 +271,47 @@ export default function AboutPage() {
                             }
                         />
 
-                        <div className="grid grid-cols-1 gap-[1px] border border-gold/15 bg-gold/15 sm:grid-cols-2 lg:grid-cols-5">
+                        <div className="mb-10 grid grid-cols-1 gap-[1px] border border-gold/15 bg-gold/15 sm:grid-cols-2 lg:grid-cols-5">
                             {sectors.map((item) => (
                                 <div key={item.sector} className="flex flex-col justify-between bg-navy p-5">
                                     <div className="mb-3 flex items-center gap-2 text-[0.62rem] font-extrabold tracking-[0.16em] text-gold uppercase">
                                         <ShieldCheck size={13} className="flex-shrink-0" aria-hidden="true" />
                                         <span>{item.sector}</span>
                                     </div>
-                                    <p className="text-xs leading-relaxed font-light text-cream/75">
+                                    <p className="text-xs leading-relaxed font-light text-cream/80">
                                         {item.proof}
+                                    </p>
+                                </div>
+                            ))}
+                        </div>
+
+                        <AboutSectionHeader
+                            label={t('architectureShowcases.label')}
+                            heading={t('architectureShowcases.heading')}
+                            action={
+                                <Link
+                                    href="/products"
+                                    className="inline-flex flex-shrink-0 items-center gap-1 text-[0.65rem] font-extrabold tracking-[0.16em] text-sky uppercase no-underline transition-colors hover:text-cream"
+                                >
+                                    <span>{t('architectureShowcases.ctaProducts')}</span>
+                                    <ArrowUpRight size={13} aria-hidden="true" />
+                                </Link>
+                            }
+                        />
+
+                        <div className="grid grid-cols-1 gap-[1px] border border-sky/20 bg-sky/15 sm:grid-cols-2 lg:grid-cols-4">
+                            {architectureShowcases.map((showcase) => (
+                                <div key={showcase.title} className="flex flex-col justify-between bg-navy p-5">
+                                    <div>
+                                        <span className="mb-2.5 inline-block border border-sky/35 bg-sky/10 px-2.5 py-0.5 text-[0.58rem] font-extrabold tracking-[0.14em] text-sky uppercase">
+                                            {showcase.badge}
+                                        </span>
+                                        <h3 className="mb-2 text-sm font-bold text-cream">
+                                            {showcase.title}
+                                        </h3>
+                                    </div>
+                                    <p className="text-xs leading-relaxed font-light text-cream/80">
+                                        {showcase.desc}
                                     </p>
                                 </div>
                             ))}

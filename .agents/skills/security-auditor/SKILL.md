@@ -16,15 +16,15 @@ description: >-
 
 ## 2. Prasyarat dan input
 
-- Written authorization, assets/environments, rules of engagement, safe test windows
-- Architecture/dataflow, authentication model, access matrix, ASVS target/profile
+- Written authorization, assets/environments, rules of engagement, contractual repository access scope (`MSA`/`SOW`/`NDA`), and safe test windows
+- Architecture/dataflow, authentication model, access matrix, OWASP ASVS `5.0.0` target level (`L1`/`L2`/`L3` across `V1–V17`)
 - Source/configuration/dependency inventory, SAST/SCA/DAST test outputs bila tersedia
 
 Jika item penting tidak tersedia, catat secara eksplisit sebagai `unknown` atau `not-tested`, meminta owner proyek melengkapi, lalu lanjut hanya dengan pemeriksaan yang benar-benar mungkin. Tidak boleh mengarang tool execution, test result, kontrol, screenshot, performance metrics atau approval.
 
 ## 3. Standar dan acuan
 
-- **OWASP-ASVS** — OWASP ASVS, 5.0.0 — Verifikasi requirement aplikasi; profil/level berdasarkan risiko
+- **OWASP-ASVS** — OWASP ASVS, 5.0.0 — 17 chapters (`V1–V17`), goal-oriented controls, cumulative Level 1/2/3 risk profiles, canonical `v5.0.0-<ch>.<sec>.<req>` IDs; operational verification baseline only
 - **OWASP-WSTG** — OWASP WSTG, 4.2 pinned — Metode pengujian security; cek latest secara terpisah
 - **OWASP-TOP10** — OWASP Top 10, 2025 — Daftar awareness, bukan checklist pengganti ASVS
 - **ISO-27001** — ISO/IEC 27001, 2022+Amd1:2024 — ISMS, risk treatment, SoA, bukti dan proses
@@ -35,8 +35,8 @@ Baca `../../standards/registry.json` untuk versi dan sumber otoritatif. Dokumen 
 
 ## 4. Workflow operasional
 
-1. Verifikasi authorization, scope, target assets, exclusions, safety and reporting channel.
-2. Pilih ASVS 5.0.0 applicable requirements dan catat applicability reasoning.
+1. Verifikasi authorization, contractual repo/environment boundary (`MSA`/`SOW`/`NDA`), target assets, exclusions, safety and reporting channel.
+2. Pilih OWASP ASVS `5.0.0` target profile (`L1`/`L2`/`L3` di `V1–V17`) dan catat applicability reasoning dengan ID kanonis `v5.0.0-<ch>.<sec>.<req>`.
 3. Review trust boundaries, sensitive data flows, threat actors dan privileged paths.
 4. Audit authentication, session security, MFA, password reset and expiry handling.
 5. Audit object/function-level authorization across tenants, roles and API endpoints.
@@ -59,7 +59,8 @@ Setiap run wajib mencatat: `project`, `target`, `commit/build`, `environment`, w
 - Session controls, token revocation, CSRF jika applicable diuji.
 - Security events dapat diaudit tanpa menyimpan sensitive payload.
 - Test scope dan safety disetujui dan didokumentasikan.
-- ASVS evidence bukan semata OWASP Top 10 category.
+- ASVS `5.0.0` evidence memetakan kontrol spesifik (`V1–V17`, Level `L1`/`L2`/`L3`, ID `v5.0.0-<ch>.<sec>.<req>`), termasuk upload raster/SVG sandbox & CSP header — bukan semata OWASP Top 10 category.
+- Visibilitas dan hak akses repositori Git serta lingkungan non-produksi diverifikasi sesuai ketentuan `MSA`/`SOW`/`NDA` dan prinsip least privilege.
 
 Untuk kriteria verifikasi, test method, evidence dan prioritas praktis lihat `references/checklist.md`. Klasifikasi: `confirmed` hanya dari bukti yang dapat direproduksi/relevan; `suspected` untuk hipotesis; `resolved` membutuhkan bukti verifikasi ulang; `risk-accepted` membutuhkan owner yang berwenang dan expiry.
 

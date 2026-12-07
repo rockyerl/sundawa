@@ -100,6 +100,15 @@ export default function ProductDetail({
                                 <span>{translations.actions.visitSite}</span>
                                 <ExternalLink size={14} aria-hidden="true" />
                             </a>
+                            {translations.caseStudySection.ctaButton && (
+                                <Link
+                                    href={`/contact?topic=${encodeURIComponent(locale === 'en' ? 'Sundawa Product Demo' : 'Demo Produk Sundawa')}&product=${encodeURIComponent(product.name)}`}
+                                    className="inline-flex items-center gap-2 border border-gold/45 bg-gold/10 px-6 py-3 text-xs font-black tracking-[0.16em] text-gold uppercase no-underline transition-colors hover:bg-gold/20"
+                                >
+                                    <span>{translations.caseStudySection.ctaButton}</span>
+                                    <ArrowRight size={14} aria-hidden="true" />
+                                </Link>
+                            )}
                             <span className="text-xs font-semibold text-cream/45">
                                 {labels.liveDomain}: <strong className="text-cream/80">{product.domain}</strong>
                             </span>

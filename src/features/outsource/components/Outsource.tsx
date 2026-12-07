@@ -110,7 +110,7 @@ export default function OutsourcePage() {
         cursor: 'pointer',
         border: 'none',
         background: active ? '#DBC977' : 'transparent',
-        color: active ? '#0E1E30' : 'rgba(248,248,248,0.45)',
+        color: active ? '#0E1E30' : 'rgba(248,248,248,0.82)',
         transition: 'all 0.18s',
         letterSpacing: '0.03em',
         fontFamily: 'inherit',
@@ -166,7 +166,7 @@ export default function OutsourcePage() {
                     }}>
                         <div style={{ display: 'flex', gap: 4, background: 'rgba(0,0,0,0.3)', borderRadius: 8, padding: 4 }}>
                             {(['bandung', 'jakarta'] as City[]).map(c => (
-                                <button key={c} style={tabBtnStyle(city === c)} onClick={() => handleCityChange(c)}>
+                                <button key={c} type="button" aria-pressed={city === c} style={tabBtnStyle(city === c)} onClick={() => handleCityChange(c)}>
                                     {c.charAt(0).toUpperCase() + c.slice(1)}
                                 </button>
                             ))}

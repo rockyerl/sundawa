@@ -1,13 +1,16 @@
 # SUNDAWA Website Quality Program — Master Status Tracker
 
-**Standard:** SUNDAWA Website Quality Standard v1.0 (`2026-12-05`)
+**Standard:** SUNDAWA Website Quality Standard v1.0 & Remaining Backlog v1.2 (`2026-12-07`)
 
 | Phase | Scope Item | Status in Repo | Evidence / Location |
 |---|---|---|---|
 | **P0** | Verify claims & create Evidence Registry | **IMPLEMENTED (Code)** · Owner docs pending (`REQUIRES_OWNER_EVIDENCE` flagged) | `lib/evidenceRegistry.ts`, `lib/companyStats.ts`, `docs/content/CONTENT_EVIDENCE_REGISTRY.md` |
 | **P0** | Validate product & project classifications | **DONE** | `messages/*.json`, `src/features/products/`, `src/features/services/` |
 | **P0** | Audit legal & Trust Center compliance wording (WCAG 24px/44px, ISO/COBIT/OWASP/TLS/SLA) | **DONE** | `messages/*.json` (`trustCenter`), `src/features/trust-center/` |
-| **P0** | Client publication permission register | **SCOPED** | `docs/growth/templates/claim-register.csv` |
+| **P0** | About Us client delivery vs. architecture showcase split & MSA IP/repo alignment across web + `company-profile.pdf` | **DONE** | `AboutPage.tsx`, `messages/*.json`, `scripts/generate-company-profile.js`, `public/company-profile.pdf` |
+| **P0** | Client publication permission register (`SI-GEOMEDIK`, `EVD-001..004`, `EVD-011..013`) — internal status separated from public UI | **SCOPED** | `lib/evidenceRegistry.ts`, `docs/content/CONTENT_EVIDENCE_REGISTRY.md`, `docs/growth/templates/claim-register.csv` |
+| **P1** | Bilingual EN/ID glossary, condensed product summaries, simplified Role Routing & unified CTAs (`id.json`/`en.json`/`pinnedPosts.ts`) | **DONE** | `docs/content/LOCALIZATION_GUIDELINES.md`, `messages/*.json`, `src/features/blog/pinnedPosts.ts` |
+| **P1** | Engineering governance migration to OWASP ASVS `5.0.0`, contractual repo access (`MSA`/`SOW`), & audit reconciliation | **DONE** | `standards/registry.json`, `skills/security-auditor/`, `skills/cicd-security-auditor/`, `governance/` |
 | **P1** | Rewrite EN & ID anti-slop vocabulary & structure | **DONE** | `messages/id.json`, `messages/en.json`, `docs/content/ANTI_SLOP_RULES.md` |
 | **P1** | Brand positioning hierarchy (Master -> Engineering -> Products -> Creative support) | **DONE** | `docs/brand/BRAND_GUIDELINES.md`, `ServicesSection.tsx`, `ServicesPage.tsx` |
 | **P1** | Stage-appropriate CTAs & microcopy alignment | **DONE** | `docs/marketing/CONVERSION_STRATEGY.md`, `messages/*.json` |

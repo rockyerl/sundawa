@@ -58,7 +58,7 @@ Modernisasi bertahap (sering menggunakan arsitektur <em>Strangler Fig pattern</e
     <li>Perusahaan tidak mampu menanggung risiko downtime operasional jika sistem dimatikan sekaligus.</li>
 </ul>
 <p>
-<strong>Solusi yang diterapkan:</strong> Memotong modul yang bermasalah satu per satu, menggantikannya dengan modul modern berbasis cloud/web yang lebih lincah, lalu menyambungkannya kembali ke database utama dengan jaminan tanpa downtime.
+<strong>Solusi yang diterapkan:</strong> Memotong modul yang bermasalah satu per satu, menggantikannya dengan modul modern berbasis cloud/web yang lebih lincah, lalu menyambungkannya kembali ke database utama dengan gangguan operasional yang minimal saat cutover.
 </p>
 
 <div style="background: rgba(219, 201, 119, 0.06); border: 1px solid rgba(219, 201, 119, 0.25); border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0;">
@@ -133,7 +133,7 @@ Penggantian total (re-platforming) hanya disarankan apabila sistem lama sudah me
         Nawasanga: Integrasi ERP &amp; Sensor Telematika BBM Real-Time
     </h3>
     <p style="margin: 0 0 1rem; color: rgba(248, 248, 248, 0.75); font-size: 0.92rem; line-height: 1.6;">
-        Sundawa merancang middleware integrasi dua arah yang menghubungkan sensor IoT lapangan, GPS tracker armada, dan REST API ERP pusat untuk otomatisasi rekonsiliasi tanpa deviasi data.
+        Sundawa merancang middleware integrasi dua arah yang menghubungkan sensor IoT lapangan, GPS tracker armada, dan REST API ERP pusat untuk otomatisasi rekonsiliasi transaksi.
     </p>
     <a href="/id/products/nawasanga" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Pelajari Studi Kasus Nawasanga &rarr;
@@ -189,7 +189,7 @@ Dalam sistem lama, sering kali terdapat <em>stored procedure</em>, <em>trigger</
 Jangan memindahkan data kotor ke dalam rumah yang baru. Memindahkan jutaan baris log transaksi usang hanya akan membebani database sistem baru dan memperlambat proses migrasi.
 </p>
 <ul>
-    <li><strong>Data Aktif:</strong> Data yang dibutuhkan untuk operasional harian (biasanya 1–2 tahun terakhir, akun aktif, master barang, dan saldo berjalan). Data ini wajib dimigrasikan dengan validasi integritas 100%.</li>
+    <li><strong>Data Aktif:</strong> Data yang dibutuhkan untuk operasional harian (biasanya 1–2 tahun terakhir, akun aktif, master barang, dan saldo berjalan). Data ini wajib dimigrasikan dengan validasi saldo dan integritas referensi sebelum cutover.</li>
     <li><strong>Arsip Historis:</strong> Data transaksi 5–10 tahun lalu yang disimpan semata-mata untuk kepatuhan audit. Data ini sebaiknya diekspor ke data warehouse terpisah atau cold storage terenkripsi, bukan dimasukkan ke database operasional harian.</li>
 </ul>
 
@@ -250,7 +250,7 @@ Kesiapan sejati diukur dari bagaimana tim merespons skenario terburuk. Sebelum p
         E-Office: Modernisasi Tata Usaha &amp; Alur Disposisi Terintegrasi
     </h3>
     <p style="margin: 0 0 1rem; color: rgba(248, 248, 248, 0.75); font-size: 0.92rem; line-height: 1.6;">
-        Bagaimana Sundawa mentransformasikan persuratan fisik dan alur disposisi birokrasi menjadi platform web modular berjenjang dengan RBAC dan indeks arsip real-time tanpa disrupsi operasional.
+        Bagaimana Sundawa mentransformasikan persuratan fisik dan alur disposisi birokrasi menjadi platform web modular berjenjang dengan RBAC dan indeks arsip terpusat tanpa mengganggu operasional harian.
     </p>
     <a href="/id/portfolio/e-office" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Lihat Studi Kasus E-Office &rarr;
@@ -309,7 +309,7 @@ Investasi aplikasi bisnis custom tepat diambil jika proses bisnis Anda adalah pe
 <ul>
     <li>Proses operasional Anda melibatkan aturan bisnis unik, regulasi kepatuhan khusus, atau kalkulasi harga berjenjang yang tidak didukung solusi SaaS generik.</li>
     <li>Anda membutuhkan antarmuka terpadu yang menggabungkan berbagai sumber data lapangan, IoT, atau integrasi hardware khusus ke dalam satu dashboard kendali.</li>
-    <li>Perusahaan menginginkan kepemilikan aset kode sumber penuh (full IP ownership) untuk meningkatkan valuasi dan independensi teknologi.</li>
+    <li>Perusahaan menginginkan kepemilikan kekayaan intelektual (IP) atas modul perangkat lunak khusus sesuai ketentuan MSA untuk meningkatkan independensi teknologi.</li>
 </ul>
 
 <div style="background: rgba(219, 201, 119, 0.06); border: 1px solid rgba(219, 201, 119, 0.25); border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0;">
@@ -337,7 +337,7 @@ Contoh nyata pentingnya platform custom terlihat pada sektor layanan kesehatan, 
         Oetomo Hospital Website: Platform Informasi &amp; Kehadiran Digital Rumah Sakit
     </h3>
     <p style="margin: 0 0 1rem; color: rgba(248, 248, 248, 0.75); font-size: 0.92rem; line-height: 1.6;">
-        Sundawa mengembangkan platform institusional responsif berkecepatan tinggi dengan Content Management System (CMS) mandiri, direktori jadwal dokter spesialis dinamis, dan navigasi informasi medis terpusat.
+        Sundawa mengembangkan platform institusional responsif dengan Content Management System (CMS) mandiri, direktori jadwal dokter spesialis dinamis, dan navigasi informasi medis terpusat.
     </p>
     <a href="/id/portfolio/oetomo-hospital-website" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Pelajari Studi Kasus Oetomo Hospital &rarr;
@@ -443,7 +443,7 @@ A full re-platforming should only be pursued when the legacy infrastructure has 
 </p>
 <p><strong>Total replacement must be considered if:</strong></p>
 <ul>
-    <li>The system runs on obsolete runtimes no longer supported by security vendors, with zero documentation or open database access.</li>
+    <li>The system runs on obsolete runtimes no longer supported by security vendors, without usable documentation or open database access.</li>
     <li>Annual proprietary maintenance and license fees exceed the projected 3-year cost of building a tailored modern system.</li>
     <li>The legacy architecture fundamentally prevents automated data exchange (no APIs, locked proprietary databases).</li>
 </ul>
@@ -474,7 +474,7 @@ A full re-platforming should only be pursued when the legacy infrastructure has 
         </tr>
         <tr>
             <td><strong>User Impact</strong></td>
-            <td>Smooth transition, zero retraining</td>
+            <td>Smooth transition, minimal retraining</td>
             <td>Gradual improvement</td>
             <td>Full staff retraining required</td>
         </tr>
@@ -497,7 +497,7 @@ A full re-platforming should only be pursued when the legacy infrastructure has 
         Nawasanga: Real-Time ERP &amp; Telematics IoT Sensor Integration
     </h3>
     <p style="margin: 0 0 1rem; color: rgba(248, 248, 248, 0.75); font-size: 0.92rem; line-height: 1.6;">
-        Sundawa engineered bi-directional integration middleware bridging field IoT sensors, fleet GPS telematics, and central ERP REST APIs for zero-deviation reconciliation.
+        Sundawa engineered bi-directional integration middleware bridging field IoT sensors, fleet GPS telematics, and central ERP REST APIs for automated transaction reconciliation.
     </p>
     <a href="/en/products/nawasanga" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Explore the Nawasanga Case Study &rarr;
@@ -592,7 +592,7 @@ Illustrative examples (varies by target workload, not a universal SLA) of writte
 <ul>
     <li><em>"Month-end financial statement generation runtime decreases from 4 hours to under 3 minutes."</em></li>
     <li><em>"Field agent order entry functions offline and synchronizes automatically upon reconnecting."</em></li>
-    <li><em>"Zero ledger variance between new and legacy systems throughout 14 days of parallel execution."</em></li>
+    <li><em>"No ledger variance between new and legacy systems throughout 14 days of parallel execution."</em></li>
 </ul>
 
 <h2>5. Rollback Protocols &amp; Security Contingency Plans</h2>
@@ -614,7 +614,7 @@ True engineering readiness is measured by resilience in worst-case scenarios. Pr
         E-Office: Integrated Workflow Modernization &amp; Digital Administration
     </h3>
     <p style="margin: 0 0 1rem; color: rgba(248, 248, 248, 0.75); font-size: 0.92rem; line-height: 1.6;">
-        How Sundawa transformed paper-based filing and approval hierarchies into an agile modular web system with role-based access control and zero operational disruption.
+        How Sundawa transformed paper-based filing and approval hierarchies into an agile modular web system with role-based access control while minimizing operational disruption.
     </p>
     <a href="/en/portfolio/e-office" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Explore the E-Office Case Study &rarr;
@@ -673,7 +673,7 @@ Custom business application engineering is justified whenever operational execut
 <ul>
     <li>Your operations incorporate unique business rules, multi-tiered compliance requirements, or pricing algorithms unsupported by standard SaaS tools.</li>
     <li>You require unified operational dashboards integrating disparate field data feeds, IoT telemetry, or specialized hardware peripherals.</li>
-    <li>Your organization values full intellectual property (IP) ownership of core software assets to maximize enterprise valuation and technological independence.</li>
+    <li>Your organization requires clear intellectual property (IP) ownership of bespoke software modules under an MSA to maximize technological independence.</li>
 </ul>
 
 <div style="background: rgba(219, 201, 119, 0.06); border: 1px solid rgba(219, 201, 119, 0.25); border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0;">
@@ -701,7 +701,7 @@ A concrete example of tailored platforms is evident in healthcare, where generic
         Oetomo Hospital Website: Hospital Information &amp; Digital Presence
     </h3>
     <p style="margin: 0 0 1rem; color: rgba(248, 248, 248, 0.75); font-size: 0.92rem; line-height: 1.6;">
-        Sundawa developed a high-performance responsive institutional website with an independent CMS, dynamic specialist doctor directories, and centralized medical navigation.
+        Sundawa developed a responsive institutional website with an independent CMS, dynamic specialist doctor directories, and centralized medical navigation.
     </p>
     <a href="/en/portfolio/oetomo-hospital-website" style="display: inline-flex; align-items: center; gap: 0.4rem; color: #DBC977; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
         Read the Oetomo Hospital Case Study &rarr;

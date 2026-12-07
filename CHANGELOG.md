@@ -4,6 +4,24 @@ All notable engineering, quality, security, localization, SEO/GEO, and conversio
 
 ---
 
+## [1.2.0] — 2026-12-07 (Remaining Backlog v1.2, OWASP ASVS 5.0.0 Governance, About Separation & PDF/CTA Standardization)
+
+### Credibility, Non-Disclosure, About Us & MSA Alignment (`P0`)
+- Moved internal verification status messages, bracketed simulation tags (`[Simulation]` / `[Ilustrasi Skenario]`), and unverified client/defense disclosures off public pages (`messages/id.json`, `messages/en.json`) while centralizing `EVD-001..013` in `lib/evidenceRegistry.ts`, `docs/content/CONTENT_EVIDENCE_REGISTRY.md`, and `docs/growth/templates/claim-register.csv`.
+- Separated delivered client projects (`criticalSectors`, `5` sector cards) from architecture demonstrations & operational platforms (`architectureShowcases`, `4` cards) on `src/features/about/components/AboutPage.tsx` and both translation dictionaries.
+- Aligned all IP, source-code handover, and Git repository visibility copy (`messages/*.json`, `src/features/blog/pinnedPosts.ts`, `scripts/generate-company-profile.js`, `public/company-profile.pdf`) to bespoke Master Services Agreement (`MSA` / `SOW`) boundaries, removing leaked `"Kemhan RI"`, `"HS256"`, `"Zero Downtime"`, and `"100% Hak Cipta"` copy from the downloadable Company Profile PDF.
+
+### Bilingual Glossary, Content Hygiene, CTAs & Accessibility (`P1`)
+- Authored a 5-table **Official Bilingual Terminology & CTA Glossary** in `docs/content/LOCALIZATION_GUIDELINES.md` and aligned `docs/marketing/CONVERSION_STRATEGY.md`.
+- Condensed homepage product summaries, deduplicated modernization/integration copy, simplified Role Routing headings (`"Navigasi Berdasarkan Peran"` / `"Navigate by Role"`), fixed Indonesian EYD V microcopy (`Portofolio`, `Studi Kasus`, `Lihat Detail`, `Gulir`, `Bebas galat`, `Kirim Permintaan Konsultasi`), tightened blog/project descriptions (`pinnedPosts.ts`, `clients.items`), and unified `"Jadwalkan Konsultasi"` / `"Schedule Consultation"` + `"Ajukan Demo Produk"` / `"Request Product Demo"` CTAs.
+- Added the hero Demo Request CTA (`"Ajukan Demo Produk"` / `"Request Product Demo"`, auto-selecting `Demo Produk Sundawa` on `/contact`) to `src/features/products/components/ProductDetail.tsx` (`products/types.ts`), and added semantic `<label htmlFor>` / `id` / `name` / `role="group"` associations in `src/features/outsource/components/TalentSelector.tsx`.
+
+### Engineering Governance & Quality Verification (`P1` / `P2`)
+- Migrated security baselines, registries, and checklists to **OWASP ASVS 5.0.0** (`V1–V17`, cumulative `L1`/`L2`/`L3`, canonical `v5.0.0-<ch>.<sec>.<req>` IDs) and contractual `MSA`/`SOW`/`NDA` Git repository access rules across `standards/registry.json`, `skills/security-auditor/`, `skills/cicd-security-auditor/`, `skills/index.json` (`1.2.0`), `.agents/` mirrors, `governance/PROJECT-INTAKE.md`, `governance/SKILLS-PACK-CHANGELOG.md`, and `governance/FEATURE-STANDARDS-AUDIT-REPORT.md`.
+- Upgraded `next` and `eslint-config-next` to **`16.5.0`** (`npm audit --omit=dev`: `0` vulnerabilities across `233` production packages) and resolved the new `@next/next/no-location-assign-relative-destination` ESLint warning in `app/admin/layout.tsx`.
+- Fixed initial SSR render-blocking transition (`<AnimatePresence mode="wait" initial={false}>` in `src/shared/ui/Pagetransition.tsx`), lowering `/id` lab `LCP` from `2740 ms` to **`918 ms`**, aligned `Footer.tsx` column titles to `<h2>` and enhanced contrast in `Outsource.tsx`/`TalentSelector.tsx`/`EstimateCart.tsx` (lifting `/id/outsource` Lighthouse Accessibility to **`100/100`** across empty & active states), and resolved `/admin` unauthenticated `401`/RSC prefetch console errors (`app/api/admin/auth/route.ts`, `app/admin/layout.tsx`, `app/admin/page.tsx`).
+- Updated `src/features/growth/growthGates.test.tsx` (`10` tests) and verified `npm run check` (`eslint`: `0` errors / `0` warnings; `tsc`: `0` errors; Vitest: `22` files / `77` tests passed), `npm run build` (`115/115` static routes on Next.js `16.5.0`), Chrome DevTools inspection against `http://localhost:3100` (`/id` and `/id/outsource` Lighthouse `100/100/100/100`, `/admin` `0` errors), `/sitemap.xml` (`140` URLs), `/company-profile.pdf` (`200`), and pre-consent `0` GA4/GTM network calls. External owner clearances (`EVD-001..013`) and live production runtime checks remain flagged `Blocked` / `NOT_RUN`.
+
 ## [1.1.1] — 2026-12-05 (Remaining Backlog v1.1, Stack-Agnostic Trust Center, PWA Cache Hardening & Chrome Accessibility 100)
 
 ### Accuracy, Credibility & MSA Alignment (`P0`)

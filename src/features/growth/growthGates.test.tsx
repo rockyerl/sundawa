@@ -287,4 +287,90 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
             expect(nextConfigSource).toContain(headerName)
         }
     })
+
+    it('enforces v1.2 OWASP ASVS 5.0.0 baseline, clean public disclosures, About separation, CTA standards, and PDF hygiene', () => {
+        const enJson = JSON.stringify(enMessages)
+        const idJson = JSON.stringify(idMessages)
+
+        // OWASP ASVS 5.0.0 migrated across Trust Center, standards registry, and security checklist
+        expect(enJson).toContain('OWASP ASVS 5.0.0')
+        expect(idJson).toContain('OWASP ASVS 5.0.0')
+        expect(enJson).not.toContain('ASVS v4.0')
+        expect(idJson).not.toContain('ASVS v4.0')
+
+        const registry = JSON.parse(
+            fs.readFileSync(path.resolve(process.cwd(), 'standards/registry.json'), 'utf8'),
+        )
+        const agentsRegistry = JSON.parse(
+            fs.readFileSync(path.resolve(process.cwd(), '.agents/standards/registry.json'), 'utf8'),
+        )
+        expect(registry.standards['OWASP-ASVS'].version).toBe('5.0.0')
+        expect(agentsRegistry.standards['OWASP-ASVS'].version).toBe('5.0.0')
+
+        const securityChecklist = fs.readFileSync(
+            path.resolve(process.cwd(), 'skills/security-auditor/references/checklist.md'),
+            'utf8',
+        )
+        expect(securityChecklist).toContain('ASVS 5.0.0')
+        expect(securityChecklist).toContain('v5.0.0-')
+        expect(securityChecklist).toContain('MSA')
+
+        // Public pages must not leak internal verification notes or raw bracket tags
+        for (const leakedMarker of [
+            'Verifikasi Pemilik Tertunda',
+            'Owner Verification Pending',
+            'sedang diverifikasi',
+            '[Ilustrasi Skenario]',
+            '[Illustrative Scenario]',
+            '[Workflow Simulation]',
+            '[Simulasi Alur Kerja]',
+            '[Simulation]',
+            '[Simulasi]',
+        ]) {
+            expect(idJson).not.toContain(leakedMarker)
+            expect(enJson).not.toContain(leakedMarker)
+        }
+
+        // About Us strictly separates delivered client projects from architecture/platform showcases
+        expect(idMessages.aboutPage.criticalSectors.items).toHaveLength(5)
+        expect(enMessages.aboutPage.criticalSectors.items).toHaveLength(5)
+        expect(idMessages.aboutPage.architectureShowcases.items).toHaveLength(4)
+        expect(enMessages.aboutPage.architectureShowcases.items).toHaveLength(4)
+        const clientSectorsText = JSON.stringify(idMessages.aboutPage.criticalSectors.items)
+        expect(clientSectorsText).not.toContain('SI-GEOMEDIK')
+        expect(clientSectorsText).not.toContain('LAKUPANDAI')
+        expect(clientSectorsText).not.toContain('Nawasanga')
+
+        // Standardized CTAs & Indonesian EYD V spelling
+        expect(idMessages.hero.ctaServices).toBe('Jadwalkan Konsultasi')
+        expect(enMessages.hero.ctaServices).toBe('Schedule Consultation')
+        expect(idMessages.outsource.contactButton).toBe('Jadwalkan Konsultasi')
+        expect(enMessages.outsource.contactButton).toBe('Schedule Consultation')
+        expect(idMessages.products.caseStudySection.ctaButton).toBe('Ajukan Demo Produk')
+        expect(enMessages.products.caseStudySection.ctaButton).toBe('Request Product Demo')
+        expect(idMessages.contactPage.submitDirect).toBe('Kirim Permintaan Konsultasi')
+        expect(enMessages.contactPage.submitDirect).toBe('Submit Consultation Request')
+        expect(idMessages.nav.items.portfolioTitle).toContain('Portofolio')
+        expect(idMessages.featuredProjects.ctaPortfolio).toContain('Portofolio')
+
+        // Company Profile PDF hygiene & MSA / OWASP ASVS 5.0.0 consistency
+        const pdfBytes = fs.readFileSync(
+            path.resolve(process.cwd(), 'public/company-profile.pdf'),
+            'latin1',
+        )
+        expect(pdfBytes.length).toBeGreaterThan(5000)
+        expect(pdfBytes).toContain('MSA')
+        expect(pdfBytes).toContain('OWASP ASVS 5.0.0')
+        for (const forbiddenPdfTerm of [
+            'Kemhan RI',
+            'Kementerian Pertahanan RI',
+            'HS256',
+            'Zero Downtime',
+            '100% Hak Cipta',
+            'Source Code Penuh',
+            'Client-Centric Comfort',
+        ]) {
+            expect(pdfBytes).not.toContain(forbiddenPdfTerm)
+        }
+    })
 })

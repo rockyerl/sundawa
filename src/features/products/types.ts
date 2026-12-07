@@ -88,6 +88,7 @@ export interface ProductUiTranslations {
         eyebrow: string
         title: string
         subtitle: string
+        ctaButton?: string
         labels: {
             subject: string
             challenge: string

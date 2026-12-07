@@ -10,7 +10,7 @@
 
 ---
 
-## Domain Summary (21 Backlog Domains · 221 Tracked Items)
+## Domain Summary (22 Backlog Domains · 244 Tracked Items)
 
 ### 1. Content & Anti-Slop (`CNT-01` – `CNT-12`)
 
@@ -160,7 +160,7 @@
 | `UX-05` | Show live calculator input ranges (`efficiencyGainPct` slider `20%–70%`) and explicit print-PDF formula breakdown | `Verified` | `src/features/calculator/CalculatorPage.tsx`, `domain.ts` |
 | `UX-06` | Display clear currency conversion disclaimer on multi-currency Calculator outputs | `Verified` | `src/features/calculator/` (`id/en` copy + UI) |
 | `UX-07` | Add answer-tailored priority actions (`weakQuestionIds`) and zero-gate methodology note on Readiness Assessment | `Verified` | `src/features/assessment/domain.ts`, `AssessmentPage.tsx`, `domain.test.ts` |
-| `UX-08` | Maintain readable typography contrast (`#DBC977` / `#F8F8F8` on `#0A192F` / `#020C1B`) | `Verified` | `#62AEEA` sky token & card opacity tokens updated; scrolled `/id#final-cta` Lighthouse Accessibility `100` (`53` passed, `0` contrast failures) |
+| `UX-08` | Maintain readable typography contrast (`#DBC977` / `#F8F8F8` on `#0A192F` / `#020C1B`) | `Verified` | `/id` Lighthouse A11y `100` (`53/53`); `/id/outsource` Lighthouse A11y `100` (`55/55` empty, `35/35` active cart) after `Outsource`, `TalentSelector`, `EstimateCart`, and Footer `<h2>` fixes |
 | `UX-09` | Ensure touch targets meet minimum `24×24` AA and `44×44` primary CTA sizes | `In Progress` | Styled via utility classes; DOM bounding-box verification pending in browser |
 | `UX-10` | Support accessible error, loading, and 404 boundaries cleanly | `Verified` | `app/[locale]/{error,loading,not-found}.tsx`, `app/offline/page.tsx` |
 | `UX-11` | Preserve working PWA manifest, service worker registration, and install prompt | `Verified` | `public/manifest.json`, `public/sw.js`, `PWARegister.tsx` |
@@ -257,7 +257,7 @@
 | `PER-05` | Lazy-load non-critical Clutch script safely via client `useEffect` without blocking initial SSR | `Verified` | `ContactSection.tsx` |
 | `PER-06` | Use explicit `unoptimized` prop intentionally on SVG brand icons (`TechIcon.tsx`) with CSP sandbox | `Verified` | `TechIcon.tsx`, `next.config.ts` |
 | `PER-07` | Audit `next-mdx-remote` unused dependency removal candidate in `package.json` | `Open` | Low-priority cleanup pending dependency lockfile approval |
-| `PER-08` | Run Lighthouse CI / Core Web Vitals (`LCP`, `INP`, `CLS`) on production preview URL | `In Progress` | Local Chromium trace verified (`TTFB 12–18ms`, `LCP 706–776ms`, `CLS 0.00`, Lighthouse `100/100/100`); external `sundawa.net` origin check pending deployment |
+| `PER-08` | Run Lighthouse CI / Core Web Vitals (`LCP`, `INP`, `CLS`) on production preview URL | `In Progress` | Local Chromium verified (`TTFB 21ms`, `LCP 918ms` after `PageTransition initial={false}`, `CLS 0.00`, Lighthouse `100/100/100`); external `sundawa.net` origin PSI pending deploy |
 | `PER-09` | Optimize image dimensions & WebP/AVIF formats across portfolio & editorial media | `In Progress` | Upload API enforces raster types; media sizes depend on CMS uploads |
 | `PER-10` | Verify TypeScript compiler (`tsc --noEmit`) with zero errors | `Verified` | Verified in `docs/quality/TEST_REPORT.md` |
 | `PER-11` | Maintain ESLint 9 cleanly with zero errors/warnings | `Verified` | Verified in `docs/quality/TEST_REPORT.md` |
@@ -268,7 +268,7 @@
 |---|---|---|---|
 | `SEC-01` | Configure full HTTP security header suite (`CSP`, `HSTS`, `Referrer-Policy`, `Permissions-Policy`, `X-Frame-Options`, `X-Content-Type-Options`) | `Verified` | `next.config.ts`, `growthGates.test.tsx` |
 | `SEC-02` | Protect `/admin` & admin APIs via HMAC-signed HTTP-only session cookie (`lib/adminAuth.ts`) | `Verified` | `lib/adminAuth.ts`, `lib/adminAuth.test.ts` |
-| `SEC-03` | Patch `next` `16.2.7` advisories (`GHSA-6gpp-xcg3-4w24`, `GHSA-m99w-x7hq-7vfj`, etc.) to `>= 16.2.11` | `Blocked` | Critical/High advisories reported by `npm audit --omit=dev`; awaits approved dependency bump |
+| `SEC-03` | Patch `next` `16.2.7` advisories (`GHSA-6gpp-xcg3-4w24`, `GHSA-m99w-x7hq-7vfj`, etc.) to `>= 16.5.0` | `Verified` | Upgraded `next` & `eslint-config-next` to `16.5.0`; `npm audit --omit=dev --json` returns `0 vulnerabilities` (`PROD_AUDIT_EXIT=0`); `vitest` dev-only audit remains separate |
 | `SEC-04` | Enforce input validation on `/api/blog/posts` (`POST`/`PUT`) and block `image/svg+xml` in `/api/blog/upload` | `Verified` | `app/api/blog/posts/route.ts`, `app/api/blog/upload/route.ts`, route tests |
 | `SEC-05` | Maintain rate limiting and honeypot/validation guards on public `/api/inquiries` | `Verified` | `app/api/inquiries/route.ts`, `app/api/inquiries/route.test.ts` |
 | `SEC-06` | Validate required env vars fail-fast (`lib/env.ts`) without committing `.env.local` secrets | `Verified` | `lib/env.ts`, `.gitignore` |
@@ -335,5 +335,33 @@
 | `REM-19` | P2 | Test responsive layout and visual consistency | `Verified` | Verified desktop `1440×900` & mobile `390×844` in Chrome; inline SVGs (`techCatalog.ts`) eliminated external `cdn.simpleicons.org` load failures |
 | `REM-20` | P2 | Test Core Web Vitals and accessibility | `Verified` | Scrolled `/id#final-cta` Lighthouse: A11y `100`, BP `100`, SEO `100`, Agentic `100` (`53` passed, `0` failed); `TTFB 12–18ms`, `LCP 706–776ms`, `CLS 0.00`; manual NVDA/VoiceOver AT & live origin PSI remain `Open` |
 | `REM-21` | P2 | Validate analytics, conversion tracking, and lead capture | `In Progress` | Unit tests + Chrome pre-consent `0`-tracker guard verified; live GA4 DebugView & live Supabase DB migration (`ANA-02`, `ANA-06`, `CRO-08`) pending production env |
-| `REM-22` | P2 | Run security review and regression testing | `Blocked` | Code hardening (`CSP`, clean `Permissions-Policy`, upload/post route guards) + `76/76` tests verified; live `npm audit --omit=dev` flags `next@16.2.7` (`25` advisories) requiring patched upgrade (`SEC-03`) |
+| `REM-22` | P2 | Run security review and regression testing | `Verified` | Upgraded `next` & `eslint-config-next` to `16.5.0` (`npm audit --omit=dev`: `0` CVEs, `PROD_AUDIT_EXIT=0`), `/admin` fixed, `77/77` tests & `115/115` build verified; external `OWASP ZAP`/`RLS` tracked in `SEC-08`/`SEC-09` |
 | `REM-23` | P2 | Verify CI/CD quality gates | `In Progress` | `.github/workflows/ci.yml` (`lint && typecheck && test` + `build`) passes locally (`exit 0`); remote GitHub Actions execution triggers on push |
+
+### 22. Remaining Backlog v1.2 Remediation (`V12-01` – `V12-23`)
+
+| ID | Priority | Backlog v1.2 Item (`7 Desember 2026`) | Status | Evidence / Blocker Notes |
+|---|---|---|---|---|
+| `V12-01` | P0 | Move internal verification notes off public pages into internal registries | `Verified` | Removed public verification status tags across `messages/*.json`; tracked in `lib/evidenceRegistry.ts` & `CONTENT_EVIDENCE_REGISTRY.md` |
+| `V12-02` | P0 | Finalize `SI-GEOMEDIK` publication clearance and public status framing | `Blocked` | Unverified defense attribution & bracket/pending notes removed across web + PDF; external signed clearance remains `REQUIRES_OWNER_EVIDENCE` (`EVD-011`) |
+| `V12-03` | P0 | Separate delivered client projects from architecture showcases on About Us | `Verified` | `AboutPage.tsx` splits `5` delivered client sector cards (`criticalSectors`) from `4` showcase platforms (`architectureShowcases`); verified live |
+| `V12-04` | P0 | Align IP/source-code ownership claims with bespoke MSA terms across web & PDF | `Verified` | Updated `messages/*.json`, `pinnedPosts.ts`, `scripts/generate-company-profile.js`, and `public/company-profile.pdf` (`growthGates.test.tsx`) |
+| `V12-05` | P0 | Verify integration, security, statistical, and product capability claims | `Blocked` | Blanket TLS/downtime/`100%`/`Zero` hyperbole removed; numeric evidence (`EVD-001..013`) synced in `claim-register.csv` pending owner proof |
+| `V12-06` | P1 | Complete standardized bilingual EN/ID terminology & CTA glossary | `Verified` | Added 5-table glossary to `docs/content/LOCALIZATION_GUIDELINES.md` & aligned `CONVERSION_STRATEGY.md` |
+| `V12-07` | P1 | Condense homepage product descriptions | `Verified` | Tightened `products.homeSub` and 7 `products.items.*.summary` entries symmetrically across `id.json` & `en.json` |
+| `V12-08` | P1 | Eliminate narrative repetition around modernization & integration | `Verified` | Deduplicated `problem`/`about`/`objections`/`values` & client/blog prose across `messages/*.json` and `pinnedPosts.ts` |
+| `V12-09` | P1 | Simplify role-based navigation headings and microcopy (`RoleRoutingSection`) | `Verified` | Updated `"Navigasi Berdasarkan Peran"` / `"Navigate by Role"` cleanly across homepage and glossary |
+| `V12-10` | P1 | Fix all Indonesian UI microcopy (EYD V consistency) | `Verified` | Standardized `"Portofolio"`, `"Studi Kasus"`, `"Lihat Detail"`, `"Gulir"`, `"Enterprise & Institusi"`, `"Bebas galat"` (`growthGates.test.tsx`) |
+| `V12-11` | P1 | Standardize CTA labels for consultation and product demos | `Verified` | Unified `"Jadwalkan Konsultasi"` / `"Schedule Consultation"`, `"Kirim Permintaan Konsultasi"` / `"Submit Consultation Request"`, & added hero Demo CTA on `ProductDetail.tsx` |
+| `V12-12` | P1 | Review tightened project descriptions for technical clarity & accuracy | `Verified` | Inspected `featuredProjects`, `clients.items` (`AHU Rebuild`), and `pinnedPosts.ts` cleanly |
+| `V12-13` | P1 | Migrate security baseline to OWASP ASVS `5.0.0` | `Verified` | Migrated `trustCenter`, `demandTools`, `standards/registry.json`, `.agents/standards/registry.json`, `company-profile.pdf` to `OWASP ASVS 5.0.0` (`V1–V17`) |
+| `V12-14` | P1 | Update security checklists & Engineering Skills Pack (`1.2.0`) | `Verified` | Updated `security-auditor` & `cicd-security-auditor` checklists (`v1.2.0`), `skills/index.json` (`+ .agents/`), `SKILLS-PACK-CHANGELOG.md` |
+| `V12-15` | P1 | Align Git repository visibility & collaborator access with project contracts (`MSA`/`SOW`) | `Verified` | Scoped repository access copy (`messages/*.json`), `PROJECT-INTAKE.md` (`repository_access_contract`), & CI/security checklists to `MSA`/`SOW`/`NDA` |
+| `V12-16` | P1 | Verify quality gate evidence and reconcile due diligence documents | `Verified` | Reconciled `FEATURE-STANDARDS-AUDIT-REPORT.md`, `RELEASE_CHECKLIST.md`, `WEBSITE_QUALITY_GATE.md`, and `QUALITY_PROGRAM_CHECKLIST.md` |
+| `V12-17` | P2 | Validate EN/ID deployment consistency and SW/cache handling | `In Progress` | EN/ID parity + `sundawa-pwa-v3` verified on `localhost:3100`; live `sundawa.net` CDN purge/recrawl pending deploy |
+| `V12-18` | P2 | Audit canonical, `hreflang`, sitemap, robots, and SEO metadata | `Verified` | Verified `/robots.txt` (`200`), `/sitemap.xml` (`140` URLs), canonical/`hreflang` & JSON-LD live on `localhost:3100`; post-deploy Search Console open (`SEO-11`) |
+| `V12-19` | P2 | Test navigation, CTAs, forms, and interactive calculators | `Verified` | Verified `/id/outsource` (`0` label/ID warnings), `/calculator`, `/assessment`, `/contact`, `/products/si-geomedik` demo CTA flow, `/en/services/visual-design` live in Chrome |
+| `V12-20` | P2 | Test responsive layout and visual consistency (`1440×900` & `390×844`) | `In Progress` | Desktop overflow & mobile `390×844` drawer open/`X` close + layout screenshots verified; secondary mobile DOM integer check timed out on `evaluate_script` prompt |
+| `V12-21` | P2 | Test Core Web Vitals and WCAG 2.2 AA compliance | `In Progress` | `/id` (`TTFB 21ms`, `LCP 918ms`, `CLS 0.00`, Lighthouse `100/100/100/100`) & `/id/outsource` (`100/100/100/100`, `55/55` & `35/35`) verified after fixes; `NVDA`/`VoiceOver` & live origin PSI remain `Open` |
+| `V12-22` | P2 | Validate analytics pre-consent gate and conversion tracking | `In Progress` | Verified `0` pre-consent GA4/GTM network calls on `/id` & `/en` + `analytics.test.ts`; live production GA4 DebugView & Supabase attribution `NOT_RUN` |
+| `V12-23` | P2 | Execute security review and final regression testing | `Verified` | Upgraded `next` & `eslint-config-next` to `16.5.0` (`npm audit --omit=dev`: `0` CVEs), `eslint` (`0` warnings), `tsc`, `77/77` Vitest, `115/115` routes, & `/admin` (`0` errors) verified; external `SEC-08`/`EVD` tracked separately |

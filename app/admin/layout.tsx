@@ -2,9 +2,11 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import ToastContainer from './components/Toast'
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
+    const router = useRouter()
     const [authenticated, setAuthenticated] = useState(false)
     const [password, setPassword] = useState('')
     const [loading, setLoading] = useState(true)
@@ -50,7 +52,9 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     const handleLogout = async () => {
         await fetch('/api/admin/auth', { method: 'DELETE' })
         setAuthenticated(false)
-        window.location.href = '/admin'
+        setPassword('')
+        router.replace('/admin')
+        router.refresh()
     }
 
     const content = loading ? (
@@ -60,8 +64,9 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     ) : !authenticated ? (
         <div className="min-h-screen flex flex-col items-center justify-center gap-6" style={{ background: '#0E1E30' }}>
             <Link
-                href="/"
-                className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.2em] uppercase text-[#DBC977]/70 hover:text-[#DBC977] transition-colors"
+                href="/id"
+                prefetch={false}
+                className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.2em] uppercase text-[#DBC977]/80 hover:text-[#DBC977] transition-colors"
             >
                 ← Back to Home
             </Link>
@@ -73,7 +78,22 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                 <h1 className="text-xl font-bold text-[#F8F8F8]">Admin Login</h1>
                 {error && <p className="text-sm text-red-400">{error}</p>}
                 <input
+                    type="text"
+                    name="username"
+                    autoComplete="username"
+                    defaultValue="admin"
+                    readOnly
+                    tabIndex={-1}
+                    aria-hidden="true"
+                    className="sr-only"
+                />
+                <input
+                    id="admin-password"
+                    name="password"
                     type="password"
+                    aria-label="Password"
+                    autoComplete="current-password"
+                    required
                     value={password}
                     onChange={e => setPassword(e.target.value)}
                     placeholder="Password"

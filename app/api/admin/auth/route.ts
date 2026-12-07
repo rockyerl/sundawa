@@ -33,9 +33,15 @@ export async function POST(request: NextRequest) {
 
 export async function GET(request: NextRequest) {
     if (isAdminRequest(request)) {
-        return NextResponse.json({ authenticated: true })
+        return NextResponse.json(
+            { authenticated: true },
+            { headers: { 'Cache-Control': 'no-store' } },
+        )
     }
-    return NextResponse.json({ authenticated: false }, { status: 401 })
+    return NextResponse.json(
+        { authenticated: false },
+        { status: 200, headers: { 'Cache-Control': 'no-store' } },
+    )
 }
 
 export async function DELETE() {

@@ -127,8 +127,9 @@ export default function AdminDashboard() {
             <div className="flex items-center justify-between mb-8">
                 <h1 className="text-2xl font-bold text-[#F8F8F8]">Admin Dashboard</h1>
                 <Link
-                    href="/"
-                    className="text-sm text-[#F8F8F8]/50 hover:text-[#F8F8F8] transition-colors"
+                    href="/id"
+                    prefetch={false}
+                    className="text-sm text-[#F8F8F8]/70 hover:text-[#F8F8F8] transition-colors"
                 >
                     ← Back to Home
                 </Link>

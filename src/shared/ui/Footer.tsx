@@ -88,9 +88,9 @@ export default async function Footer() {
 
                     {/* Company Column */}
                     <div className="lg:col-span-2">
-                        <h3 className="mb-4 text-[0.65rem] font-black tracking-[0.2em] text-gold uppercase">
+                        <h2 className="mb-4 text-[0.65rem] font-black tracking-[0.2em] text-gold uppercase">
                             {t('columns.company')}
-                        </h3>
+                        </h2>
                         <ul className="flex flex-col gap-2.5 text-xs">
                             <li>
                                 <Link href="/about" className="text-cream/80 no-underline transition-colors hover:text-gold">
@@ -137,9 +137,9 @@ export default async function Footer() {
 
                     {/* Resources & Tools Column */}
                     <div className="lg:col-span-2">
-                        <h3 className="mb-4 text-[0.65rem] font-black tracking-[0.2em] text-gold uppercase">
+                        <h2 className="mb-4 text-[0.65rem] font-black tracking-[0.2em] text-gold uppercase">
                             {t('columns.solutions')}
-                        </h3>
+                        </h2>
                         <ul className="flex flex-col gap-2.5 text-xs">
                             <li>
                                 <Link href="/assessment" className="text-cream/80 no-underline transition-colors hover:text-gold">
@@ -171,9 +171,9 @@ export default async function Footer() {
 
                     {/* Enterprise Products Column */}
                     <div className="lg:col-span-2">
-                        <h3 className="mb-4 text-[0.65rem] font-black tracking-[0.2em] text-gold uppercase">
+                        <h2 className="mb-4 text-[0.65rem] font-black tracking-[0.2em] text-gold uppercase">
                             {t('columns.products')}
-                        </h3>
+                        </h2>
                         <ul className="flex flex-col gap-2.5 text-xs">
                             <li>
                                 <Link href="/products" className="font-semibold text-cream/95 no-underline transition-colors hover:text-gold">
@@ -195,9 +195,9 @@ export default async function Footer() {
 
                     {/* Legal & Trust Column */}
                     <div className="lg:col-span-2">
-                        <h3 className="mb-4 text-[0.65rem] font-black tracking-[0.2em] text-gold uppercase">
+                        <h2 className="mb-4 text-[0.65rem] font-black tracking-[0.2em] text-gold uppercase">
                             {t('columns.legal')}
-                        </h3>
+                        </h2>
                         <ul className="flex flex-col gap-2.5 text-xs">
                             <li>
                                 <Link href="/trust-center" className="font-semibold text-gold/95 no-underline transition-colors hover:text-gold">

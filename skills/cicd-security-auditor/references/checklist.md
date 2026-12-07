@@ -1,6 +1,6 @@
 # cicd-security-auditor: inspection checklist & evidence guide
 
-> Versi 1.0.0. Ini merupakan checklist internal operasional, **bukan kutipan klausul ISO**. Selalu konfirmasi edisi di `../../../standards/registry.json`.
+> Versi 1.2.0 (`2026-12-07` — Contractual Repo Access & Supply Chain Baseline). Ini merupakan checklist internal operasional, **bukan kutipan klausul ISO**. Selalu konfirmasi edisi di `../../../standards/registry.json`.
 
 ## Test protocol
 
@@ -25,6 +25,7 @@
 | 08 | Release approvals dan separation of duties sesuai risk profile. | Review source atau test pada environment berizin; simpan artifact URI, commit/build, hasil dan penilai. | Jika tidak terbukti: `not-tested` / `suspected`; jika gagal: finding dengan severity berbasis dampak. |
 | 09 | Rollback & incident runbook diuji pada staging. | Review source atau test pada environment berizin; simpan artifact URI, commit/build, hasil dan penilai. | Jika tidak terbukti: `not-tested` / `suspected`; jika gagal: finding dengan severity berbasis dampak. |
 | 10 | Pipeline errors atau skipped checks tidak diperlakukan pass. | Review source atau test pada environment berizin; simpan artifact URI, commit/build, hasil dan penilai. | Jika tidak terbukti: `not-tested` / `suspected`; jika gagal: finding dengan severity berbasis dampak. |
+| 11 | Hak akses kolaborator & visibilitas repositori Git pihak klien sesuai kontrak `MSA`/`SOW`/`NDA`, least-privilege RBAC, dan dicabut saat engagement berakhir. | Verifikasi pengaturan repo, team permissions, SSH/deploy token expiry, serta rekaman serah terima/offboarding sesuai kontrak proyek. | Jika melebihi cakupan kontrak atau belum dioffboard: finding akses repositori & wajib koreksi sebelum closeout. |
 
 ## Completion criteria
 

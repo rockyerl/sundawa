@@ -1,48 +1,36 @@
 # SUNDAWA Website Audit Report
 
 - **Target Repository:** `d:\work\sundawa-web` (`sundawa.net`)
-- **Audit Baseline Date:** `2026-12-05`
-- **Framework Stack (Observed in `package.json`):** Next.js `16.2.7` (App Router), React `19.2.4`, TypeScript `^5`, Tailwind CSS `^4`, `next-intl` `^4.13.0`, `@supabase/supabase-js` `^2.118.0`, Vitest `^2.1.9`
-- **Governing Standards:** `AGENTS.md`, `docs/standard.md`, `docs/standards/SDG-01..12.md`, `config/quality-gates.json`
+- **Audit Baseline Date:** `2026-12-07` (`v1.2.0` Remaining Backlog v1.2 Reconciliation)
+- **Framework Stack (Observed in `package.json`):** Next.js `16.5.0` (App Router), React `19.2.4`, TypeScript `^5`, Tailwind CSS `^4`, `next-intl` `^4.14.9` (`^4.13.0`), `@supabase/supabase-js` `^2.118.0`, Vitest `^2.1.9`
+- **Governing Standards:** `AGENTS.md`, `docs/standard.md`, `docs/standards/SDG-01..12.md`, `standards/registry.json` (`OWASP-ASVS` `5.0.0`), `config/quality-gates.json`
 - **Status Separation Rule:** **Observed / Fixed in Code** | **Inferred** | **Blocked / External Evidence Required**
 
 ---
 
 ## 1. Executive Summary & Release Determination
 
-**Current Release Recommendation:** **`BLOCKED` for Production Release (Dependency CVEs & External Owner Evidence Pending)** — **`PASS` (Conditional) for Staging Preview** (`lint`, `tsc --noEmit`, `76/76` Vitest tests, `115/115` static routes built, and local Chrome Lighthouse `100/100/100/100` verified).
+**Current Release Recommendation:** **`BLOCKED` for Production Release (External Owner Evidence & Legal/Live Gates Pending)** — **`PASS` (Conditional) for Staging Preview** (`lint` `0` warnings, `tsc --noEmit`, `77/77` Vitest tests, `115/115` static routes built on `Next.js 16.5.0`, `npm audit --omit=dev` `0` CVEs, and local Chrome `/id` & `/id/outsource` Lighthouse **`100/100/100/100`** verified).
 
 Across the codebase, `sundawa-web` exhibits strong architectural modularity (`src/features/*`, `src/shared/ui/*`), full localized route parity (`/id/*` and `/en/*`), consent-gated analytics (`lib/analytics.ts`, `GoogleAnalytics.tsx`), SSR-rendered consultation & partner lead forms, and a single source of truth for corporate metrics and claim verification (`lib/companyStats.ts`, `lib/evidenceRegistry.ts`).
 
-However, production release remains **blocked** until external dependency security patching and owner/runtime evidence items are completed:
-1. **Security Blocker (`SEC-03`):** `npm audit --omit=dev --json` reports `3` vulnerable production packages (`1` critical, `2` high) centered on `next@16.2.7` (`25` direct advisories affecting `9.3.4-canary.0 - 16.4.4`, with `fixAvailable: next@16.5.0`; owner approval required before altering `package.json` / `package-lock.json`).
-2. **Evidence & External Verification Blockers (`EVD-001..004`, `EVD-008`, `EVD-011`, `EVD-012`, `ANA-02`, `UX-03`):** Owner sign-off on commercial track-record counts (`30+`, `15+`, `5+`, `10+`, `1,200+`), `SI-GEOMEDIK` publication clearance, live telemetry across the `7` ecosystem products, production CDN cache invalidation on `sundawa.net`, live GA4 DebugView / Supabase migration, Search Console verification, and manual screen-reader (`NVDA`/`VoiceOver`) testing.
+However, production release remains **blocked** until external owner/legal/runtime evidence items are completed:
+1. **Evidence & External Verification Blockers (`EVD-001..004`, `EVD-008`, `EVD-011..013`, `PRT-08`, `TRS-07`, `ANA-02`, `UX-03`):** Owner sign-off on commercial track-record counts (`30+`, `15+`, `5+`, `10+`, `1,200+`, `17+`), `SI-GEOMEDIK` publication clearance, live telemetry across the `7` ecosystem products, legal counsel notice/DPA review, production CDN cache invalidation on `sundawa.net`, live GA4 DebugView / Supabase migration, Search Console verification, and manual screen-reader (`NVDA`/`VoiceOver`) testing.
+2. **Dev-Only Audit Observation (Non-Production):** Full `npm audit` (including `devDependencies`) reports `5` remaining vulnerabilities (`2` moderate, `1` high, `2` critical) isolated to `vitest@2.1.9` (`vite <= 6.4.3`, `tinypool`, `@vitest/mocker`), whereas production bundle dependencies (`npm audit --omit=dev`) report **`0` vulnerabilities**.
 
 ---
 
 ## 2. Critical Security & Integrity Findings (`npm audit` + Code Inspection)
 
-### 2.1 Production Dependency Advisories (`npm audit --omit=dev --json`) — **BLOCKED (`CRITICAL` / `HIGH`)**
+### 2.1 Production Dependency Advisories (`npm audit --omit=dev --json`) — **FIXED (`0` PROD VULNERABILITIES)**
 
-Observed directly via `npm audit --omit=dev --json` (`AUDIT_EXIT=1`) against installed `next@16.2.7`:
-- **Summary (`metadata.vulnerabilities`):** `3` total vulnerable packages (`1` critical, `2` high: `next`, `postcss`, `sharp`), remediable via `next@16.5.0` (`isSemVerMajor: false`).
-- **Next.js Advisory Breakdown (`25` direct advisories across `9.3.4-canary.0 - 16.4.4`):** `5` Critical, `6` High, `13` Moderate, `1` Low. Representative advisories include:
+Upgraded `next` and `eslint-config-next` from `16.2.7` to **`16.5.0`**, and ran non-breaking `npm audit fix` across transitive dev tooling (`cross-spawn`, `minimatch`).
+- **Production Result (`npm audit --omit=dev --json`):** **`0` total vulnerabilities** (`info: 0, low: 0, moderate: 0, high: 0, critical: 0`) across `233` production packages (`PROD_AUDIT_EXIT=0`), closing the critical/high `next@16.2.7`, `postcss`, and `sharp` advisories listed during initial audit.
+- **Dev-Only Residual (`npm audit`):** `5` advisories remain strictly inside local test runner `vitest@2.1.9` (`@vitest/mocker`, `tinypool`, `vite <= 6.4.3`), requiring breaking major bump (`vitest@5.1.2` + `vite >= 6.4` + `@types/node >= 22`) if audited without `--omit=dev`.
 
-| Advisory ID | Severity | CWE | Summary | Affected Range |
-|---|---|---|---|---|
-| `GHSA-p293-qw3h-jr36` | Critical | `CWE-22` | Next.js: Unauthenticated Remote Code Execution on windows-hosted servers | `>=16.0.0 <16.3.3` |
-| `GHSA-2xp9-vwfh-vxw4` | Critical | `CWE-1395` | Next.js: Unauthenticated Remote Code Execution in Image Optimization API (AVIF) | `>=16.0.0 <16.3.3` |
-| `GHSA-vcvr-r3jv-pc5j` | Critical | `CWE-1395` | Next.js: Remote Code Execution in `next/og` `ImageResponse` | `>=16.2.0 <16.3.6` |
-| `GHSA-2464-fhr4-w9xw` | Critical | `CWE-1395` | Next.js: Unauthenticated Remote Code Execution in Image Optimization API (SVG) | `>=16.0.0 <=16.4.0` |
-| `GHSA-673q-mjm6-r5xr` | Critical | `CWE-502` | Next.js: Unauthenticated Remote Code Execution in `use cache` typed arrays | `>=16.0.0 <=16.4.0` |
-| `GHSA-6gpp-xcg3-4w24` | High | `CWE-285` | Next.js: Middleware / Proxy bypass in App Router with Turbopack and single locale | `>=16.0.0 <16.2.11` |
-| `GHSA-m99w-x7hq-7vfj` | High | `CWE-834` | Next.js: Denial of Service in App Router using Server Actions | `>=16.0.0 <16.2.11` |
-| `GHSA-89xv-2m56-2m9x` | High | `CWE-918` | Next.js: Server-Side Request Forgery in Server Actions on custom servers | `>=16.0.0 <16.2.11` |
-| `GHSA-p9j2-gv94-2wf4` | High | `CWE-918` | Next.js: Server-Side Request Forgery in rewrites via destination hostname | `>=16.0.0 <16.2.11` |
-| `GHSA-cjq9-62q9-8jv4` | High | `CWE-918` | Next.js: Server-Side Request Forgery in Image Optimization | `>=16.0.0 <16.3.8` |
-| `GHSA-p3m5-59mp-jv5r` | High | `CWE-770` | Next.js: Denial of Service in App Router using Server Actions | `>=16.0.0 <=16.4.0` |
-
-- **Action Required:** Owner-approved upgrade of `next` and `eslint-config-next` to patched release (`next >= 16.5.0` per live advisory graph), followed by `npm audit --omit=dev`, `npm run check`, and `npm run build`. No silent `package.json` modifications were performed.
+| Previous Advisory ID (Fixed in `16.5.0`) | Severity | Summary | Resolution |
+|---|---|---|---|
+| `GHSA-p293-qw3h-jr36` .. `GHSA-673q-mjm6-r5xr` (`next@16.2.7`) | Critical / High | RCE, Proxy bypass, SSRF & Image API advisories (`< 16.5.0`) | Upgraded to `next@16.5.0` & `eslint-config-next@16.5.0` (`AUDIT_EXIT=0` prod) |
 
 ### 2.2 HTTP Security Headers & Routing Headers (`next.config.ts`, `src/i18n/routing.ts`) — **FIXED IN CODE (`VERIFIED`)**
 
@@ -75,7 +63,8 @@ Observed directly via `npm audit --omit=dev --json` (`AUDIT_EXIT=1`) against ins
 | **Trust Center Stack-Agnostic QA (`P1-10`)** | Hardcoded `Vitest`, `ESLint`, `TypeScript` in Trust Center methodology & `BUILD-INTEGRITY` controls (`messages/*.json`). | Rewrote `TC-03`, `ISO 25010`, `BUILD-INTEGRITY`, and `dueDiligence` cleanly as stack-agnostic engineering methodology (`0` tool names on `/id/trust-center` verified live). | **`Verified` (Code & Chrome)** |
 | **Competitor Disparagement & Anti-Slop (`ABT-01`, `CNT-07`, `BLG`)** | Contained `"convoluted agency bureaucracies"`, `"not just"`, `"bukan hanya"`, `"bukan sekadar"`, and `"gimmick"`. | Rewrote into factual B2B prose guarded automatically by `growthGates.test.tsx`. | **`Verified` (Code/Copy)** |
 | **Homepage Risk/FAQ Section (`HOM-06`, `P1-09`)** | `ObjectionsSection` had 3 brief conversational bullets. | Upgraded `objections` into 5-item procurement FAQ synced with `FAQPage` JSON-LD across both locales; fixed `ServiceDetail` and `BlogPostDetail` EN/ID parameter leaks. | **`Verified` (Code & Chrome)** |
-| **Corporate Track Record (`EVD-001..004`, `EVD-008`)** | Centralized in `lib/companyStats.ts` (`30+`, `15+`, `5+`, `10+`, `1,200+`) and `lib/evidenceRegistry.ts`. | Primary signed handover/roster/ledger exports remain outside the Git repository. | **`Blocked` (`REQUIRES_OWNER_EVIDENCE`)** |
+| **Corporate Track Record (`EVD-001..004`, `EVD-008`, `EVD-013`)** | Centralized in `lib/companyStats.ts` (`30+`, `15+`, `5+`, `10+`, `1,200+`) and `lib/evidenceRegistry.ts`. | Internal status tags removed from public copy (`v1.2`); primary signed handover/roster/ledger exports remain outside the Git repository. | **`Blocked` (`REQUIRES_OWNER_EVIDENCE`)** |
+| **Backlog v1.2 Credibility, Glossary, OWASP ASVS `5.0.0` & PDF Hygiene (`V12-01..23`)** | Public pages showed internal verification status phrases & bracket tags; About Us lacked dedicated separation of architecture showcases; Trust Center cited `OWASP ASVS v4.0`; `company-profile.pdf` leaked internal/MSA-mismatched terms; EN/ID glossary missing. | Removed internal notes & bracket tags; split `AboutPage` (`criticalSectors` vs `architectureShowcases`); upgraded Trust Center + `standards/registry.json` + Skills Pack to **OWASP ASVS 5.0.0** (`V1–V17`); scoped repo/code terms to `MSA`/`SOW`; regenerated clean `company-profile.pdf`; completed bilingual EN/ID glossary (`LOCALIZATION_GUIDELINES.md`); added demo CTA to `ProductDetail.tsx` and accessible labels to `TalentSelector.tsx`. | **`Verified` (Code & Chrome); `SEC-03` / External Clearances `Blocked`** |
 
 ---
 
@@ -87,15 +76,15 @@ Observed directly via `npm audit --omit=dev --json` (`AUDIT_EXIT=1`) against ins
   - SSR consultation & partner forms rendered in static HTML, backed by idempotency, IP rate limiting, UTM attribution, and PII-redacted logs (`app/api/inquiries/route.ts`).
   - Replaced external `cdn.simpleicons.org` requests in `src/features/home/techCatalog.ts` with inline local SVG paths (`0` failed network requests, `0` broken images in Chrome).
   - Fixed WCAG contrast tokens (`--color-sky: #62AEEA` in `app/globals.css`, `ServicesSection`, `ProductCard`, `TechSection`, `ClientsStats`, `BlogCard`, `Blogsection`, `Navbar`), WCAG Label-in-Name (`LangToggle`, `Navbar`, `ProductCard`), and mobile menu close overlay (`Navbar` `z-[70]`).
-  - Live local Chromium & Lighthouse verification (`http://localhost:3100/id#final-cta`): **Accessibility `100` · Best Practices `100` · SEO `100` · Agentic Browsing `100`** (`53` passed, `0` failed); Performance Trace: Desktop `TTFB 18ms, LCP 776ms, CLS 0.00`, Mobile `TTFB 12ms, LCP 706ms, CLS 0.00`; pre-consent GA4/GTM blocked (`0` external tracking calls).
+  - Live local Chromium & Lighthouse verification (`http://localhost:3100`): `/id` Desktop Lighthouse **Accessibility `100` · Best Practices `100` · SEO `100` · Agentic Browsing `100`** (`53` passed, `0` failed; `TTFB 21ms`, **`LCP 918ms`** after `<AnimatePresence initial={false}>`, `CLS 0.00`); `/id/outsource` Lighthouse **Accessibility `100` · Best Practices `100` · SEO `100` · Agentic `100`** (`55/55` empty, `35/35` active cart — Footer `<h2>` + Outsource contrast & label attributes clean); `/admin` verified with `0` console errors and clean `/id` navigation; pre-consent GA4/GTM blocked (`0` external tracking calls); `/robots.txt`, `/sitemap.xml` (`140` URLs), and `/company-profile.pdf` (`10,444` bytes) returned HTTP `200`; `/id/products/si-geomedik` demo CTA & mobile `390×844` drawer verified cleanly.
 - **Not Executed / External Production Environment Required:**
-  - Live CDN/edge cache verification on `sundawa.net` (`https://`), Google Search Console sitemap submission & rich results check, live production GA4 DebugView + Supabase `01-inquiries-growth-attribution.sql` DB write, manual `NVDA`/`VoiceOver` assistive technology navigation, and external `OWASP ZAP` / Supabase RLS audit.
+  - Live CDN/edge cache verification on `sundawa.net` (`https://`), Google Search Console sitemap submission & rich results check, live production GA4 DebugView + Supabase `01-inquiries-growth-attribution.sql` DB write, manual `NVDA`/`VoiceOver` assistive technology navigation, Python CI pack validator (`ModuleNotFoundError: jsonschema` locally and shared `skills/` folder), and external `OWASP ZAP` / Supabase RLS audit.
 
 ---
 
 ## 5. Summary of Remaining Actions Before Production Sign-Off
 
-1. **[P0 - Security]** Approve and apply Next.js patch upgrade (`next` & `eslint-config-next` to `>= 16.5.0` or latest patched `16.x`), then re-run `npm audit --omit=dev`, `npm run check`, and `npm run build`.
-2. **[P0 - Evidence]** Archive signed owner confirmation / client publication records for `EVD-001..004` (`30+`, `15+`, `5+`, `10+`), `EVD-008` (`1,200+`), `EVD-011` (`SI-GEOMEDIK`), and `EVD-012` (live status across `7` ecosystem products).
-3. **[P1 - Ops/Runtime]** After deployment to `sundawa.net`, purge CDN/Edge cache, validate `/api/inquiries` Supabase persistence & `01-inquiries-growth-attribution.sql`, verify live GA4 DebugView events, and inspect `/sitemap.xml` in Google Search Console.
+1. **[P0 - Evidence]** Archive signed owner confirmation / client publication records for `EVD-001..004` (`30+`, `15+`, `5+`, `10+`), `EVD-008` (`1,200+`), `EVD-011` (`SI-GEOMEDIK`), `EVD-012` (live status across `7` ecosystem products), and `EVD-013` (`17+`).
+2. **[P1 - Ops/Runtime]** Complete legal counsel notice/DPA sign-off (`TRS-07`), then after deployment to `sundawa.net`, purge CDN/Edge cache, validate `/api/inquiries` Supabase persistence & `01-inquiries-growth-attribution.sql` + RLS, verify live GA4 DebugView events, and inspect `/sitemap.xml` in Google Search Console.
+3. **[P2 - Dev Tooling Maintenance]** Schedule optional breaking upgrade of `vitest` (`2.1.9` -> `>= 5.1.2`, with `vite` & `@types/node`) when ready to clear dev-only `npm audit` warnings (`0` runtime impact).
 4. **[P1 - Accessibility]** Complete manual keyboard + screen-reader (`NVDA`/`VoiceOver`) walkthrough across secondary routes and sign off `docs/quality/RELEASE_CHECKLIST.md`.

@@ -1,127 +1,63 @@
-# Sundawa Web — Feature & Compliance Audit Report
-**Standard Version**: Sundawa AI Engineering Skills Pack v1.1.0 (Governance & Compliance Edition)  
-**Date**: 2026-11-23  
-**Evaluator**: Lead AI Engineering & Governance Auditor  
-**Quality Profiles**: `web` & `enterprise` (per `config/quality-gates.json`)  
-**Status**: **COMPLIANT / READY FOR RELEASE (PASS WITH EVIDENCE)**
+# Sundawa Web — Feature, Quality & Compliance Audit Report
+**Standard Version**: Sundawa AI Engineering Skills Pack v1.2.0 (`2026-12-07` — OWASP ASVS `5.0.0` & MSA Governance Alignment)  
+**Baseline Date**: `2026-12-07`  
+**Evaluator**: AI Engineering & Governance Review (`standards/registry.json` verified `2026-12-07`)  
+**Quality Profiles**: `web` & `enterprise` (`config/quality-gates.json`)  
+**Current Release Status**: **`PASS (Conditional)` for Local/Staging Preview** · **`BLOCKED` for Production Cutover (External Owner Evidence, Legal Review & Live Env Gates Pending; `SEC-03` Prod CVEs Resolved at `next@16.5.0`)**
 
 ---
 
 ## 1. Executive Summary & Standards Adoption
 
-The repository has integrated the **Sundawa AI Engineering Skills Pack v1.1.0 (Governance & Compliance Edition)**, establishing an institutional-grade governance and engineering baseline for all current and future engineering initiatives.
+`sundawa-web` applies the **Sundawa AI Engineering Skills Pack v1.2.0** and **Digital Growth & Website Quality Standard v1.0**, enforcing fail-closed evidence discipline (`Observed` vs. `Blocked` vs. `NOT_RUN`), MSA-scoped IP/repository commitments, and **OWASP ASVS 5.0.0** (`V1–V17`, cumulative Level `1/2/3`) security verification baselines.
+
+> [!IMPORTANT]
+> Earlier pre-hardening documentation (`2026-11-23`) marked all gates as unqualified `READY FOR RELEASE`. This reconciled report replaces that optimistic determination with verifiable `2026-12-07` evidence and explicitly preserves production cutover blockers.
 
 ### Integrated Framework Assets:
-1. **Agent Router & Operating Rules**: Fully wired in [AGENTS.md](file:///d:/work/sundawa-web/AGENTS.md) (Section 0) referencing `governance/OPERATING-RULES.md`.
-2. **13 Autonomous Audit Skills**: Integrated under [skills/](file:///d:/work/sundawa-web/skills) (`visual-antislop`, `ui-ux-auditor`, `requirements-validator`, `architecture-reviewer`, `clean-code-auditor`, `database-auditor`, `bug-hunter`, `test-case-generator`, `security-auditor`, `iso27001-gap-auditor`, `cicd-security-auditor`, `audit-evidence-validator`, `cobit-governance-auditor`).
-3. **Quality Gates & Governance Policy**: Structured in [config/quality-gates.json](file:///d:/work/sundawa-web/config/quality-gates.json) and [config/governance-policy.json](file:///d:/work/sundawa-web/config/governance-policy.json).
-4. **COBIT 7 / 2019 Traceability**: Registered crosswalk of 17 objectives in [governance/cobit/cobit2019-crosswalk.json](file:///d:/work/sundawa-web/governance/cobit/cobit2019-crosswalk.json).
-5. **Continuous Verification CI**: Installed [.github/workflows/validate-skills.yml](file:///d:/work/sundawa-web/.github/workflows/validate-skills.yml).
+1. **Agent Router & Operating Rules**: Enforced in [AGENTS.md](file:///d:/work/sundawa-web/AGENTS.md) and [OPERATING-RULES.md](file:///d:/work/sundawa-web/governance/OPERATING-RULES.md).
+2. **13 Core Governance Skills**: Registered in [skills/index.json](file:///d:/work/sundawa-web/skills/index.json) (`pack_version: "1.2.0"`, synced across `skills/` and `.agents/skills/`). *Local pack-runner note: `python scripts/validate_pack.py` currently fails locally (`ModuleNotFoundError: No module named 'jsonschema'`), and root `skills/` / `.agents/skills/` also hold additional non-pack `antislop*` / marketing skills alongside the 13 pack skills.*
+3. **OWASP ASVS `5.0.0` & Contractual Access Baseline**: Migrated across [standards/registry.json](file:///d:/work/sundawa-web/standards/registry.json), [security-auditor SKILL.md](file:///d:/work/sundawa-web/skills/security-auditor/SKILL.md), [security-auditor checklist.md](file:///d:/work/sundawa-web/skills/security-auditor/references/checklist.md) (`v1.2.0`), [cicd-security-auditor checklist.md](file:///d:/work/sundawa-web/skills/cicd-security-auditor/references/checklist.md) (`v1.2.0`), and [PROJECT-INTAKE.md](file:///d:/work/sundawa-web/governance/PROJECT-INTAKE.md).
+4. **Quality Gates & COBIT Alignment**: Configured in [config/quality-gates.json](file:///d:/work/sundawa-web/config/quality-gates.json), [config/governance-policy.json](file:///d:/work/sundawa-web/config/governance-policy.json), and [cobit2019-crosswalk.json](file:///d:/work/sundawa-web/governance/cobit/cobit2019-crosswalk.json) (thematic internal mapping only; no fabricated COBIT 7 equivalence or certification claim).
 
 ---
 
-## 2. Feature-by-Feature Compliance Evaluation
+## 2. Feature & Governance Compliance Matrix (`2026-12-07`)
 
-All features of `sundawa-web` have been evaluated against the 13 domain skills and applicable quality gates:
-
-| Feature Domain | Scope & Key Capabilities | Evaluated Skills | Gate Status | Verdict |
+| Feature Domain | Scope & Key Capabilities | Primary Gates | Current Status | Notes / Residual Blocker |
 |---|---|---|---|---|
-| **Home (`/`)** | Hero LCP, problem narrative, tech catalog grid, client portfolio showcase, FAQ/objections schema, blog previews | `visual-antislop`, `ui-ux-auditor`, `architecture-reviewer` | `REQ-TRACE`, `UX-A11Y`, `ARCH-REVIEW` | **MEMADAI (PASS)** |
-| **Outsource Calculator (`/outsource`)** | 8 roles, 3 work modes, transparent margin/rate math, direct WhatsApp quote generation | `requirements-validator`, `clean-code-auditor`, `test-case-generator` | `REQ-TRACE`, `TEST-RESULTS`, `UX-A11Y` | **MEMADAI (PASS)** |
-| **Services (`/services`, `[slug]`)** | 10 specialized domain pages, tech stacks, deliverables, 30-min consultation CTA | `requirements-validator`, `ui-ux-auditor`, `visual-antislop` | `REQ-TRACE`, `UX-A11Y` | **MEMADAI (PASS)** |
-| **Products (`/products`, `[slug]`)** | 6 proprietary products, 4-pillar case studies, category filters, interactive dialogs | `architecture-reviewer`, `ui-ux-auditor`, `clean-code-auditor` | `REQ-TRACE`, `UX-A11Y`, `ARCH-REVIEW` | **MEMADAI (PASS)** |
-| **Portfolio (`/portfolio`, `[slug]`)** | Case study archive, client masks, hero banners, impact metrics, Supabase live queries | `database-auditor`, `clean-code-auditor`, `test-case-generator` | `REQ-TRACE`, `DB-SAFETY`, `TEST-RESULTS` | **MEMADAI (PASS)** |
-| **Blog (`/blog`, `[slug]`)** | CTO decision guides, keyword search, pinned guides, JSON-LD `BlogPosting` schema | `requirements-validator`, `clean-code-auditor`, `security-auditor` | `REQ-TRACE`, `SEC-VERIFY` | **MEMADAI (PASS)** |
-| **About (`/about`)** | Executive company showcase, Stoic epigraph, leadership cards, studio metrics | `visual-antislop`, `clean-code-auditor`, `test-case-generator` | `REQ-TRACE`, `TEST-RESULTS` | **MEMADAI (PASS)** |
-| **Contact (`/contact`)** | Multi-topic inquiry form, honeypot anti-spam, Supabase lead capture, GA4 tracking | `security-auditor`, `ui-ux-auditor`, `database-auditor` | `SEC-VERIFY`, `UX-A11Y`, `DB-SAFETY` | **MEMADAI (PASS)** |
-| **Process (`/proses-kerja`)** | 5-stage engineering delivery workflow with deliverables & timeline | `ui-ux-auditor`, `visual-antislop` | `REQ-TRACE`, `UX-A11Y` | **MEMADAI (PASS)** |
-| **Admin CMS (`/admin`)** | Password-protected unified CMS, TipTap rich editor, Supabase image upload, pagination | `security-auditor`, `database-auditor`, `clean-code-auditor` | `SEC-VERIFY`, `DB-SAFETY`, `ARCH-REVIEW` | **MEMADAI (PASS)** |
-| **API Endpoints (`/api/*`)** | `/api/inquiries`, `/api/admin/auth`, `/api/blog/*` with validation and HMAC sessions | `security-auditor`, `clean-code-auditor`, `test-case-generator` | `SEC-VERIFY`, `TEST-RESULTS`, `DB-SAFETY` | **MEMADAI (PASS)** |
+| **Home (`/id`, `/en`)** | Hero, Role Routing (`Navigasi Berdasarkan Peran` / `Navigate by Role`), `5+1` Services, Inline Tech SVGs, 5-item Procurement FAQ + `FAQPage` JSON-LD, Values & Contact | `REQ-TRACE`, `UX-A11Y`, `ARCH-REVIEW` | **PASS (Local Verified)** | `TTFB 21 ms`, `LCP 918 ms`, `CLS 0.00` (`AnimatePresence initial={false}`); Lighthouse A11y/BP/SEO/Agentic `100` (`53/53`) |
+| **About (`/about`)** | Delivered Client Projects (`5` sector cards) cleanly separated from Architecture Showcases (`4` cards), CEO greeting, Leadership avatars, MSA governance | `REQ-TRACE`, `EVIDENCE` | **PASS (Copy) / Owner Clearances Open** | Client/metric primary proof tracked in `lib/evidenceRegistry.ts` (`EVD-001..004`) |
+| **Products (`/products`, `[slug]`)** | `7` ecosystems/showcases, filters, accessible modal, hero live showcase + `"Ajukan Demo Produk"` / `"Request Product Demo"` links | `REQ-TRACE`, `UX-A11Y`, `EVIDENCE` | **Blocked (`EVD-011`, `EVD-012`)** | Unverified claims & defense disclosures removed; live telemetry & `SI-GEOMEDIK` clearance `REQUIRES_OWNER_EVIDENCE` |
+| **Trust Center (`/trust-center`)** | Stack-agnostic QA methodology, OWASP ASVS `5.0.0` (`V1–V17`), WCAG `24×24`/`44×44`, MSA bespoke IP & contractual Git repo clauses, Security Review CTA | `SEC-SCOPE`, `REQ-TRACE` | **PASS (Copy) / Legal Review Open (`TRS-07`)** | Non-certification framing explicitly displayed; legal counsel review open |
+| **Services (`/services`, `[slug]`) & Industries (`/industries`, `[slug]`)** | `5` Engineering pillars + Service `06` Creative (`rgustara.my.id`), 6 vertical pages, `308` slug redirects, Role/Calculator links | `REQ-TRACE`, `ARCH-REVIEW` | **PASS (Local Verified)** | Verified `/en/services/visual-design` & bilingual routing |
+| **Calculator & Assessment (`/calculator`, `/assessment`)** | Adjustable efficiency slider (`20%–70%`), multi-currency `IDR`/`USD`/`GBP`/`EUR`, print breakdown, un-gated 8-question diagnostic with tailored actions | `REQ-TRACE`, `UX-A11Y`, `TEST-RESULTS` | **PASS (Local Verified)** | Static benchmark disclaimers preserved |
+| **Outsource (`/outsource`)** | Role rate estimator, WhatsApp quote export, `id`/`name`/`htmlFor` + `role="group"` accessible controls, accessible color tokens, Footer `<h2>` | `REQ-TRACE`, `UX-A11Y`, `TEST-RESULTS` | **PASS (Local Verified)** | Lighthouse A11y/BP/SEO/Agentic `100` (`55/55` empty, `35/35` active cart), `0` console/label/contrast issues |
+| **Contact & Partner Flow (`/contact`, `/partners`, `/partners/business`, `/partners/apply`)** | SSR `<form>`, hidden honeypot, `idempotencyKey`, rate limiting, PII-redacted logging, MSA-aligned partner assurance, `"Kirim Permintaan Konsultasi"` / `"Submit Consultation Request"` | `SEC-VERIFY`, `DB-SAFETY`, `REQ-TRACE` | **Blocked (`CRO-08`, `ANA-06`)** | Local validation passes; live production Supabase persistence, migration & Resend `NOT_RUN` |
+| **Portfolio & Blog (`/portfolio`, `/blog`, `/admin`, `/api/*`)** | Supabase queries with runtime guards, 4 cluster pinned guides (`pinnedPosts.ts`), HMAC session auth, `/admin` `200` session probe + clean `/id` link, `parsePostInput`, raster-only `/api/blog/upload` | `SEC-VERIFY`, `DB-SAFETY` | **Blocked (`SEC-08`, `PRT-08`; `SEC-03` Fixed)** | Upgraded to `next@16.5.0` & `eslint-config-next@16.5.0` (`npm audit --omit=dev`: `0` CVEs); `/admin` `0` console errors; live Supabase RLS & client permissions outside repo |
+| **Downloadable Collateral (`public/company-profile.pdf`)** | Generated via `scripts/generate-company-profile.js` with MSA clauses, `OWASP ASVS 5.0.0`, anonymized `SI-GEOMEDIK`/`LAKUPANDAI`, clean slogan | `EVIDENCE`, `REQ-TRACE` | **PASS (Verified)** | Automated PDF byte assertion in `growthGates.test.tsx`; HTTP `200` (`10,444` bytes) |
 
 ---
 
-## 3. Detailed Quality Gate Assessment
+## 3. Observed Quality Gate Evidence & Open Blockers (`2026-12-07`)
 
-### Gate 1: `REQ-TRACE` (Requirements Traceability) — **PASS**
-- Every feature has a clear operational purpose aligned with B2B corporate and enterprise buyers.
-- Subpage journeys use standardized breadcrumb navigation (`SubpageNav`) with zero dead ends.
-- 100% key parity maintained across `messages/id.json` and `messages/en.json`.
+### Verified Automated & Build Gates (`EXIT=0`)
+- **`npm run lint` (`eslint`):** `0` errors, `0` warnings (including `@next/next/no-location-assign-relative-destination` via `eslint-config-next@16.5.0`).
+- **`npm run typecheck` (`tsc --noEmit`):** `0` errors.
+- **`npm run test` (`vitest run`):** `22` test files passed (`22`), `77` tests passed (`77`), `0` skipped (including `10` tests in `src/features/growth/growthGates.test.tsx`).
+- **`npm run build` (`next build`):** Next.js `16.5.0` Turbopack compiled cleanly (`2.8s`), TypeScript (`3.2s`), `115/115` static/SSG routes built cleanly (`9.3s`).
+- **`npm audit --omit=dev --json`:** `PROD_AUDIT_EXIT=0`, **`0` vulnerabilities** across `233` production packages (note: full `npm audit` retains `5` dev-only advisories inside `vitest@2.1.9`).
+- **Live Preview Runtime (`http://localhost:3100`):** Verified pre-consent `0` GA4/GTM requests, full security headers (`CSP`, `HSTS`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`), `/robots.txt`, `/sitemap.xml` (`140` URLs), `/company-profile.pdf` (`200`), mobile drawer (`390×844`), `/id` Desktop Lighthouse **`100/100/100/100`** (`LCP = 918 ms`, `CLS = 0.00`), `/id/outsource` Lighthouse **`100/100/100/100`** (`55/55` & `35/35`), and `/admin` clean login + `/id` navigation (`0` console errors).
 
-### Gate 2: `UX-A11Y` (UX & WCAG 2.2 AA Accessibility) — **PASS**
-- **Keyboard Navigation**: `SkipLink` installed; all dropdowns and modals close on `Escape`; modals trap focus (`ClientProjectDialog`, `ProductCaseStudyDialog`) and restore previous focus on dismiss.
-- **Contrast**: Contrast upgraded across all 23 components to `text-cream/75`–`text-cream/80` ($\ge$ 9.6:1 contrast ratio, surpassing WCAG AA 4.5:1).
-- **Semantics**: Section landmarks, explicit button `type`, `role="dialog"`, `aria-modal="true"`.
-- **Offline / PWA**: Native Service Worker with branded `/offline` fallback page.
-
-### Gate 3: `ARCH-REVIEW` (Architecture & Modularity) — **PASS**
-- Feature-First (Bulletproof) boundaries strictly enforced: all components belong to `src/features/<feature>/components/` or `src/shared/ui/`.
-- No root `components/` directory.
-- `app/[locale]/` files act as thin route adapters only without inline business logic.
-- Cross-feature dependencies strictly go through barrel `index.ts` exports.
-
-### Gate 4: `CLEAN-CODE` (Code Quality & Maintainability) — **PASS**
-- TypeScript strict mode enabled (`tsc --noEmit` &rarr; 0 errors).
-- ESLint 9 check produces 0 errors and 0 warnings.
-- React 19 anti-pattern in `ContactPage.tsx` (`useEffect` calling `setState` synchronously) was refactored into pure derived state (`useMemo` / fallback state).
-- Dead code / unused imports (`idMessages` in test, `onSelect` in `ProductCard`, `useEffect` in `ContactPage`) eliminated.
-
-### Gate 5: `DB-SAFETY` (Database & Data Integrity) — **PASS**
-- Query layer (`lib/supabase.ts`) uses fail-fast env validation (`lib/env.ts`).
-- Pagination enforced on portfolio queries (`range(from, to)`).
-- Runtime type guards (`isPost`, `isPortfolioProject`) validate all incoming database data before rendering.
-- Honeypot anti-spam validation added to `/api/inquiries`.
-
-### Gate 6: `SEC-SCOPE` & `SEC-VERIFY` (Security & OWASP ASVS) — **PASS**
-- Admin authentication uses HMAC-SHA256 session cookies with `crypto.timingSafeEqual` to prevent timing attacks.
-- Mutations on `/api/blog/posts`, `/api/blog/portfolio`, and `/api/blog/upload` require admin authorization.
-- Media uploads restricted to `image/*` and $\le$ 5MB, with randomized UUID file naming preventing path traversal.
-- Security headers in `next.config.ts`: `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `X-XSS-Protection: 1; mode=block`.
-- SVG remote images sandboxed with CSP: `default-src 'self'; script-src 'none'; sandbox;`.
-
-### Gate 7: `TEST-RESULTS` (Automated Test Evidence) — **PASS**
-- **13 test suites / 41 unit and integration tests** passing in ~2.4s:
-  - Lead Capture & Anti-Spam API (6 tests)
-  - Admin HMAC Authentication (2 tests)
-  - Google Analytics & WhatsApp Tracking (4 tests)
-  - Contact Helpers & URL Builders (2 tests)
-  - Canonical SEO Metadata (2 tests)
-  - Dynamic Sitemap Generation (2 tests)
-  - Post & Portfolio Type Guards (4 tests)
-  - Leadership Team Data Contracts (2 tests)
-  - Client Portfolio Contracts (1 test)
-  - Tech Catalog Schema (4 tests)
-  - Outsource Pricing Calculations (5 tests)
-  - Portfolio Data Contracts (3 tests)
-  - Product Catalog Specs & i18n Parity (4 tests)
-
-### Gate 8: `BUILD-INTEGRITY` (Build Verification) — **PASS**
-- Next.js 16.2.7 Turbopack compiles cleanly:
-  - 73 static SSG and dynamic routes compiled in 5.2s.
-  - Zero hydration errors, zero build warnings.
+### Mandatory Production Cutover Blockers
+1. **`REQUIRES_OWNER_EVIDENCE` (`EVD-001..004`, `EVD-008`, `EVD-011..013`, `PRT-08`):** Signed handover/establishment proof for track-record counts (`30+`, `15+`, `5+`, `10+`, `1,200+`, `17+`), `SI-GEOMEDIK` publication approval, live telemetry across `7` products, and client publication permissions remain outside Git.
+2. **External Runtime & Legal Gates (`ANA-02`, `ANA-06`, `CRO-08`, `SEC-08`, `TRS-07`, `UX-03`):** Live `sundawa.net` CDN purge, Google Search Console sitemap check, live GA4 DebugView + Supabase RLS/attribution migration, manual `NVDA`/`VoiceOver` accessibility check, and legal counsel review of notice/DPA wording.
 
 ---
 
-## 4. Remediation Actions Executed in this Turn
+## 4. Recommended Supabase Defense-in-Depth SQL (`inquiries`)
 
-1. **Integrated Full Skills Pack v1.1.0**:
-   - Copied `governance/`, `config/`, `schemas/`, `standards/`, `scripts/`, `examples/`, `skills/` (13 skills), `requirements.txt`, and `tests/`.
-   - Updated [AGENTS.md](file:///d:/work/sundawa-web/AGENTS.md) with Section 0 and the official skills invocation map.
-   - Installed [.github/workflows/validate-skills.yml](file:///d:/work/sundawa-web/.github/workflows/validate-skills.yml).
-2. **Added Honeypot Anti-Spam Protection**:
-   - Updated `/api/inquiries` route to silently drop bot submissions filling the `hp` parameter.
-   - Added hidden honeypot input in [ContactPage.tsx](file:///d:/work/sundawa-web/src/features/contact/components/ContactPage.tsx).
-   - Added unit test in `app/api/inquiries/route.test.ts` verifying honeypot behavior (Test count: 41).
-3. **Refactored React 19 State in ContactPage**:
-   - Replaced `useEffect(() => setSelectedTopic(...))` with clean derived state, resolving the ESLint `react-hooks/set-state-in-effect` error.
-4. **Resolved All ESLint Warnings**:
-   - Added `"scripts/**"` to `globalIgnores` in `eslint.config.mjs`.
-   - Cleaned unused variables in `portfolio.test.ts`, `ProductCard.tsx`, and `ContactPage.tsx`.
-
----
-
-## 5. Security & Governance Recommendation for Supabase
-
-For defense-in-depth on the production Supabase database, execute the following SQL in the Supabase Dashboard:
+Verify in the Supabase Dashboard (`SEC-08`) that `inquiries` enforces row-level security (read/update/delete restricted to backend `service_role`):
 
 ```sql
 -- Enable RLS on inquiries
@@ -140,5 +76,5 @@ CREATE POLICY "Restrict read to service role" ON inquiries
 
 ---
 
-## 6. Conclusion
-Seluruh fitur pada repository `sundawa-web` telah diuji secara komprehensif dan **dinyatakan memadai dan sepenuhnya sesuai (COMPLIANT / PASS)** dengan standar **Sundawa AI Engineering Skills Pack v1.1.0 Governance & Compliance Edition**.
+## 5. Conclusion
+Repository code, Next.js `16.5.0` production security hardening (`0` prod dependency vulnerabilities), bilingual copy, OWASP ASVS `5.0.0` engineering checklists, MSA IP/repository scope disclosures, downloadable PDF collateral, `22/22` Vitest suites (`77` tests), `115/115` static routes, and local Chromium preview checks (`100/100/100/100` Lighthouse on `/id` and `/id/outsource`, `LCP = 918 ms`, `/admin` `0` console errors) are verified for staging inspection (**`PASS (Conditional)`**). Production cutover on `sundawa.net` remains **`BLOCKED`** pending external owner evidence (`EVD-001..013`), legal review (`TRS-07`), and live production verification.

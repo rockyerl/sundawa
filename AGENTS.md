@@ -54,7 +54,7 @@ When asked to review, validate, develop, test, or audit software in this reposit
 
 Sundawa Web is the official web application for **Sundawa Teknologi**, built for high performance, localized internationalization, modern aesthetics, and seamless content delivery.
 
-- **Framework**: [Next.js 16.2.7](https://nextjs.org/) (App Router, Turbopack)
+- **Framework**: [Next.js 16.5.0](https://nextjs.org/) (App Router, Turbopack)
 - **Runtime & UI**: [React 19.2.4](https://react.dev/), [TypeScript 5](https://www.typescriptlang.org/) in strict mode
 - **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) with `@tailwindcss/postcss` and custom utilities in `app/globals.css`
 - **Design Tokens**:

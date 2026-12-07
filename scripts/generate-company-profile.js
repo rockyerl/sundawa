@@ -101,7 +101,7 @@ function buildPage1() {
     // Header Text
     s += 'BT\n/F2 18 Tf 1 1 1 rg 40 795 Td (PT SUNDAWA TEKNOLOGI INDONESIA) Tj ET\n'
     s += 'BT\n/F1 9 Tf 0.86 0.79 0.47 rg 40 778 Td (COMPANY PROFILE & PROCUREMENT SPECIFICATION) Tj ET\n'
-    s += 'BT\n/F2 8 Tf 0.9 0.9 0.9 rg 40 758 Td (Client-Centric Comfort, Professional Precision) Tj ET\n'
+    s += 'BT\n/F2 8 Tf 0.9 0.9 0.9 rg 40 758 Td (Professional Precision, Customer Comfort) Tj ET\n'
 
     let y = 705
 
@@ -119,7 +119,7 @@ function buildPage1() {
         ['Telepon / Saluran Komunikasi', '+62 823-1808-7980'],
         ['Situs Resmi', 'https://sundawa.net'],
         ['Model Tata Kelola Proyek', 'Senior-Led Core Team (Didampingi langsung Principal CEO/CTO/COO)'],
-        ['Kedaulatan Kode & HKI', '100% Hak Cipta, Source Code Penuh, & Repositori diserahkan ke Klien'],
+        ['Kepemilikan Kode Khusus (MSA)', 'Kode khusus proyek & dokumentasi sesuai kontrak MSA (di luar lisensi pihak ketiga/OSS & pustaka prabangun)'],
         ['Kerahasiaan Data (NDA)', 'Mutual NDA standar tersedia sejak tahap Discovery & Scoping'],
     ]
 
@@ -140,27 +140,27 @@ function buildPage1() {
     const services = [
         [
             'A. Modernisasi Sistem Lama (Legacy System Modernization)',
-            'Membenahi platform usang tanpa mengganggu operasional yang berjalan. Deliverables mencakup: System Dependency Map, Matriks Komponen Dipertahankan vs. Refactor, dan Rencana Migrasi Bertahap (Zero Downtime / Strangler Fig Pattern).'
+            'Membenahi platform usang secara bertahap tanpa mengganggu proses berjalan. Deliverables mencakup: System Dependency Map, Matriks Retensi vs. Refactor, dan rencana rilis bertahap (Strangler Fig Pattern) dengan prosedur rollback terdokumentasi.'
         ],
         [
             'B. Otomatisasi Alur Kerja & AI (Workflow Automation & AI)',
-            'Menghubungkan alur kerja tim, mengeliminasi entri data repetitif manual, dan menyematkan model AI cerdas (OCR struk/dokumen, klasifikasi transaksi, verifikasi geofencing).'
+            'Menghubungkan alur kerja tim, mengurangi entri data berulang, serta mengintegrasikan ekstraksi dokumen OCR dan otomatisasi terkendali dengan validasi manusia (human-in-the-loop).'
         ],
         [
             'C. Integrasi Sistem & Data (ERP, Databases & APIs)',
-            'Sinkronisasi real-time dua arah lintas sistem ERP, CRM, Core Banking, perbankan, dan data center. Dilengkapi spesifikasi kontrak API terstandarisasi, middleware webhook, dan audit trail rekonsiliasi data.'
+            'Sinkronisasi dua arah lintas sistem ERP, keuangan, aplikasi operasional, dan API eksternal. Dilengkapi spesifikasi kontrak API terstandarisasi, middleware antrean, dan audit trail rekonsiliasi.'
         ],
         [
             'D. Platform Bisnis Khusus (Bespoke Enterprise Systems)',
-            'Rancang bangun sistem kustom berbasis web dan mobile untuk alur bisnis kompleks. Menjamin kepatuhan proses, performa tinggi, dan antarmuka ramah pengguna bagi staf operasional.'
+            'Rancang bangun sistem kustom berbasis web dan mobile sesuai alur kerja perusahaan dengan kontrol akses berbasis peran (RBAC), keandalan operasional, dan dokumentasi pemeliharaan.'
         ],
         [
-            'E. Managed Product Engineering',
-            'Kemitraan rekayasa jangka panjang pasca-peluncuran dengan cakupan SLA monitoring 24/7, alur pelaporan insiden darurat berjenjang (P1-P4), serta pengelolaan backlog dan prioritisasi sprint mingguan.'
+            'E. Managed Product Engineering & Tim Khusus',
+            'Kemitraan rekayasa pasca-peluncuran dengan target SLA tertulis, eskalasi insiden terstruktur, serta opsi penyediaan tim engineering (Frontend, Backend, Mobile, QA, DevOps) secara remote, hybrid, maupun onsite.'
         ],
         [
-            'F. Tim Alih Daya IT Terkelola (Dedicated Engineering Outsourcing)',
-            'Penyediaan talenta engineer senior (Frontend, Backend, Mobile, Fullstack, DevOps, QA, UI/UX, PM) dengan model remote, hybrid, atau onsite terintegrasi dengan budaya kerja klien.'
+            'F. Desain Visual & Produksi Kreatif (Unit Pendukung di Bawah Sundawa)',
+            'Layanan pendukung desain komunikasi visual, fotografi & video komersial, color grading, serta arahan konten korporat melalui showcase khusus di https://rgustara.my.id.'
         ]
     ]
 
@@ -213,28 +213,28 @@ function buildPage2() {
     const projects = [
         [
             '1. DACAR by UNDP (United Nations Development Programme)',
-            'Platform Distribusi Dana Tunai Digital Lintas Platform (Mobile, Web, Backend Cloud)',
-            'Hasil: Memfasilitasi distribusi dana tunai lapangan secara akuntabel dengan validasi identitas real-time, audit log terenkripsi, dan meniadakan proses rekonsiliasi berbasis kertas.'
+            'Proyek Klien · Platform Distribusi Dana Tunai Digital Lintas Platform',
+            'Cakupan: Kontribusi pada ekosistem web, mobile, backend, & basis data cloud (PM, analisis sistem, UI/UX, engineering, QA, DevOps) untuk perluasan distribusi dana berbasis kegiatan.'
         ],
         [
             '2. E-Office (Instansi Pemerintahan & Korporasi)',
-            'Sistem Administrasi Perkantoran & Persuratan Terintegrasi (RBAC, Disposisi Berjenjang)',
-            'Hasil: Digitalisasi penuh tata usaha persuratan dinas, mempercepat alur disposisi pimpinan, dan menyediakan arsip digital terindeks dengan keamanan akses berbasis peran.'
+            'Proyek Klien · Sistem Administrasi Perkantoran & Persuratan Terintegrasi',
+            'Hasil: Pengembangan aplikasi web modular untuk pengelolaan surat dinas, disposisi dokumen berjenjang, dan administrasi internal berbasis kontrol akses peran (RBAC).'
         ],
         [
-            '3. Oetomo Hospital (Layanan Kesehatan Bandung)',
-            'Platform Informasi Institusional & Branding Kehadiran Digital Rumah Sakit',
-            'Hasil: Membangun kanal komunikasi digital resmi yang terpercaya, memudahkan pasien mengakses jadwal dokter spesialis real-time, serta CMS mandiri bagi staf rumah sakit.'
+            '3. Oetomo Hospital Website (Layanan Kesehatan Bandung)',
+            'Proyek Klien · Kehadiran Digital Resmi & CMS Institusi Rumah Sakit',
+            'Hasil: Website institusional responsif berbasis CMS untuk memperkuat komunikasi publik dan pengelolaan pembaruan konten oleh tim internal rumah sakit.'
         ],
         [
-            '4. SI-GEOMEDIK (Kementerian Pertahanan RI)',
-            'Portal Geospasial Sumber Daya Kesehatan Pertahanan Terproteksi (Kemhan RI)',
-            'Hasil: Implementasi operasional berjalan untuk inventarisasi Faskes, SDM medis, Alkes, dan Matkes dengan 3 tingkatan wewenang (Operator, Verifikator, Pusdatin) & sesi HS256.'
+            '4. Portal Sumber Daya Kesehatan Terproteksi — SI-GEOMEDIK (Akses Tertutup)',
+            'Showcase Arsitektur (Identitas Klien Dilindungi / NDA)',
+            'Cakupan: Desain portal geospasial berakses tertutup untuk inventarisasi Faskes, SDM medis, Alkes, dan Matkes dengan kontrol akses RBAC 3 tingkat & pencatatan jejak audit.'
         ],
         [
-            '5. LAKUPANDAI by Sundawa (Perbankan Komersial, BPD & BPR)',
-            'Showcase Kapabilitas Arsitektur & Skenario Penerapan Agent Banking Enterprise',
-            'Hasil: Menghadirkan kendali penuh bank: Android Keystore hardware key binding, geofencing GPS/WiFi BSSID, Maker-Checker, dan core banking adapter ISO 8583 / ISO 20022.'
+            '5. LAKUPANDAI by Sundawa (Arsitektur Perbankan Keagenan)',
+            'Showcase Kapabilitas Arsitektur Enterprise (Opsi On-Premise)',
+            'Cakupan: Referensi arsitektur aplikasi agen Flutter, kontrol Maker-Checker, rekonsiliasi 4-arah, hardware key binding, dan adaptor ISO 8583 / ISO 20022.'
         ]
     ]
 
@@ -256,10 +256,10 @@ function buildPage2() {
     y -= 16
 
     const deployment = [
-        ['On-Premise Private Data Center', 'Mendukung instalasi di Primary DC & Hot Standby DRC internal institusi/bank (RHEL 9, Podman/Docker, Kubernetes/OpenShift). Memenuhi kedaulatan data penuh.'],
-        ['Compliant Local Cloud', 'Kesiapan deployment di infrastruktur cloud berlokasi di region Indonesia (Jakarta Region: AWS, GCP, Azure, atau Biznet/AliCloud) sesuai kepatuhan regulasi.'],
-        ['Keamanan & Standar Enkripsi', 'Sesi login terenkripsi HS256, mTLS + hardware device key binding, hashing ledger SHA-256, dan audit trail kepatuhan SUNDAWA SEC-07.'],
-        ['Penyerahan Aset & Bebas Lock-in', 'Pada tahap BAST, klien menerima full source code, skema basis data, repositori Git, dan dokumentasi API tanpa keterikatan lisensi tertutup (vendor lock-in).'],
+        ['On-Premise Private Data Center', 'Mendukung instalasi di infrastruktur DC/DRC internal institusi atau perusahaan (containerized / orchestrator sesuai kebijakan keamanan TI klien).'],
+        ['Cloud Infrastructure Regional', 'Kesiapan deployment di lingkungan Private Cloud, VPC, atau sovereign cloud regional sesuai kebutuhan kepatuhan sektor terkait.'],
+        ['Praktik Keamanan & SSDLC', 'Enkripsi transport HTTPS/TLS, kontrol akses RBAC/RLS, validasi input sisi server, audit log terstruktur, serta referensi verifikasi OWASP ASVS 5.0.0 (non-sertifikasi).'],
+        ['Akses Repositori & Alih Serah (MSA)', 'Akses repositori selama pengembangan mengikuti kesepakatan kontrak proyek; kode sumber khusus proyek, skema DB, dan dokumentasi diserahkan sesuai MSA pada serah terima.'],
     ]
 
     for (const [t, d] of deployment) {
@@ -289,7 +289,7 @@ function buildPage2() {
 
     s += `BT\n/F1 8 Tf 0.3 0.3 0.3 rg 320 ${y - 14} Td (PT Sundawa Teknologi Indonesia) Tj ET\n`
     s += `BT\n/F1 8 Tf 0.3 0.3 0.3 rg 320 ${y - 28} Td (Bandung, Jawa Barat, Indonesia) Tj ET\n`
-    s += `BT\n/F2 8 Tf 0.86 0.6 0.1 rg 320 ${y - 42} Td (Standard: Client-Centric Comfort, Professional Precision) Tj ET\n`
+    s += `BT\n/F2 8 Tf 0.86 0.6 0.1 rg 320 ${y - 42} Td (Professional Precision, Customer Comfort) Tj ET\n`
 
     // Page 2 Footer
     s += 'BT\n/F1 7 Tf 0.5 0.5 0.5 rg 40 30 Td (PT Sundawa Teknologi Indonesia · Dokumen Profil Resmi Perusahaan & Pengadaan · Halaman 2 dari 2) Tj ET\n'

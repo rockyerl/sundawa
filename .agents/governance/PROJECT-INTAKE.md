@@ -17,9 +17,11 @@ target:
 authorization:
   approved_by: "<name and record id>"
   scope_doc: "<link>"
+  repository_access_contract: "<MSA/SOW clause & NDA-bound visibility scope>"
   active_testing_allowed: false
 standards:
   target_ids: ["ISO-25010", "OWASP-ASVS"]
+  asvs_profile: "<L1 | L2 | L3 (OWASP ASVS 5.0.0)>"
   official_sources_verified: false
 requirements:
   baseline: "<approved BRD/SRS version>"

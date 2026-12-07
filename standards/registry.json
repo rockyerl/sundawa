@@ -1,5 +1,5 @@
 {
-  "verified_as_of": "2026-11-23",
+  "verified_as_of": "2026-12-07",
   "licensing_note": "Metadata dan ringkasan internal saja, tidak mereproduksi teks normatif berlisensi ISO. Kontrol klausul rinci wajib diverifikasi dari salinan resmi yang berlaku.",
   "standards": {
     "AGENT-SKILLS": {
@@ -105,7 +105,7 @@
       "version": "5.0.0",
       "url": "https://asvs.owasp.org/",
       "type": "verification",
-      "usage_note": "Verifikasi requirement aplikasi; profil/level berdasarkan risiko"
+      "usage_note": "17 chapters (V1-V17), goal-oriented verification with cumulative L1/L2/L3 risk profiles and canonical IDs (v5.0.0-ch.sec.req); operational verification baseline, not certification"
     },
     "OWASP-WSTG": {
       "title": "OWASP WSTG",

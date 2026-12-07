@@ -29,11 +29,11 @@
       "portfolioTitle": "Portofolio Proyek Klien",
       "portfolioDesc": "Studi kasus sistem klien lintas perbankan, kesehatan & sektor publik",
       "blogTitle": "Artikel & Wawasan",
-      "blogDesc": "Wawasan seputar arsitektur sistem & modernisasi perangkat lunak",
+      "blogDesc": "Wawasan arsitektur sistem, integrasi & modernisasi software",
       "aboutTitle": "Tentang Sundawa",
       "aboutDesc": "Profil PT Sundawa Teknologi Indonesia, visi misi & pimpinan",
       "valuesTitle": "Transformasi Operasional",
-      "valuesDesc": "Perubahan alur kerja sebelum vs bersama tim Sundawa",
+      "valuesDesc": "Perubahan alur kerja manual menuju sistem terintegrasi",
       "assessmentTitle": "Diagnostik Kesehatan Sistem",
       "assessmentDesc": "Diagnostik 2 menit untuk mengukur risiko legacy, integrasi & keamanan",
       "calculatorTitle": "Kalkulator Biaya Sistem Lama",
@@ -41,7 +41,7 @@
       "resourcesTitle": "Pusat Panduan Perusahaan",
       "resourcesDesc": "Checklist modernisasi ERP, panduan integrasi & evaluasi vendor TI",
       "trustCenterTitle": "Pusat Keamanan & Tata Kelola",
-      "trustCenterDesc": "Keamanan informasi, tata kelola SSDLC, NDA & kepemilikan kode sesuai MSA",
+      "trustCenterDesc": "Keamanan informasi, SSDLC, NDA & kepemilikan kode sesuai MSA",
       "partnersTitle": "Kemitraan Teknologi",
       "partnersDesc": "Konsultansi, integrasi sistem & kolaborasi pengembangan",
       "industriesTitle": "Solusi Sektor Industri",
@@ -59,7 +59,7 @@
     "sub": "PT Sundawa Teknologi Indonesia merancang aplikasi bisnis khusus, memodernisasi sistem lama secara bertahap, serta menghubungkan ERP dan alur data perusahaan tanpa mengganggu sistem yang masih berjalan baik.",
     "ctaServices": "Jadwalkan Konsultasi",
     "ctaAbout": "Lihat Studi Kasus",
-    "scroll": "Scroll",
+    "scroll": "Gulir",
     "proof": "Rekam Jejak Proyek",
     "proofDacar": "DACAR by UNDP (Distribusi Dana Digital)",
     "proofEoffice": "E-Office (Administrasi Perkantoran)",
@@ -72,52 +72,52 @@
   },
   "problem": {
     "label": "Akar Hambatan Operasional",
-    "heading1": "Kendala jarang berasal dari satu aplikasi saja,",
-    "heading2": "melainkan celah antar-sistem di sekitarnya.",
+    "heading1": "Kendala operasional jarang berasal dari satu aplikasi saja,",
+    "heading2": "melainkan celah data antar-unit di sekitarnya.",
     "points": [
-      "Sistem ERP hanya mencakup sebagian transaksi, sementara proses persetujuan dan rekonsiliasi masih berjalan di spreadsheet terpisah.",
-      "Tim operasional harus memasukkan ulang data antar-aplikasi secara manual sehingga laporan konsolidasi tertunda hingga akhir pekan atau akhir bulan.",
-      "Perubahan proses bisnis terhambat karena kode lama sulit dimodifikasi, minim dokumentasi, dan bergantung pada vendor terdahulu."
+      "Proses persetujuan dan rekonsiliasi keuangan masih membutuhkan penggabungan spreadsheet manual antar-divisi.",
+      "Aplikasi penting yang terpisah memaksa staf memasukkan ulang transaksi yang sama hingga memicu selisih pencatatan.",
+      "Pembaruan aturan bisnis sering tertunda karena kode lama sulit dimodifikasi dan minim dokumentasi teknis."
     ],
-    "closing": "Kami membantu memetakan titik hambat paling mahal terlebih dahulu, menjaga modul yang masih efektif, serta memodernisasi atau mengintegrasikan bagian yang memperlambat tim Anda.",
-    "transition": "Fokus kami adalah perbaikan operasional yang dapat diukur dan dipelihara jangka panjang."
+    "closing": "Kami membantu membenahi titik hambat yang paling mahal secara terukur.",
+    "transition": "Fokus kami adalah keandalan sistem untuk operasional jangka panjang."
   },
   "about": {
     "label": "Pendekatan Kerja",
     "heading1": "Rekayasa Perangkat Lunak",
     "heading2": "Berbasis Operasional",
     "heading3": "dan Tanggung Jawab Rilis",
-    "p1": "Tim kami memetakan mengapa sebuah sistem terhambat sebelum menulis baris kode baru, menjaga struktur arsitektur tetap bersih, dan mendampingi pemeliharaan pasca-peluncuran.",
-    "p2": "Setiap proyek dimulai dari alur operasional aktual perusahaan Anda, bukan memaksakan kerangka kerja atau paket produk seragam.",
-    "quote": "Sistem terstruktur dengan dokumentasi lengkap, kode yang dapat diaudit, dan kepemilikan kode khusus sesuai MSA.",
+    "p1": "Tim kami meninjau langsung alur kerja dan kebutuhan pengguna sebelum menentukan rancangan teknis, menjaga struktur kode tetap bersih, dan mendampingi sistem saat berjalan di produksi.",
+    "p2": "Setiap keputusan desain mengikuti proses aktual perusahaan Anda, bukan memaksakan kerangka kerja atau paket siap pakai yang kaku.",
+    "quote": "Sistem terstruktur dengan dokumentasi lengkap, kode yang dapat diaudit, serta alih serah sesuai ketentuan MSA.",
     "ctaAboutPage": "Profil Perusahaan & Tim Pimpinan",
     "missions": [
       {
         "num": "01",
         "title": "Memahami Sebelum Membangun",
-        "body": "Kami mulai dari cara bisnis Anda benar-benar berjalan, bukan dari kerangka kerja favorit atau produk jadi yang dipaksakan."
+        "body": "Kami mulai dari cara bisnis Anda benar-benar berjalan, bukan memaksakan produk atau kerangka kerja seragam."
       },
       {
         "num": "02",
-        "title": "Mempertahankan yang Sudah Berjalan",
-        "body": "Modernisasi tidak otomatis berarti membangun ulang semuanya. Kami pertahankan sistem yang masih berguna dan hanya mengganti yang membatasi bisnis."
+        "title": "Bertahap Tanpa Risiko Besar",
+        "body": "Modul inti yang stabil tetap dipertahankan; pembaruan difokuskan pada bagian yang benar-benar memperlambat kinerja."
       },
       {
         "num": "03",
-        "title": "Membangun Berdasarkan Hasil yang Terukur",
-        "body": "Otomatisasi, AI, dan perangkat lunak harus mengurangi beban kerja, menghilangkan hambatan, meningkatkan keandalan, atau membuka kemampuan baru yang sebelumnya tidak bisa Anda capai."
+        "title": "Berorientasi Dampak Operasional",
+        "body": "Otomatisasi, integrasi, dan perangkat lunak dirancang untuk mengurangi beban kerja manual dan meningkatkan keandalan data."
       },
       {
         "num": "04",
-        "title": "Tetap Bertanggung Jawab Setelah Peluncuran",
-        "body": "Kami tetap mendampingi pengoperasian, pemeliharaan, dan pengembangan lanjutan platform Anda setelah rilis produksi."
+        "title": "Mendampingi Setelah Peluncuran",
+        "body": "Kami tetap bertanggung jawab atas pemeliharaan, perbaikan, dan pengembangan lanjutan setelah rilis produksi."
       }
     ]
   },
   "objections": {
-    "heading": "Modernisasi bertahap dengan risiko terkendali.",
-    "reassuranceLead": "Modernisasi bertahap lebih aman dibandingkan menulis ulang seluruh sistem sekaligus.",
-    "reassuranceBody": "Kami memetakan ketergantungan sistem, alur kerja kritis, integrasi aktif, dan data historis sebelum perubahan dimulai. Dengan pendekatan bertahap, sistem bisnis dapat berkembang tanpa menghentikan operasional.",
+    "heading": "Pengembangan dan transisi dengan risiko terkendali.",
+    "reassuranceLead": "Transisi bertahap menjaga kesinambungan bisnis tanpa memaksa perombakan sekaligus.",
+    "reassuranceBody": "Ketergantungan antar-sistem, integrasi aktif, dan keutuhan data historis dipetakan sebelum eksekusi dimulai agar unit kerja tetap berjalan normal sepanjang transisi.",
     "items": [
       {
         "question": "Apakah operasional harian harus berhenti selama proses modernisasi atau migrasi?",
@@ -185,7 +185,7 @@
         "withSundawa": "Arsitektur menyelesaikan akar masalah"
       }
     ],
-    "closing": "Kami menjaga komponen lama yang masih stabil, menghubungkan sistem yang perlu bertukar data, dan memodernisasi bagian yang membatasi pertumbuhan bisnis.",
+    "closing": "Pilih prioritas dengan risiko terendah untuk memperbaiki ketertiban data dan kecepatan eksekusi.",
     "cta": "Jadwalkan Konsultasi"
   },
   "services": {
@@ -197,7 +197,7 @@
     "ctaOutsource": "Hitung Biaya Tim IT",
     "ctaProcess": "Lihat Cara Kerja Kami",
     "outcomeLabel": "Hasil",
-    "viewDetail": "Lihat detail",
+    "viewDetail": "Lihat Detail",
     "close": "Tutup",
     "transition": "Setiap layanan di atas dirancang berdasarkan alur kerja nyata yang kami tangani pada proyek klien korporat dan institusi.",
     "items": [
@@ -584,13 +584,13 @@
         "name": "AHU Rebuild",
         "initials": "AR",
         "type": "Modernisasi Sistem Pemerintahan",
-        "desc": "Pengembangan ulang platform layanan pemerintah berbasis web yang sudah ada.",
+        "desc": "Pembaruan arsitektur platform layanan pemerintah berbasis web yang sudah ada.",
         "confidential": false,
         "details": {
-          "challenge": "Membangun ulang sistem pemerintah berbasis web yang sudah ada untuk memenuhi kebutuhan pengembangan ulang aplikasi tanpa mengubah tujuan layanan intinya.",
-          "architecture": "Pengembangan ulang sistem yang melibatkan fungsionalitas bisnis yang ada, rekonstruksi arsitektur aplikasi, dan kesinambungan alur kerja administrasi yang telah berjalan.",
+          "challenge": "Membangun ulang platform web instansi pemerintah untuk memperbarui fondasi aplikasi tanpa mengubah tujuan layanan intinya.",
+          "architecture": "Rekonstruksi arsitektur aplikasi dengan tetap mempertahankan logika bisnis, alur administrasi, serta kesinambungan layanan yang sudah berjalan.",
           "role": "Berkontribusi dalam pengembangan sistem ini sebagai bagian dari kerja sama rekayasa Sundawa.",
-          "impact": "Mendukung pengembangan ulang platform layanan digital pemerintah yang sudah ada."
+          "impact": "Mendukung pembaruan arsitektur platform layanan digital pemerintah yang sudah berjalan."
         }
       },
       {
@@ -680,7 +680,7 @@
     "label": "Alih Daya TI",
     "heading1": "Estimasi Harga",
     "heading2": "Tim Alih Daya TI",
-    "sub": "Bangun tim rekayasa perangkat lunak: developer, QA, DevOps, atau Manajer TI. Pilih posisi, level, dan mode kerja, kami hitung estimasinya secara waktu nyata.",
+    "sub": "Bangun tim rekayasa perangkat lunak: developer, QA, DevOps, atau Manajer TI. Pilih posisi, level, dan mode kerja untuk melihat estimasi biaya bulanan secara langsung.",
     "addTitle": "Tambah Talenta",
     "labelCategory": "Kategori",
     "labelPosition": "Posisi",
@@ -700,7 +700,7 @@
     "reset": "Atur Ulang",
     "waButton": "Diskusi melalui WhatsApp",
     "contactCta": "Butuh tim khusus atau konsultasi lebih lanjut?",
-    "contactButton": "Hubungi Kami",
+    "contactButton": "Jadwalkan Konsultasi",
     "infoRemote": "Talenta berbasis Bandung yang bekerja secara remote untuk klien di mana saja. Nilai terbaik: harga kompetitif, kualitas setara.",
     "infoHybrid": "Kombinasi kerja remote dan onsite sesuai kebutuhan proyek. Harga dasar kami.",
     "infoOnsite": "Talenta bekerja sepenuhnya di lokasi klien. Ideal untuk proyek yang membutuhkan koordinasi intensif.",
@@ -753,9 +753,9 @@
         "points": [
           "Sprint mingguan / dua mingguan",
           "Demo kemajuan rutin",
-          "Akses repositori selama pengembangan"
+          "Akses repositori sesuai kontrak proyek"
         ],
-        "deliverable": "Lingkungan staging aktif untuk verifikasi berkala, demo progres rutin, dan akses repositori Git transparan."
+        "deliverable": "Lingkungan staging aktif untuk pengecekan berkala, demo progres rutin, dan visibilitas repositori Git sesuai ketentuan kontrak."
       },
       {
         "num": "04",
@@ -775,11 +775,11 @@
         "title": "Alih Serah & Kepemilikan Kode (MSA)",
         "desc": "Kepemilikan kode khusus sesuai perjanjian proyek.",
         "points": [
-          "Kode sumber khusus & dokumentasi teknis",
-          "Kepemilikan kode khusus sesuai ketentuan MSA",
+          "Kepemilikan kode khusus & dokumentasi teknis",
+          "Alih serah repositori sesuai kontrak MSA",
           "Sesi alih serah & pelatihan penggunaan"
         ],
-        "deliverable": "Kode sumber khusus sesuai ruang lingkup MSA (di luar lisensi pihak ketiga dan pustaka prabangun Sundawa), dokumentasi teknis, serta panduan deployment."
+        "deliverable": "Kode sumber khusus, repositori proyek, dokumentasi teknis, serta panduan deployment sesuai ketentuan MSA (di luar lisensi pihak ketiga/OSS dan pustaka prabangun Sundawa)."
       },
       {
         "num": "06",
@@ -803,7 +803,7 @@
       {
         "icon": "🔐",
         "title": "Kepemilikan Kode (MSA)",
-        "desc": "Kode sumber khusus proyek dan dokumentasi diserahkan kepada klien sesuai ketentuan MSA (di luar lisensi pihak ketiga/open-source dan pustaka prabangun)."
+        "desc": "Kode sumber khusus proyek, hak akses repositori saat serah terima, dan dokumentasi diserahkan sesuai ketentuan MSA (di luar lisensi pihak ketiga/open-source dan pustaka prabangun)."
       },
       {
         "icon": "📄",
@@ -817,19 +817,19 @@
       }
     ],
     "contactCta": "Siap mendiskusikan kebutuhan proyek Anda?",
-    "contactButton": "Hubungi Kami",
+    "contactButton": "Jadwalkan Konsultasi",
     "deliverableLabel": "Yang Anda terima:"
   },
   "blog": {
     "navBack": "Kembali",
-    "navTitle": "Artikel Blog",
+    "navTitle": "Artikel & Wawasan",
     "eyebrow": "Insight & Artikel",
     "title": "Dari Blog Kami",
-    "subtitle": "Wawasan seputar teknologi, development, dan transformasi digital.",
+    "subtitle": "Wawasan seputar teknologi, pengembangan sistem, dan transformasi digital.",
     "readMore": "Baca Selengkapnya",
     "viewAll": "Lihat Semua Artikel",
-    "backToBlog": "Kembali ke Blog",
-    "empty": "Belum ada artikel blog saat ini. Nantikan update berikutnya!",
+    "backToBlog": "Kembali ke Artikel",
+    "empty": "Belum ada artikel yang dipublikasikan saat ini.",
     "searchPlaceholder": "Cari artikel...",
     "searchNoResults": "Tidak ada hasil untuk \"{query}\"",
     "searchResultsCount": "{count} hasil untuk \"{query}\"",
@@ -844,10 +844,10 @@
   },
   "portfolio": {
     "navBack": "Kembali",
-    "navTitle": "Portfolio Proyek",
+    "navTitle": "Portofolio Proyek",
     "eyebrow": "Karya Pilihan",
     "title": "Proyek yang Telah Kami Bangun",
-    "subtitle": "Setiap proyek adalah cerita kolaborasi, tantangan unik, dan solusi yang dirancang khusus untuk kebutuhan klien.",
+    "subtitle": "Setiap proyek menggambarkan kolaborasi rekayasa, tantangan operasional, dan solusi yang dirancang sesuai kebutuhan klien.",
     "empty": "Belum ada proyek yang ditampilkan.",
     "viewProject": "Lihat Proyek",
     "confidential": "Rahasia",
@@ -855,7 +855,7 @@
     "architecture": "Arsitektur",
     "role": "Peran Kami",
     "impact": "Dampak",
-    "backToPortfolio": "Kembali ke Portfolio",
+    "backToPortfolio": "Kembali ke Portofolio",
     "ctaEyebrow": "Konsultasi & Transformasi",
     "ctaTitle": "Memiliki Kebutuhan Proyek Serupa?",
     "ctaDacarTitle": "Siap Membangun Platform Distribusi atau Integrasi Data?",
@@ -905,15 +905,15 @@
     "addressValue": "Bandung, Jawa Barat, Indonesia",
     "downloadCompanyProfile": "Unduh Company Profile (PDF)",
     "companyProfileDesc": "Profil legal PT, kapabilitas layanan, proyek rujukan, dan kontak pengadaan dalam satu dokumen ringkas.",
-    "submitDirect": "Kirim Brief Proyek",
+    "submitDirect": "Kirim Permintaan Konsultasi",
     "submitWhatsApp": "Kirim Cepat via WhatsApp",
-    "submitDirectSubmitting": "Mengirim Brief Proyek...",
-    "directSuccessTitle": "Brief Proyek Berhasil Diterima",
-    "directSuccessDesc": "Terima kasih telah mempercayakan kebutuhan Anda kepada Sundawa. Tim konsultan & rekayasa kami sedang meninjau detail brief Anda dan akan menghubungi Anda via email dalam 1x24 jam kerja.",
+    "submitDirectSubmitting": "Mengirim Permintaan...",
+    "directSuccessTitle": "Permintaan Konsultasi Berhasil Diterima",
+    "directSuccessDesc": "Terima kasih telah menghubungi Sundawa. Tim arsitek & konsultan kami sedang meninjau detail kebutuhan Anda dan akan membalas via email dalam 1x24 jam kerja.",
     "directSuccessOrWa": "Butuh diskusi cepat hari ini?",
     "directSuccessWaButton": "Buka Chat WhatsApp Langsung",
-    "directSuccessReset": "Kirim Brief Lainnya",
-    "errorDirect": "Terjadi kendala saat mengirimkan brief. Silakan coba lagi atau gunakan tombol WhatsApp di bawah.",
+    "directSuccessReset": "Kirim Permintaan Lainnya",
+    "errorDirect": "Terjadi kendala saat mengirimkan pesan. Silakan coba lagi atau gunakan tombol WhatsApp di bawah.",
     "marketingOptIn": "Opsional: Saya bersedia menerima insight arsitektur dan pembaruan layanan B2B dari Sundawa Teknologi (dapat berhenti kapan saja).",
     "privacyNoticePrefix": "Data yang Anda kirimkan digunakan semata-mata untuk menanggapi permintaan konsultasi Anda (masa retensi standar 12 bulan) sesuai",
     "privacyLinkLabel": "Kebijakan Privasi",
@@ -956,8 +956,8 @@
     "aboutP1": "PT Sundawa Teknologi Indonesia adalah perusahaan rekayasa teknologi asal Bandung yang merancang dan mengembangkan aplikasi, sistem informasi, dan platform digital misi-kritis untuk korporasi, institusi pemerintah, dan organisasi berskala luas.",
     "aboutP2": "Sundawa dibangun untuk menjembatani kebutuhan rekayasa perangkat lunak yang kompleks dengan keandalan operasional klien. Proyek dijalankan melalui komunikasi terstruktur bersama jajaran teknis senior, cakupan biaya dan jadwal yang jelas, dokumentasi arsitektur menyeluruh, serta akuntabilitas pemeliharaan jangka panjang.",
     "subtitle": "PT Sundawa Teknologi Indonesia adalah perusahaan teknologi yang merancang dan mengembangkan aplikasi, website, dan sistem informasi untuk kebutuhan bisnis dan organisasi. Kami membantu klien menerjemahkan proses operasional menjadi sistem perangkat lunak yang andal dan dipakai langsung oleh tim mereka setiap hari.",
-    "heroCtaPrimary": "Jadwalkan Diskusi Proyek",
-    "heroCtaSecondary": "Jelajahi Produk & Case Studies",
+    "heroCtaPrimary": "Jadwalkan Konsultasi",
+    "heroCtaSecondary": "Jelajahi Produk & Studi Kasus",
     "studioCard": {
       "badge": "Engineering Studio · Bandung, ID",
       "title": "Arsitektur Berpresisi Tinggi untuk Sistem Misi-Kritis",
@@ -977,8 +977,8 @@
           "desc": "Perjanjian kerahasiaan (NDA) standar tersedia sejak diskusi awal untuk melindungi data sensitif perusahaan maupun instansi."
         },
         {
-          "title": "Kepemilikan Penuh Kode Khusus & HKI",
-          "desc": "Kode sumber khusus proyek, repositori, dan dokumentasi teknis diserahkan penuh kepada klien sesuai kontrak MSA (tidak termasuk lisensi pihak ketiga/open-source dan pustaka prabangun Sundawa), dengan arsitektur terbuka yang meminimalkan ketergantungan vendor."
+          "title": "Kepemilikan Kode Khusus & HKI (MSA)",
+          "desc": "Kode sumber khusus proyek dan dokumentasi teknis diserahkan sesuai ketentuan MSA (di luar lisensi pihak ketiga/open-source dan pustaka prabangun Sundawa), dengan hak akses repositori diatur dalam kontrak proyek."
         },
         {
           "title": "Opsi On-Premise DC/DRC & Cloud Lokal",
@@ -987,28 +987,56 @@
       ]
     },
     "criticalSectors": {
-      "label": "Pengalaman Lintas Sektor Kritis",
-      "ctaPortfolio": "Lihat Rekam Jejak Proyek",
+      "label": "Proyek Klien Terdeliver",
+      "heading": "Rekam Jejak Sistem Lintas Sektor Kritis",
+      "ctaPortfolio": "Lihat Portofolio Proyek",
       "items": [
         {
           "sector": "Perbankan & Pembayaran",
-          "proof": "LAKUPANDAI Agent Banking, PPOB & Layanan EDC"
+          "proof": "Platform PPOB Multi-Layanan, Aplikasi Agen EDC (NDA) & Pembayaran Digital"
         },
         {
           "sector": "Pemerintahan & Sektor Publik",
-          "proof": "E-Office, AHU Rebuild & Portal Inventarisasi Kesehatan Terproteksi"
+          "proof": "Implementasi E-Office Persuratan & Modernisasi Layanan Web Publik (AHU Rebuild)"
         },
         {
           "sector": "Layanan Kesehatan",
-          "proof": "Website Resmi & Pengelolaan Konten CMS (Oetomo Hospital)"
+          "proof": "Website Institusi & Pengelolaan Konten CMS (Oetomo Hospital Website)"
         },
         {
           "sector": "Organisasi Internasional",
-          "proof": "Platform Distribusi Dana DACAR by UNDP"
+          "proof": "Kontribusi Ekosistem Lintas Platform Distribusi Dana DACAR by UNDP"
         },
         {
-          "sector": "Energi, Kelistrikan & ESG",
-          "proof": "Nawasanga Anti-Fraud & Scope 1 ESG, Sistem Kelistrikan"
+          "sector": "Utilitas & Layanan Publik",
+          "proof": "Aplikasi Permohonan Layanan Kelistrikan Digital (EHR) & Penagihan"
+        }
+      ]
+    },
+    "architectureShowcases": {
+      "label": "Demonstrasi Arsitektur & Inisiatif Produk",
+      "heading": "Platform Internal & Showcase Kapabilitas Teknis",
+      "ctaProducts": "Lihat Ekosistem Produk",
+      "items": [
+        {
+          "badge": "Showcase Arsitektur",
+          "title": "LAKUPANDAI Agent Banking",
+          "desc": "Rancangan arsitektur 3 lapis Control by Design untuk aplikasi agen bank, Maker-Checker, dan adaptor ISO 8583/20022."
+        },
+        {
+          "badge": "Portal Akses Tertutup",
+          "title": "SI-GEOMEDIK",
+          "desc": "Showcase portal geospasial sumber daya kesehatan berakses tertutup dengan otorisasi RBAC 3 tingkat dan identitas klien terlindungi."
+        },
+        {
+          "badge": "Model Alur Kerja",
+          "title": "Nawasanga ESG & BBM Armada",
+          "desc": "Showcase pemodelan pengawasan BBM armada (OCR + geofence) dan penyusunan laporan emisi GRK Scope 1 IPCC Tier-2."
+        },
+        {
+          "badge": "Platform Operasional",
+          "title": "SUNDAWA People HRIS",
+          "desc": "Sistem pengelolaan SDM, sinkronisasi presensi biometrik, dan penggajian multi-cabang dengan kontrol akses RBAC."
         }
       ]
     },
@@ -1320,7 +1348,7 @@
               "desc": "Menentukan konektor API atau webhook prioritas dengan risiko disrupsi operasional terendah dan return on investment (ROI) paling cepat."
             }
           ],
-          "cta": "Jadwalkan Diskusi Integrasi 30 Menit"
+          "cta": "Jadwalkan Konsultasi"
         }
       },
       "custom": {
@@ -1427,7 +1455,7 @@
           "pdfUrl": "https://rgustara.my.id/rady-gustara-portfolio.pdf",
           "pdfLabel": "Unduh Portofolio PDF",
           "separationNote": "Layanan Desain Visual & Produksi Kreatif ini berada di bawah ekosistem layanan Sundawa dengan showcase khusus di rgustara.my.id. Anda dapat menelusuri katalog karya interaktif, perbandingan olah warna RAW ke Color Graded, serta rekam jejak produksi visual langsung melalui portal tersebut atau berkonsultasi bersama tim Sundawa.",
-          "clientsLabel": "Rekam Jejak Produksi Visual (17+ Brand & Korporasi Terverifikasi)",
+          "clientsLabel": "Pilihan Klien Produksi Visual",
           "verifiedClients": [
             "Telkom Indonesia",
             "PT Garuda Food Indonesia (ACS Aerofood)",
@@ -1480,7 +1508,7 @@
       "description": "Wawasan seputar modernisasi sistem, otomatisasi alur kerja, integrasi data, dan pengembangan software dari tim Sundawa Teknologi."
     },
     "portfolio": {
-      "title": "Portfolio Proyek",
+      "title": "Portofolio Proyek",
       "description": "Lihat proyek modernisasi sistem, otomatisasi, dan integrasi data yang telah kami selesaikan untuk berbagai klien di Indonesia."
     },
     "contact": {
@@ -1496,12 +1524,12 @@
       "description": "Jasa modernisasi sistem legacy, integrasi ERP & API, otomatisasi proses bisnis, pengembangan aplikasi custom, dan managed software engineering."
     },
     "products": {
-      "title": "Produk Sundawa & Case Studies",
-      "description": "Eksplorasi produk ekosistem Sundawa: Sewaka, LAKUPANDAI, Vellumia, SI-GEOMEDIK, Nawasanga, dan Abo Rent Car beserta studi kasusnya."
+      "title": "Produk Sundawa & Studi Kasus",
+      "description": "Eksplorasi produk & showcase Sundawa: Sewaka, LAKUPANDAI, Vellumia, SI-GEOMEDIK, Nawasanga, Abo Rent Car, dan SUNDAWA People."
     },
     "trustCenter": {
       "title": "Trust Center & Keamanan Enterprise — SSDLC & Tata Kelola",
-      "description": "Praktik keamanan informasi, SSDLC, QA, kepemilikan IP penuh, NDA, serta keselarasan ISO 27001, OWASP, & COBIT 2019 di Sundawa Teknologi."
+      "description": "Praktik keamanan, SSDLC, QA, kepemilikan IP sesuai MSA, NDA, serta keselarasan ISO 27001, OWASP ASVS 5.0.0, & COBIT 2019."
     },
     "assessment": {
       "title": "Diagnostik Kesehatan Sistem — Evaluasi Risiko Enterprise",
@@ -1562,11 +1590,11 @@
     "label": "Ekosistem Produk Enterprise",
     "homeHeading1": "4 Platform Enterprise",
     "homeHeading2": "Unggulan",
-    "homeSub": "Selain rekayasa sistem khusus untuk klien, Sundawa merancang dan mengoperasikan platform enterprise untuk perbankan, kesehatan strategis, ESG armada, dan operasional SDM skala besar.",
-    "homeEcosystemNote": "Ingin melihat seluruh 7 produk Sundawa termasuk platform SaaS & mobilitas (Sewaka, Vellumia, Abo Rent Car)?",
-    "heading1": "7 Produk & Inisiatif",
+    "homeSub": "Platform internal dan showcase arsitektur untuk perbankan, kesehatan, armada ESG, dan operasional SDM.",
+    "homeEcosystemNote": "Ingin meninjau seluruh 7 produk Sundawa termasuk SaaS & mobilitas (Sewaka, Vellumia, Abo Rent Car)?",
+    "heading1": "7 Produk & Showcase",
     "heading2": "Sundawa",
-    "sub": "Selain membangun sistem khusus untuk klien, Sundawa merancang dan mengoperasikan produk SaaS, platform mobilitas, dan infrastruktur enterprise unggulan lintas industri.",
+    "sub": "Selain membangun sistem khusus untuk klien, Sundawa mengembangkan produk SaaS, platform mobilitas, serta showcase arsitektur enterprise.",
     "stats": [
       {
         "num": "7",
@@ -1583,7 +1611,7 @@
     ],
     "categories": {
       "all": "Semua Produk",
-      "enterprise": "Enterprise & Gov",
+      "enterprise": "Enterprise & Institusi",
       "saas": "SaaS & Mobilitas"
     },
     "statuses": {
@@ -1594,26 +1622,26 @@
       "livePlatform": "Platform Mobilitas Khusus"
     },
     "actions": {
-      "viewCaseStudy": "Lihat Case Study",
-      "visitSite": "Lihat Showcase / Portal",
-      "fullDetail": "Halaman Detail",
+      "viewCaseStudy": "Lihat Studi Kasus",
+      "visitSite": "Buka Showcase / Portal",
+      "fullDetail": "Detail Lengkap",
       "close": "Tutup",
       "backToProducts": "Kembali ke Produk",
       "inspectSelectedCaseStudy": "Baca Studi Kasus",
       "viewAllProducts": "Lihat Semua Produk Sundawa"
     },
     "caseStudySection": {
-      "eyebrow": "Case Studies & Arsitektur Produk",
+      "eyebrow": "Studi Kasus & Arsitektur Produk",
       "title": "Masalah, Arsitektur & Skenario Penerapan",
-      "subtitle": "Pelajari tantangan bisnis yang diselesaikan, desain arsitektur sistem, serta skenario penerapan dari ketujuh produk ekosistem Sundawa (termasuk studi kasus showcase yang dipublikasikan pada situs masing-masing produk).",
+      "subtitle": "Pelajari tantangan bisnis yang diselesaikan, desain arsitektur sistem, serta skenario penerapan dari ketujuh produk ekosistem Sundawa.",
       "labels": {
         "subject": "Konteks & Profil Pengguna",
         "challenge": "Tantangan Bisnis",
         "solution": "Solusi & Modul Kunci",
         "architecture": "Arsitektur & Keamanan",
         "impact": "Hasil & Kapabilitas Platform",
-        "highlights": "Indikator & Sorotan Situs Produk",
-        "scenarios": "Contoh Skenario & Studi Kasus Platform",
+        "highlights": "Sorotan Kapabilitas Produk",
+        "scenarios": "Contoh Skenario Alur Kerja",
         "coreModules": "Modul Utama",
         "accessNote": "Catatan Akses",
         "liveDomain": "Domain Aktif",
@@ -1627,7 +1655,7 @@
         "name": "Sewaka",
         "sector": "WeddingTech SaaS",
         "tagline": "Kemewahan Tradisi, Keabadian Cinta",
-        "summary": "Asisten pernikahan digital untuk pernikahan adat Nusantara yang menyatukan anggaran, vendor, undangan tamu QR, dan panduan prosesi adat dalam satu workspace.",
+        "summary": "Asisten pernikahan adat Nusantara untuk mengatur anggaran, vendor, undangan QR, dan rundown prosesi.",
         "badgeMetric": "6 Modul Inti + 3 Modul Adat Nusantara",
         "modules": [
           "Task, Budget Real-Time & Vendor Tracker",
@@ -1640,24 +1668,24 @@
           "challenge": "Persiapan pernikahan adat melibatkan puluhan tahapan lintas keluarga besar (seserahan, siraman, midodareni, hingga panggih) yang kerap tersebar di beberapa aplikasi dan spreadsheet terpisah sehingga memicu selisih anggaran dan miskomunikasi jadwal.",
           "solution": "Sewaka menggabungkan 6 modul perencanaan inti (Checklist, Anggaran, Vendor, Tamu & QR Check-in, Timeline, Galeri) dengan 3 modul budaya (Seserahan Tracker, Cultural Rundown, Ensiklopedia Budaya).",
           "architecture": "Aplikasi web dengan autentikasi Email/Google, Row-Level Security (RLS) untuk isolasi ruang kerja pasangan dan keluarga, serta pelacakan progres persiapan dan alokasi anggaran terpadu.",
-          "impact": "Menyatukan manajemen vendor, anggaran, QR tamu, dan rundown adat dalam satu workspace. Skenario berikut merupakan ilustrasi alur kerja (bukan klaim audit hasil klien) sebagaimana ditampilkan pada showcase Sewaka.",
+          "impact": "Menyatukan manajemen vendor, anggaran, undangan tamu QR, dan panduan prosesi adat ke dalam satu workspace kolaboratif.",
           "highlights": [
-            "[Ilustrasi Skenario] Penyusunan daftar tugas adat lebih terstruktur",
-            "[Ilustrasi Skenario] Kontrol anggaran dan pembayaran vendor dalam satu portal",
-            "[Ilustrasi Skenario] Rundown prosesi terpusat untuk keluarga & vendor"
+            "Penyusunan checklist dan tahapan tugas adat terstruktur",
+            "Kontrol alokasi anggaran serta pencatatan vendor dalam satu portal",
+            "Rundown prosesi terpusat untuk koordinasi keluarga dan vendor"
           ],
           "scenarios": [
             {
-              "title": "Skenario Pernikahan Adat Jawa (Ilustrasi)",
-              "outcome": "[Ilustrasi Skenario] Mengonsolidasikan daftar seserahan dan jadwal keluarga dalam satu checklist kolaboratif."
+              "title": "Persiapan Pernikahan Adat Jawa",
+              "outcome": "Mengonsolidasikan daftar seserahan dan jadwal keluarga dalam satu checklist kolaboratif."
             },
             {
-              "title": "Skenario Kontrol Anggaran & Vendor (Ilustrasi)",
-              "outcome": "[Ilustrasi Skenario] Memantau alokasi anggaran dan perbandingan vendor dalam satu dasbor terpusat."
+              "title": "Kontrol Anggaran & Vendor",
+              "outcome": "Memantau alokasi anggaran dan perbandingan vendor dalam satu dasbor terpusat."
             },
             {
-              "title": "Skenario Koordinasi Hari-H Adat Sunda (Ilustrasi)",
-              "outcome": "[Ilustrasi Skenario] Seluruh susunan acara adat tersinkronisasi antara keluarga dan koordinator."
+              "title": "Koordinasi Hari-H Adat Sunda",
+              "outcome": "Seluruh susunan acara adat tersinkronisasi antara keluarga dan koordinator."
             }
           ]
         }
@@ -1666,7 +1694,7 @@
         "name": "LAKUPANDAI by Sundawa",
         "sector": "Arsitektur Perbankan Keagenan",
         "tagline": "Showcase Kapabilitas & Skenario Penerapan Sistem Perbankan",
-        "summary": "Showcase arsitektur keagenan perbankan untuk bank komersial, BPD, dan BPR: aplikasi agen, persetujuan Maker-Checker, rekonsiliasi 4-arah, dan adaptor core banking on-premise.",
+        "summary": "Showcase arsitektur keagenan bank dengan aplikasi agen, kontrol Maker-Checker, rekonsiliasi 4-arah, dan adaptor core banking.",
         "badgeMetric": "Showcase Arsitektur Perbankan (Opsi On-Premise)",
         "modules": [
           "Aplikasi Agen Mobile + Pengikatan Perangkat",
@@ -1705,10 +1733,10 @@
         "name": "Vellumia",
         "sector": "Penerbitan Digital",
         "tagline": "Where every story is written to be kept.",
-        "summary": "Prototipe platform baca cerita berseri berbahasa Indonesia bebas iklan berbasis model langganan langsung per penulis, filter genre, dan pembaca panel vertikal.",
+        "summary": "Prototipe platform baca cerita berseri bebas iklan dengan langganan per penulis dan filter 18 genre.",
         "badgeMetric": "Prototipe Publik · Model Langganan Kreator",
         "modules": [
-          "Simulasi Langganan Langsung per Penulis",
+          "Alur Prototipe Langganan per Penulis",
           "Eksplorasi 18 Genre & Kalender Rilis",
           "Pembaca Episode Panel Vertikal",
           "Gerbang Verifikasi Usia 18+ & Akses Pelanggan"
@@ -1716,7 +1744,7 @@
         "caseStudy": {
           "subject": "Pembaca fiksi serial berbahasa Indonesia & penulis independen",
           "challenge": "Penulis cerita serial independen kerap bergantung pada pendapatan iklan yang mengganggu pengalaman baca, sementara pembaca mencari tata letak bersih dan batas konten dewasa 18+.",
-          "solution": "Vellumia mendemonstrasikan katalog penemuan cerita (18 filter genre, kalender rilis, direktori penulis) yang terhubung ke pembaca panel vertikal serta simulasi langganan langsung ke kreator.",
+          "solution": "Vellumia mendemonstrasikan katalog penemuan cerita (18 filter genre, kalender rilis, direktori penulis) yang terhubung ke pembaca panel vertikal serta alur langganan langsung ke kreator.",
           "architecture": "Aplikasi web dengan panel baca vertikal, gerbang verifikasi usia 18+, dan pembatasan konten pelanggan kreator (dioperasikan sebagai prototipe inisiatif publik).",
           "impact": "Mengilustrasikan alur produk monetisasi langsung kepada penulis tanpa gangguan iklan serta keterlibatan pembaca dalam satu antarmuka.",
           "highlights": [
@@ -1740,9 +1768,9 @@
         "name": "SI-GEOMEDIK",
         "sector": "Manajemen Sumber Daya Kesehatan Terproteksi",
         "tagline": "Sistem Informasi Geospasial & Inventarisasi Sumber Daya Kesehatan",
-        "summary": "Showcase portal informasi geospasial berakses tertutup untuk inventarisasi Fasilitas Kesehatan, SDM medis, Alat Kesehatan, dan Material Kesehatan (status produksi & izin publikasi klien sedang diverifikasi).",
-        "badgeMetric": "Portal Terproteksi · Verifikasi Pemilik Tertunda",
-        "accessNote": "Portal ini berakses tertutup (login wajib) dan rincian klien tidak dipublikasikan tanpa izin tertulis. Status operasional produksi aktif sedang dalam verifikasi pemilik.",
+        "summary": "Showcase portal geospasial berakses tertutup untuk inventarisasi Faskes, SDM medis, Alkes, dan Material Kesehatan.",
+        "badgeMetric": "Portal Terproteksi · Kontrol Akses 3 Tingkat",
+        "accessNote": "Portal ini berakses tertutup (login wajib). Identitas institusi klien dijaga sesuai kewajiban kerahasiaan.",
         "modules": [
           "Inventarisasi Geospasial Faskes & SDM Medis",
           "Pengelolaan Alat Kesehatan & Material Kesehatan",
@@ -1774,35 +1802,35 @@
       },
       "nawasanga": {
         "name": "Nawasanga",
-        "sector": "Simulasi ESG & Pengawasan BBM Armada",
+        "sector": "Model ESG & Pengawasan BBM Armada",
         "tagline": "Dari semua penjuru, satu pandangan.",
-        "summary": "Platform simulasi pengawasan konsumsi solar armada (deteksi anomali OCR & geofence) dan penyusunan pelaporan emisi GRK Scope 1 (ISO 14064-1 & POJK 51).",
+        "summary": "Platform pemodelan pengawasan solar armada (OCR & geofence) dan penyusunan laporan emisi GRK Scope 1 (ISO 14064-1).",
         "badgeMetric": "Anti-Fraud Solar + Scope 1 ISO 14064 / POJK 51",
         "modules": [
           "Sentinel Anti-Fraud Solar (AI OCR + Geofence)",
           "Mesin Emisi Scope 1 IPCC Tier-2 (B35/B40)",
-          "Dossier Audit 1-Klik KAN & KLHK SIGN-SMART",
+          "Dossier Audit Terstruktur KAN & KLHK SIGN-SMART",
           "Driver Mobile PWA Offline + Webhook GPS/ERP"
         ],
         "caseStudy": {
           "subject": "Operator Armada Logistik, Pertambangan Alat Berat, Perkebunan Sawit, & Industri",
           "challenge": "Kebocoran konsumsi solar (struk tidak valid, pengisian tidak sesuai lokasi, maupun anomali tangki) meningkatkan biaya armada, sementara penyusunan inventarisasi emisi Scope 1 POJK 51 & ISO 14064 secara manual dari spreadsheet menyita waktu tim.",
           "solution": "Nawasanga menggabungkan Driver Mobile PWA (pengambilan bukti struk & odometer dengan dukungan offline) bersama AI OCR anti-fraud, geofencing titik pengisian, mesin kalkulasi Scope 1 IPCC Tier-2 (koreksi biodiesel B35/B40), dan generator kertas kerja audit.",
-          "architecture": "Platform multi-tenant dengan isolasi data Row-Level Security dan 5-level RBAC, terintegrasi ke penyedia telematika GPS (Geotab, Cartrack, EasyGo), webhook ERP (SAP/Oracle), serta OpenAPI/Swagger.",
-          "impact": "Menyatukan pelacakan transaksi SPBU, validasi OCR/geofence, dan pelaporan Scope 1 B35/B40 otomatis dalam satu alur kerja terpadu. Skenario berikut merupakan pemodelan simulasi alur kerja (bukan klaim hasil historis klien) untuk mengilustrasikan rancangan evaluasi armada.",
+          "architecture": "Platform multi-tenant dengan isolasi data Row-Level Security dan 5-level RBAC, dirancang dengan dukungan konektor telematika GPS, webhook ERP, serta kontrak OpenAPI/Swagger.",
+          "impact": "Menyatukan pelacakan transaksi SPBU, validasi OCR/geofence, dan penyusunan draf pelaporan Scope 1 B35/B40 otomatis ke dalam satu alur evaluasi armada.",
           "highlights": [
-            "[Simulasi] Pemodelan deteksi anomali konsumsi BBM dan kecocokan lokasi pengisian armada",
-            "Kalkulasi faktor emisi Scope 1 IPCC Tier-2 termasuk penyesuaian biodiesel B35/B40",
+            "Model deteksi anomali konsumsi BBM dan kecocokan geofence armada",
+            "Kalkulasi faktor emisi Scope 1 IPCC Tier-2 termasuk biodiesel B35/B40",
             "Ekspor terstruktur kertas kerja audit untuk kebutuhan KAN, POJK 51, dan KLHK SIGN-SMART"
           ],
           "scenarios": [
             {
-              "title": "Skenario Simulasi Armada Logistik (~420 Truk)",
-              "outcome": "[Simulasi Alur Kerja] Memodelkan pengurangan ketidaksesuaian struk pengisian melalui validasi AI OCR, pencocokan GPS geofence, serta penyusunan draf laporan GRK siap verifikasi."
+              "title": "Pemodelan Armada Logistik (~420 Truk)",
+              "outcome": "Memodelkan deteksi ketidaksesuaian struk pengisian melalui AI OCR, pencocokan GPS geofence, serta draf inventarisasi GRK siap tinjau."
             },
             {
-              "title": "Skenario Simulasi Alat Berat Tambang (~280 Unit)",
-              "outcome": "[Simulasi Alur Kerja] Memodelkan pencatatan pemakaian HSD di area blank-spot dengan mode offline PWA dan agregasi data pelaporan periodik SIMPEL & PROPER."
+              "title": "Pemodelan Alat Berat Tambang (~280 Unit)",
+              "outcome": "Memodelkan pencatatan pemakaian HSD di area blank-spot dengan mode offline PWA dan agregasi data pelaporan periodik SIMPEL & PROPER."
             }
           ]
         }
@@ -1811,7 +1839,7 @@
         "name": "Abo Rent Car",
         "sector": "Mobilitas & Rental Cerdas",
         "tagline": "Pilih mobil. Siap jalan.",
-        "summary": "Platform rental mobil wilayah Bandung Raya, Cimahi, dan Padalarang tanpa deposit tunai. Dilengkapi katalog 14+ unit, kalkulator biaya real-time, gratis antar-jemput Whoosh Padalarang, dan booking WhatsApp.",
+        "summary": "Platform sewa mobil wilayah Bandung Raya dan Whoosh Padalarang tanpa deposit tunai dengan kalkulator tarif langsung.",
         "badgeMetric": "Operasional Aktif · Bandung Raya",
         "modules": [
           "Katalog 14+ Armada (MPV, SUV, & City Car)",
@@ -1822,9 +1850,9 @@
         "caseStudy": {
           "subject": "Penumpang Kereta Cepat Whoosh Jakarta–Bandung, Wisatawan Keluarga, & Klien Korporat (/b2b)",
           "challenge": "Pelancong dan penyewa lokal sering terhambat keharusan deposit tunai besar, tarif weekday/weekend yang kurang transparan, serta waktu tunggu serah terima mobil yang lama ketika turun di stasiun.",
-          "solution": "Abo Rent Car mempublikasikan katalog 14 unit (2022–2024, mulai Rp275rb/hari lepas kunci atau +Rp200rb/hari plus supir) dengan syarat Tanpa Deposit Tunai (KTP & SIM), kalkulator lokasi jemput + nomor kereta Whoosh, serta konfirmasi instan WhatsApp.",
-          "architecture": "Aplikasi web konversi tinggi dengan filter kategori unit, kalkulator tarif multi-hari & preset lokasi jemput, kanal korporat /b2b, serta operasional pool 10 menit dari Stasiun Whoosh Padalarang.",
-          "impact": "Mencatat 1.200+ transaksi layanan (data operasional internal pengelola) dengan kesiapan unit terjadwal sebelum kedatangan di Stasiun Whoosh Padalarang serta verifikasi KTP/SIM sekitar 5 menit.",
+          "solution": "Abo Rent Car mempublikasikan katalog 14 unit (2022–2024, mulai Rp275rb/hari lepas kunci atau +Rp200rb/hari plus supir) dengan syarat Tanpa Deposit Tunai (KTP & SIM), kalkulator lokasi jemput + nomor kereta Whoosh, serta konfirmasi WhatsApp.",
+          "architecture": "Aplikasi web konversi dengan filter kategori unit, kalkulator tarif multi-hari & preset lokasi jemput, kanal korporat /b2b, serta operasional pool 10 menit dari Stasiun Whoosh Padalarang.",
+          "impact": "Menyediakan penjadwalan kesiapan unit sebelum kedatangan di Stasiun Whoosh Padalarang, transparansi tarif otomatis, serta pemeriksaan KTP/SIM yang ringkas saat serah terima.",
           "highlights": [
             "Sistem reservasi & kalkulator tarif transparan per rute",
             "14+ unit kendaraan operasional (2022–2024) dengan penjadwalan stasiun",
@@ -1833,7 +1861,7 @@
           "scenarios": [
             {
               "title": "Last-Mile Kedatangan Whoosh Padalarang",
-              "outcome": "Unit siap 15 menit sebelum jadwal kedatangan kereta dengan gratis antar-jemput & proses 5 menit."
+              "outcome": "Penjadwalan serah terima di stasiun sebelum waktu kedatangan kereta dengan pemeriksaan KTP dan SIM yang ringkas."
             },
             {
               "title": "Wisata Ciwidey, Pangalengan, & Kuliner",
@@ -1850,7 +1878,7 @@
         "name": "SUNDAWA People",
         "sector": "Sistem SDM & Penggajian Perusahaan",
         "tagline": "SDM, Presensi & Penggajian dalam Satu Sistem",
-        "summary": "Platform manajemen SDM dan operasional tenaga kerja untuk mengelola penggajian bertingkat, sinkronisasi presensi biometrik, penjadwalan kerja, serta portal layanan mandiri karyawan dengan kontrol akses berbasis peran.",
+        "summary": "Platform SDM untuk penggajian bertingkat, sinkronisasi presensi biometrik, jadwal kerja, dan portal mandiri karyawan.",
         "badgeMetric": "Mendukung Penerapan ISO/IEC 27001",
         "accessNote": "Aplikasi ini merupakan portal manajemen SDM berakses tertutup. Tautan mengarah ke halaman masuk resmi dengan komunikasi terenkripsi HTTPS/TLS; akses penuh hanya diperuntukkan bagi karyawan dan tim SDM berwenang.",
         "modules": [
@@ -1987,7 +2015,7 @@
         "summary": "Keamanan diintegrasikan ke dalam siklus pengembangan, bukan ditambal setelah sistem berjalan di produksi.",
         "controls": [
           "Identifikasi ancaman awal (threat modeling) untuk autentikasi, otorisasi, dan integrasi API",
-          "Verifikasi keamanan pra-rilis mengacu pada checklist OWASP ASVS v4.0 (Level 1/2 baseline) dan cakupan pengujian OWASP WSTG per batas aplikasi",
+          "Verifikasi keamanan pra-rilis mengacu pada checklist OWASP ASVS 5.0.0 (profil Level 1/2/3 berbasis risiko di V1–V17) serta cakupan OWASP WSTG per batas aplikasi",
           "Audit dependensi pihak ketiga dan kebersihan rantai pasok CI/CD",
           "Validasi input sisi server dan pencatatan jejak audit (audit trail) untuk aksi kritis"
         ]
@@ -2008,10 +2036,10 @@
         "id": "ip",
         "code": "TC-06",
         "title": "Kepemilikan Kode & Kekayaan Intelektual (IP)",
-        "summary": "Klien memegang kendali penuh atas aset digital yang dibangun tanpa ketergantungan lisensi tersembunyi.",
+        "summary": "Kepemilikan kode sumber proyek khusus dan dokumentasi teknis diatur secara tertulis dalam kontrak MSA proyek.",
         "controls": [
-          "Kepemilikan penuh atas source code khusus proyek, skema database, dan dokumentasi teknis diserahkan ke klien sesuai MSA (di luar lisensi open-source/pihak ketiga dan komponen prabangun Sundawa)",
-          "Akses repositori Git transparan sejak sprint pertama, bukan baru di akhir kontrak",
+          "Kepemilikan atas source code khusus proyek, skema database, dan dokumentasi teknis diserahkan kepada klien sesuai MSA (di luar lisensi open-source/pihak ketiga dan pustaka prabangun Sundawa)",
+          "Visibilitas dan hak akses repositori Git selama pengerjaan maupun saat serah terima mengikuti kesepakatan kontrak proyek (MSA/SOW)",
           "Dokumentasi handover operasional dan pelatihan tim internal klien sebelum serah terima",
           "Arsitektur berstandar terbuka yang dirancang meminimalkan ketergantungan vendor (vendor lock-in)"
         ]
@@ -2065,10 +2093,10 @@
           "statusLabel": "Dipetakan ke Verifikasi CI"
         },
         {
-          "framework": "OWASP ASVS v4.0 / WSTG",
-          "scope": "Keamanan Aplikasi & API",
-          "practice": "Cakupan validasi input server, proteksi sesi HMAC, rate-limit, mitigasi XSS/CSRF, dan checklist review keamanan sebelum rilis.",
-          "statusLabel": "Checklist Verifikasi Aktif"
+          "framework": "OWASP ASVS 5.0.0 / WSTG",
+          "scope": "Keamanan Aplikasi, API & Sesi (V1–V17)",
+          "practice": "Cakupan verifikasi berbasis risiko (Level 1/2/3): sanitasi & validasi input/bisnis (V1–V2), keamanan frontend/API/file upload (V3–V5), autentikasi/sesi/otorisasi (V6–V8), kriptografi/TLS (V11–V12), serta konfigurasi & SSDLC (V13–V16).",
+          "statusLabel": "Referensi Verifikasi ASVS 5.0.0"
         },
         {
           "framework": "COBIT 2019 / COBIT 7",
@@ -2111,7 +2139,7 @@
         {
           "code": "BUILD-INTEGRITY",
           "name": "Integritas Build & Uji Otomatis",
-          "desc": "Zero lint/static-analysis error, pemeriksaan tipe statis lulus, seluruh test suite terotomasi lulus, dan artefak build produksi bersih."
+          "desc": "Bebas galat lint/analisis statis, pemeriksaan tipe statis lulus, seluruh test suite terotomasi lulus, dan artefak build produksi bersih."
         }
       ]
     },
@@ -2140,7 +2168,7 @@
         {
           "title": "SOP Backup, Recovery & Handover",
           "format": "PROSEDUR OPERASIONAL",
-          "desc": "Prosedur pencadangan terenkripsi, rencana pemulihan bencana, serta daftar periksa serah terima kode sumber khusus proyek sesuai ketentuan MSA."
+          "desc": "Prosedur pencadangan terenkripsi, rencana pemulihan bencana, serta daftar periksa alih serah repositori & kode sumber khusus sesuai kontrak MSA/SOW."
         },
         {
           "title": "Template Mutual NDA & B2B DPA",
@@ -2177,7 +2205,7 @@
       "operations": {
         "label": "Efisiensi Operasional & Kepemilikan",
         "recommendationTitle": "Otomatiskan Alur Kerja Repetitif & Amankan Kepemilikan Kode",
-        "recommendationDesc": "Otomatisasi proses persetujuan dan pelaporan berulang menggunakan workflow/AI, sembari memastikan kepemilikan penuh atas repositori dan dokumentasi sistem."
+        "recommendationDesc": "Otomatiskan alur persetujuan dan pelaporan berulang menggunakan workflow/AI, sembari mengamankan hak akses repositori dan kepemilikan kode khusus sesuai kontrak MSA."
       }
     },
     "questions": {
@@ -2250,7 +2278,7 @@
           "Dipegang penuh oleh vendor lama; perusahaan tidak memiliki akses kode sumber",
           "Kode tersedia sebagian, namun tanpa dokumentasi sehingga sulit dilanjutkan",
           "Kode dimiliki perusahaan, dokumentasi sedang dirapikan",
-          "Kode sumber khusus, repositori Git, dan dokumentasi dikuasai penuh sesuai kontrak MSA"
+          "Kode sumber khusus, hak akses repositori, dan dokumentasi diatur sesuai ketentuan MSA"
         ]
       }
     },
@@ -2317,7 +2345,7 @@
       "security_access": "Tegakkan kontrol akses berbasis peran (RBAC) dan audit trail terpusat pada seluruh modul sensitif.",
       "security_recovery": "Tetapkan target RPO/RTO tertulis serta jadwalkan uji pemulihan backup terenkripsi secara berkala.",
       "operations_bottleneck": "Otomatiskan alur persetujuan dan rekonsiliasi berulang yang saat ini menghambat ekspansi transaksi.",
-      "operations_ownership": "Amankan kepemilikan penuh kode sumber, repositori Git, dan dokumentasi teknis dalam kontrak proyek."
+      "operations_ownership": "Amankan hak akses repositori, kepemilikan kode sumber khusus, skema, dan dokumentasi teknis dalam kontrak MSA proyek."
     },
     "methodology": {
       "eyebrow": "Metodologi Penilaian & Batasan Cakupan",
@@ -2399,7 +2427,7 @@
         },
         {
           "title": "Kepemilikan Kode Khusus & HKI Jelas",
-          "desc": "Kode sumber khusus proyek diserahkan penuh sesuai struktur MSA Anda dengan klien akhir (tidak termasuk lisensi pihak ketiga & pustaka prabangun)."
+          "desc": "Kode sumber khusus proyek dan alih serah repositori diatur sesuai struktur MSA dengan klien akhir (di luar lisensi pihak ketiga & pustaka prabangun)."
         },
         {
           "title": "Disiplin QA & Release Gates",
@@ -2553,7 +2581,7 @@
         "relatedServiceHref": "/trust-center",
         "relatedServiceLabel": "Lihat Standar di Trust Center",
         "checklist": [
-          "Kepemilikan penuh kode khusus proyek (di luar lisensi pihak ketiga/komponen prabangun) & akses Git transparan",
+          "Kepemilikan kode sumber khusus proyek (di luar lisensi pihak ketiga/komponen prabangun) & ketentuan akses Git dalam kontrak",
           "Kesediaan menandatangani Mutual NDA sebelum sesi discovery dimulai",
           "Rekam jejak sistem produksi terverifikasi (Masalah, Arsitektur, dan Hasil Kerja)",
           "Keberadaan proses QA otomatis, pemeriksaan tipe statis ketat, dan gerbang mutu rilis (CI/CD)",
@@ -2602,7 +2630,7 @@
       "cta": "Hitung Biaya Sistem Lama"
     },
     "trustStrip": {
-      "text": "Seluruh penjajakan dilindungi opsi Mutual NDA, kepemilikan penuh kode khusus proyek (sesuai MSA), dan kontrol rekayasa selaras ISO 27001 & OWASP.",
+      "text": "Seluruh penjajakan dilindungi opsi Mutual NDA, kepemilikan kode khusus sesuai MSA, serta kontrol rekayasa selaras ISO 27001 & OWASP ASVS 5.0.0.",
       "cta": "Buka Trust Center & Keamanan"
     }
   },
@@ -3008,7 +3036,7 @@
           "id": "case-studies-nda",
           "heading": "Kerahasiaan Studi Kasus & Metrik",
           "paragraphs": [
-            "Beberapa identitas klien atau instansi (seperti implementasi pada sektor pertahanan dan pemerintahan) dianonimkan secara sengaja demi menghormati kewajiban kerahasiaan (NDA). Setiap metrik pengujian internal atau simulasi model diberi label konteks secara transparan."
+            "Beberapa identitas klien atau instansi (seperti implementasi pada sektor publik dan institusi enterprise) dianonimkan secara sengaja demi menghormati kewajiban kerahasiaan (NDA). Setiap metrik pengujian internal atau simulasi model diberi label konteks secara transparan."
           ]
         }
       ]
@@ -3140,7 +3168,7 @@
       "problemCol": "Tantangan Operasional",
       "architectureCol": "Pendekatan Arsitektur Sundawa",
       "proofEyebrow": "Referensi Rekam Jejak & Ekosistem",
-      "ctaConsult": "Jadwalkan Diskusi Arsitektur",
+      "ctaConsult": "Jadwalkan Konsultasi",
       "ctaWhatsapp": "Diskusi via WhatsApp",
       "whatsappTemplate": "Halo tim Sundawa, kami dari sektor {sector} ingin menjadwalkan diskusi arsitektur sistem dan modernisasi.",
       "sectorNavAria": "Navigasi antar sektor industri",
@@ -3167,7 +3195,7 @@
           },
           {
             "challenge": "Kebutuhan deployment di infrastruktur privat bank yang tidak mengizinkan penyimpanan data di public cloud.",
-            "architecture": "Arsitektur container siap on-premise (RHEL/OpenShift) dengan enkripsi TLS 1.3, isolasi rahasia, dan dokumentasi serah terima lengkap."
+            "architecture": "Arsitektur container siap on-premise (RHEL/OpenShift) dengan enkripsi HTTPS/TLS sesuai kebijakan keamanan infrastruktur, isolasi rahasia, dan dokumentasi serah terima lengkap."
           }
         ],
         "deliverables": [
@@ -3276,7 +3304,7 @@
           "Dukungan Stabilisasi & Managed Engineering Berkelanjutan"
         ],
         "proofTitle": "Rekam Jejak: Oetomo Hospital Website & Arsitektur Portal Kesehatan Terproteksi",
-        "proofSummary": "Pengalaman membangun website CMS Oetomo Hospital serta rancangan portal geospasial sumber daya kesehatan berakses tertutup (status izin publikasi tervalidasi terpisah).",
+        "proofSummary": "Pengalaman membangun website CMS Oetomo Hospital serta rancangan arsitektur portal geospasial sumber daya kesehatan berakses tertutup.",
         "proofCta": "Lihat Portofolio Kesehatan",
         "secondaryProofCta": "Tinjau Pusat Keamanan"
       },
@@ -3319,7 +3347,7 @@
         "headline": "Platform Operasional Lapangan & Distribusi Digital Berstandar Akuntabilitas Internasional",
         "summary": "Bermitra dengan lembaga internasional, program pembangunan, dan mitra konsultan global untuk membangun ekosistem aplikasi lintas platform yang transparan dan siap diaudit.",
         "typicalSystems": "Platform Distribusi Dana Tunai Digital, Aplikasi Mobile Petugas Lapangan, Portal Backoffice & Audit Transaksi.",
-        "deploymentModel": "Cloud Berstandar Internasional (Multi-Region / Enkripsi Penuh) & Dukungan Offline-Resilient.",
+        "deploymentModel": "Cloud Terstandar (Deploy Terkelola) & Arsitektur Mobile Tahan Medan.",
         "governanceFocus": "Pencegahan duplikasi transaksi, validasi identitas penerima, transparansi jejak audit, serta kolaborasi lintas zona waktu.",
         "challengePairs": [
           {
@@ -3337,13 +3365,13 @@
         ],
         "deliverables": [
           "Aplikasi Mobile Petugas Lapangan & Portal Backoffice Admin",
-          "Arsitektur Backend Terenkripsi dengan Audit Trail Penuh",
+          "Arsitektur Backend Terproteksi dengan Audit Trail Lengkap",
           "Dokumentasi Teknis & Keamanan Berbahasa Inggris",
           "Dukungan Co-Delivery bersama Tim Program Internasional"
         ],
         "proofTitle": "Rekam Jejak: DACAR by UNDP (Platform Distribusi Dana Tunai Digital)",
         "proofSummary": "Sundawa berkontribusi dalam pengembangan ekosistem lintas platform DACAR untuk UNDP (United Nations Development Programme) melalui manajemen proyek, analisis sistem, UI/UX, rekayasa web/mobile/backend, QA, dan DevOps.",
-        "proofCta": "Lihat Portfolio DACAR by UNDP",
+        "proofCta": "Lihat Portofolio DACAR by UNDP",
         "secondaryProofCta": "Pelajari Program Kemitraan"
       }
     }
@@ -3635,31 +3663,31 @@
     }
   },
   "roleRouting": {
-    "eyebrow": "Jalur Cepat Berdasarkan Peran",
-    "heading": "Pilih pintu masuk sesuai prioritas organisasi Anda",
-    "sub": "Langsung menuju alat diagnostik, estimasi biaya, katalog layanan, atau kemitraan tanpa menelusuri seluruh halaman.",
+    "eyebrow": "Navigasi Berdasarkan Peran",
+    "heading": "Mulai sesuai fokus peran Anda",
+    "sub": "Akses cepat perangkat diagnostik, estimasi biaya, layanan engineering, atau program kemitraan.",
     "items": [
       {
         "role": "CTO / IT Manager",
-        "intent": "Evaluasi risiko arsitektur legacy, integrasi API, dan kesiapan keamanan sistem dalam 2 menit.",
+        "intent": "Evaluasi risiko arsitektur lama, integrasi API, dan kesiapan keamanan dalam 2 menit.",
         "cta": "Cek Kesehatan Sistem",
         "href": "/assessment"
       },
       {
         "role": "COO / Operasional",
-        "intent": "Pelajari solusi modernisasi bertahap, sinkronisasi ERP, dan otomatisasi alur kerja lintas divisi.",
-        "cta": "Telusuri Layanan",
+        "intent": "Telusuri layanan modernisasi, sinkronisasi ERP, dan otomatisasi alur kerja.",
+        "cta": "Lihat Layanan",
         "href": "/services"
       },
       {
-        "role": "CEO / CFO / Pemilik",
-        "intent": "Hitung beban biaya tahunan akibat proses manual, sistem lambat, dan perawatan aplikasi lama.",
+        "role": "CEO / CFO",
+        "intent": "Hitung beban biaya tahunan akibat proses manual dan pemeliharaan sistem lama.",
         "cta": "Hitung Biaya Inefisiensi",
         "href": "/calculator"
       },
       {
-        "role": "Konsultan & Mitra B2B",
-        "intent": "Jalin kolaborasi co-delivery teknologi atau kemitraan bisnis berbasis kinerja bersama Sundawa.",
+        "role": "Mitra B2B",
+        "intent": "Kolaborasi co-delivery teknologi atau kemitraan bisnis berbasis kinerja bersama Sundawa.",
         "cta": "Program Kemitraan",
         "href": "/partners/business"
       }
