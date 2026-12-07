@@ -7,10 +7,8 @@ import {
     BlogSection,
     DemandToolsSection,
     FeaturedProjectsSection,
-    FinalCtaSection,
     HeroSection,
     ParticleField,
-    ProblemSection,
     RoleRoutingSection,
     ServicesSection,
     ValuesSection,
@@ -40,8 +38,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <RoleRoutingSection />
                 <FeaturedProjectsSection />
                 <div className="section-line" />
-                <ProblemSection />
-                <div className="section-line" />
                 <ServicesSection />
                 <ProductsSection />
                 <div className="section-line" />
@@ -56,7 +52,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <ObjectionsSection />
                 <BlogSection />
                 <div className="section-line" />
-                <FinalCtaSection />
                 <ContactSection />
             </div>
         </main>

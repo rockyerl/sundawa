@@ -16,20 +16,20 @@
       "company": "Perusahaan"
     },
     "items": {
-      "servicesTitle": "Layanan Engineering",
-      "servicesDesc": "Modernisasi sistem lama, AI, integrasi ERP & platform khusus",
+      "servicesTitle": "Layanan Rekayasa Sistem",
+      "servicesDesc": "Modernisasi sistem lama, otomatisasi alur kerja, integrasi ERP & platform khusus",
       "processTitle": "Proses Kerja",
-      "processDesc": "6 tahap transparansi sprint & alih serah kepemilikan penuh",
-      "outsourceTitle": "Kalkulator Alih Daya IT",
-      "outsourceDesc": "Estimasi biaya tim developer, QA, DevOps & IT Manager",
-      "techTitle": "Stack Teknologi",
-      "techDesc": "Rangkaian teknologi inti yang kami kuasai di produksi",
-      "allProductsTitle": "Semua Produk & Case Studies",
-      "allProductsDesc": "Eksplorasi 7 produk ekosistem SaaS, mobilitas & enterprise Sundawa",
-      "portfolioTitle": "Portfolio Proyek Klien",
-      "portfolioDesc": "Studi kasus sistem klien lintas perbankan, kesehatan & publik",
-      "blogTitle": "Artikel & Insight",
-      "blogDesc": "Wawasan seputar arsitektur sistem & transformasi digital",
+      "processDesc": "6 tahap terstruktur & serah terima kode khusus sesuai MSA",
+      "outsourceTitle": "Kalkulator Tim Teknis",
+      "outsourceDesc": "Estimasi biaya tim pengembang, QA, DevOps & manajer TI",
+      "techTitle": "Teknologi Inti",
+      "techDesc": "Rangkaian teknologi yang dievaluasi dan digunakan untuk pengembangan sistem",
+      "allProductsTitle": "Produk & Studi Kasus",
+      "allProductsDesc": "Eksplorasi 7 produk dan inisiatif platform Sundawa",
+      "portfolioTitle": "Portofolio Proyek Klien",
+      "portfolioDesc": "Studi kasus sistem klien lintas perbankan, kesehatan & sektor publik",
+      "blogTitle": "Artikel & Wawasan",
+      "blogDesc": "Wawasan seputar arsitektur sistem & modernisasi perangkat lunak",
       "aboutTitle": "Tentang Sundawa",
       "aboutDesc": "Profil PT Sundawa Teknologi Indonesia, visi misi & pimpinan",
       "valuesTitle": "Transformasi Operasional",
@@ -37,36 +37,36 @@
       "assessmentTitle": "Diagnostik Kesehatan Sistem",
       "assessmentDesc": "Diagnostik 2 menit untuk mengukur risiko legacy, integrasi & keamanan",
       "calculatorTitle": "Kalkulator Biaya Sistem Lama",
-      "calculatorDesc": "Hitung potensi kebocoran kerja manual, downtime & maintenance tahunan",
-      "resourcesTitle": "Pusat Panduan Enterprise",
-      "resourcesDesc": "Checklist modernisasi ERP, playbook integrasi & evaluasi vendor IT",
-      "trustCenterTitle": "Trust Center & Keamanan",
-      "trustCenterDesc": "Keamanan informasi, tata kelola SSDLC, NDA & kepemilikan kode penuh",
+      "calculatorDesc": "Hitung estimasi beban kerja manual, gangguan operasional & pemeliharaan tahunan",
+      "resourcesTitle": "Pusat Panduan Perusahaan",
+      "resourcesDesc": "Checklist modernisasi ERP, panduan integrasi & evaluasi vendor TI",
+      "trustCenterTitle": "Pusat Keamanan & Tata Kelola",
+      "trustCenterDesc": "Keamanan informasi, tata kelola SSDLC, NDA & kepemilikan kode sesuai MSA",
       "partnersTitle": "Kemitraan Teknologi",
-      "partnersDesc": "Konsultansi, integrasi sistem & co-delivery",
-      "industriesTitle": "Solusi per Industri",
+      "partnersDesc": "Konsultansi, integrasi sistem & kolaborasi pengembangan",
+      "industriesTitle": "Solusi Sektor Industri",
       "industriesDesc": "Arsitektur khusus Perbankan, Manufaktur, Logistik, Kesehatan & Publik",
       "businessPartnersTitle": "Program Kemitraan Bisnis",
-      "businessPartnersDesc": "Referral, business development & sales B2B"
+      "businessPartnersDesc": "Rujukan mitra, pengembangan bisnis & kemitraan B2B"
     }
   },
   "hero": {
     "badge": "Enterprise IT Services & Software Engineering",
-    "line1": "Rekayasa software enterprise,",
-    "line2": "modernisasi sistem,",
-    "line3": "dan integrasi operasional",
+    "line1": "Bangun & modernisasi",
+    "line2": "sistem bisnis Anda",
+    "line3": "",
     "line4": "",
     "sub": "PT Sundawa Teknologi Indonesia merancang aplikasi bisnis khusus, memodernisasi sistem lama secara bertahap, serta menghubungkan ERP dan alur data perusahaan tanpa mengganggu sistem yang masih berjalan baik.",
-    "ctaServices": "Diskusikan Proyek Anda",
+    "ctaServices": "Jadwalkan Konsultasi",
     "ctaAbout": "Lihat Studi Kasus",
     "scroll": "Scroll",
-    "proof": "Bukti Pengerjaan",
-    "proofDacar": "DACAR by UNDP (Distribusi Bantuan Digital)",
-    "proofEoffice": "E-Office (Administrasi Terintegrasi)",
+    "proof": "Rekam Jejak Proyek",
+    "proofDacar": "DACAR by UNDP (Distribusi Dana Digital)",
+    "proofEoffice": "E-Office (Administrasi Perkantoran)",
     "variantB": {
-      "line1": "Bangun, modernisasi,",
-      "line2": "dan integrasikan",
-      "line3": "sistem bisnis Anda",
+      "line1": "Integrasikan dan perbarui",
+      "line2": "aplikasi operasional Anda",
+      "line3": "",
       "line4": ""
     }
   },
@@ -89,7 +89,7 @@
     "heading3": "dan Tanggung Jawab Rilis",
     "p1": "Tim kami memetakan mengapa sebuah sistem terhambat sebelum menulis baris kode baru, menjaga struktur arsitektur tetap bersih, dan mendampingi pemeliharaan pasca-peluncuran.",
     "p2": "Setiap proyek dimulai dari alur operasional aktual perusahaan Anda, bukan memaksakan kerangka kerja atau paket produk seragam.",
-    "quote": "Sistem terstruktur dengan dokumentasi lengkap, kode yang dapat diaudit, dan kepemilikan penuh di tangan klien.",
+    "quote": "Sistem terstruktur dengan dokumentasi lengkap, kode yang dapat diaudit, dan kepemilikan kode khusus sesuai MSA.",
     "ctaAboutPage": "Profil Perusahaan & Tim Pimpinan",
     "missions": [
       {
@@ -115,7 +115,7 @@
     ]
   },
   "objections": {
-    "heading": "Risiko mengganti atau memodernisasi sistem dapat dikendalikan.",
+    "heading": "Modernisasi bertahap dengan risiko terkendali.",
     "reassuranceLead": "Modernisasi bertahap lebih aman dibandingkan menulis ulang seluruh sistem sekaligus.",
     "reassuranceBody": "Kami memetakan ketergantungan sistem, alur kerja kritis, integrasi aktif, dan data historis sebelum perubahan dimulai. Dengan pendekatan bertahap, sistem bisnis dapat berkembang tanpa menghentikan operasional.",
     "items": [
@@ -129,20 +129,20 @@
       },
       {
         "question": "Apakah source code, dokumentasi arsitektur, dan HKI menjadi milik klien?",
-        "answer": "Untuk pengembangan custom system, kepemilikan source code khusus, skema database, dan dokumentasi teknis diserahkan kepada klien sesuai ketentuan kontrak Master Services Agreement (MSA)."
+        "answer": "Untuk pengembangan sistem khusus, kepemilikan kode sumber khusus proyek, skema database, dan dokumentasi teknis diserahkan kepada klien sesuai ketentuan kontrak Master Services Agreement (MSA), di luar lisensi pihak ketiga dan pustaka prabangun Sundawa."
       },
       {
         "question": "Dapatkah sistem di-deploy di infrastruktur on-premise atau private cloud perusahaan dengan NDA?",
-        "answer": "Dapat. Setiap diskusi teknis dapat diawali dengan NDA, dan arsitektur dapat di-deploy di private cloud, VPC perusahaan, maupun server on-premise sesuai kebijakan keamanan informasi klien."
+        "answer": "Dapat. Setiap diskusi teknis dapat diawali dengan Mutual NDA, dan arsitektur dapat di-deploy di private cloud, VPC perusahaan, maupun server on-premise sesuai kebijakan keamanan informasi klien."
       },
       {
         "question": "Bagaimana dukungan teknis setelah peluncuran dan cakupan SLA-nya?",
-        "answer": "Kami menyediakan opsi Managed Product Engineering dengan cakupan SLA tertulis, waktu respons eskalasi sesuai tingkat urgensi insiden, serta jadwal rilis fitur lanjutan."
+        "answer": "Kami menyediakan opsi Managed Product Engineering dengan cakupan SLA tertulis, jalur eskalasi insiden, serta jadwal pemeliharaan dan pengembangan lanjutan."
       }
     ]
   },
   "finalCta": {
-    "heading": "Mulai dari sistem yang paling memperlambat tim Anda",
+    "heading": "Kapan saatnya membenahi sistem internal Anda",
     "points": [
       "Spreadsheet operasional yang terus direkonsiliasi manual setiap minggu oleh beberapa divisi.",
       "Aplikasi lama yang berisiko tinggi setiap kali ada penyesuaian fitur atau regulasi baru.",
@@ -150,13 +150,13 @@
       "Kebutuhan platform khusus ketika perangkat lunak siap pakai membatasi alur kerja internal Anda."
     ],
     "startThere": "Langkah berikutnya",
-    "cta": "Diskusikan Kebutuhan Anda",
+    "cta": "Jadwalkan Konsultasi",
     "supporting": "Bagikan konteks sistem yang sedang berjalan. Tim arsitek kami akan membantu mengevaluasi opsi modernisasi, integrasi API, otomatisasi, atau pengembangan bertahap."
   },
   "values": {
-    "label": "Transformasi",
-    "heading1": "Ubah Operasional Terpisah-pisah",
-    "heading2": "Menjadi Satu Sistem yang Bisa Anda Andalkan",
+    "label": "Masalah & Transformasi",
+    "heading1": "Transisi dari Proses Terpisah",
+    "heading2": "Menuju Sistem Terintegrasi",
     "todayLabel": "Sebelumnya",
     "withLabel": "Bersama Sundawa",
     "rows": [
@@ -186,14 +186,14 @@
       }
     ],
     "closing": "Kami menjaga komponen lama yang masih stabil, menghubungkan sistem yang perlu bertukar data, dan memodernisasi bagian yang membatasi pertumbuhan bisnis.",
-    "cta": "Diskusikan Hambatan Sistem Anda"
+    "cta": "Jadwalkan Konsultasi"
   },
   "services": {
-    "label": "Modernisasi",
-    "heading1": "Apa yang",
-    "heading2": "Perlu Diubah",
+    "label": "Layanan Inti",
+    "heading1": "Cakupan Layanan",
+    "heading2": "Rekayasa Sistem",
     "sub": "Lima layanan utama rekayasa perangkat lunak Sundawa, ditambah satu layanan pendukung desain visual dan produksi kreatif.",
-    "ctaContact": "Diskusikan Kebutuhan Anda",
+    "ctaContact": "Jadwalkan Konsultasi",
     "ctaOutsource": "Hitung Biaya Tim IT",
     "ctaProcess": "Lihat Cara Kerja Kami",
     "outcomeLabel": "Hasil",
@@ -277,10 +277,10 @@
   },
   "featuredProjects": {
     "label": "Studi Kasus & Rekam Jejak",
-    "heading1": "Proyek Pilihan",
-    "heading2": "Bukti Eksekusi Nyata",
-    "sub": "Studi kasus produksi pilihan yang menunjukkan bagaimana Sundawa mendampingi organisasi dari pemetaan masalah hingga sistem beroperasi andal setiap hari.",
-    "ctaPortfolio": "Lihat Semua 21+ Portfolio",
+    "heading1": "Rekam Jejak Proyek",
+    "heading2": "Studi Kasus Pilihan",
+    "sub": "Contoh proyek klien yang menunjukkan keterlibatan tim Sundawa dari tahap analisis kebutuhan hingga implementasi aplikasi.",
+    "ctaPortfolio": "Lihat Semua Portofolio",
     "labels": {
       "projectPrefix": "PROYEK",
       "problem": "Masalah",
@@ -295,9 +295,9 @@
         "name": "DACAR by UNDP",
         "client": "UNDP (United Nations Development Programme)",
         "tag": "Platform Distribusi Dana Tunai Digital",
-        "problem": "Perluasan aplikasi distribusi dana tunai berbasis kegiatan ke platform digital yang lebih luas menuntut validasi penerima terstruktur, keselarasan lintas komponen aplikasi, dan kesiapan audit.",
-        "work": "Tim Sundawa berkontribusi dalam pengembangan platform lintas perangkat (aplikasi mobile petugas lapangan, portal web backoffice, layanan backend, dan infrastruktur database cloud) melalui PM, analisis sistem, UI/UX, engineering, QA, dan DevOps.",
-        "result": "Berhasil mendukung perluasan kapabilitas platform distribusi dana tunai digital berbasis kegiatan dengan pencatatan transaksi terpusat dan alur verifikasi terintegrasi."
+        "problem": "Mengadaptasi aplikasi distribusi dana tunai berbasis acara agar mampu mendukung penyaluran pendanaan pada lingkup kegiatan terorganisir dan operasional terkait.",
+        "work": "Berkontribusi dalam pengembangan ekosistem lintas platform (web, mobile, layanan backend, serta infrastruktur database cloud) melalui manajemen proyek, analisis sistem, UI/UX, engineering, QA, dan DevOps.",
+        "result": "Memperluas kapabilitas aplikasi untuk mendukung distribusi dana tunai digital dalam konteks operasional berbasis acara."
       },
       {
         "slug": "e-office",
@@ -305,19 +305,19 @@
         "name": "E-Office",
         "client": "Instansi Pemerintahan & Korporasi",
         "tag": "Sistem Administrasi Perkantoran Terintegrasi",
-        "problem": "Alur persuratan dinas, disposisi pimpinan, dan pengarsipan fisik menimbulkan hambatan koordinasi antar-unit, risiko dokumen tercecer, serta sulitnya memantau status penanganan instruksi secara terpadu.",
-        "work": "Mengembangkan sistem tata usaha perkantoran berbasis web modular dengan alur disposisi berjenjang otomatis, penomoran surat sistematis, manajemen hak akses berbasis peran (RBAC), serta pencarian arsip digital terindeks.",
-        "result": "Seluruh proses persuratan dan disposisi dokumen internal dapat dipantau secara real-time, mempercepat siklus tindak lanjut surat dinas antar-bagian, dan mengurangi ketergantungan dokumen fisik."
+        "problem": "Mendigitalkan proses administrasi perkantoran, khususnya pengelolaan surat-menyurat, disposisi dokumen, dan aktivitas tata usaha internal.",
+        "work": "Menyelesaikan pengembangan aplikasi web modular berbasis alur kerja dokumen dan hak akses peran melalui analisis sistem, desain UI/UX, backend, frontend, QA, dan DevOps.",
+        "result": "Menyediakan platform terpusat untuk mendukung pengelolaan surat, disposisi dokumen, dan administrasi internal perkantoran."
       },
       {
         "slug": "oetomo-hospital-website",
         "num": "03",
         "name": "Oetomo Hospital Website",
         "client": "Oetomo Hospital Bandung",
-        "tag": "Platform Informasi & Kehadiran Digital Rumah Sakit",
-        "problem": "Pasien dan keluarga membutuhkan saluran resmi rumah sakit yang cepat, akurat, dan mudah diakses untuk mengecek jadwal praktik dokter spesialis, fasilitas pelayanan rawat inap/jalan, dan panduan layanan darurat.",
-        "work": "Mengembangkan website institusional responsif berkecepatan tinggi dengan Content Management System (CMS) mandiri, direktori jadwal dokter spesialis dinamis, dan navigasi informasi medis yang ramah pengguna.",
-        "result": "Membangun kehadiran digital terpusat yang memperkuat reputasi rumah sakit, memudahkan pasien menemukan informasi medis yang tepat tanpa antre, dan memudahkan tim internal memperbarui jadwal secara mandiri."
+        "tag": "Branding Rumah Sakit & Kehadiran Digital",
+        "problem": "Membangun kehadiran digital yang profesional untuk memperkuat branding rumah sakit dan menyampaikan informasi institusi melalui website khusus.",
+        "work": "Mengembangkan website institusional berbasis CMS dengan tampilan responsif untuk mendukung pengelolaan konten terstruktur mencakup analisis sistem, backend, frontend, QA, dan koordinasi proyek.",
+        "result": "Menyediakan platform digital terpusat guna mendukung branding rumah sakit, komunikasi institusi, dan pembaruan konten oleh tim internal."
       }
     ]
   },
@@ -325,13 +325,13 @@
     "label": "Teknologi",
     "heading1": "Teknologi",
     "heading2": "yang Kami Gunakan",
-    "sub": "Stack teknologi yang kami evaluasi dan gunakan untuk membangun sistem backend misi-kritis, integrasi data real-time, dan aplikasi enterprise berkeandalan tinggi.",
+    "sub": "Stack teknologi yang kami evaluasi dan gunakan untuk membangun sistem backend misi-kritis, integrasi data, dan aplikasi perusahaan.",
     "technologies": "teknologi"
   },
   "clients": {
     "label": "Karya Pilihan",
-    "heading1": "Operasional yang",
-    "heading2": "Tak Bisa Berhenti Bekerja Begitu Saja",
+    "heading1": "Portofolio Sistem",
+    "heading2": "Lintas Sektor Operasional",
     "sub": "Sundawa telah menghadirkan sistem yang mendukung administrasi negara, keuangan dan pembayaran, kesehatan, layanan kelistrikan, pendidikan, pariwisata, properti, dan organisasi internasional.",
     "confidentialNotice": "Beberapa proyek bersifat rahasia",
     "confidential": "Rahasia",
@@ -662,11 +662,11 @@
   },
   "contact": {
     "label": "Hubungi Kami",
-    "ctaForm": "Buka Form Konsultasi",
-    "readyToStart": "Siap Membenahi yang Bermasalah?",
-    "line1": "PERBAIKI YANG",
-    "line2": "MEMPERLAMBAT",
-    "line3": "BISNIS ANDA",
+    "ctaForm": "Jadwalkan Konsultasi",
+    "readyToStart": "Konsultasi Kebutuhan Sistem Anda",
+    "line1": "RANCANG SOLUSI",
+    "line2": "YANG TEPAT",
+    "line3": "UNTUK TIM ANDA",
     "phoneDesc": "Sen–Jum, 09.00–18.00 WIB",
     "emailDesc": "Respons dalam 24 jam",
     "linkedinDesc": "Ikuti kami di LinkedIn",
@@ -760,8 +760,8 @@
       {
         "num": "04",
         "tag": "Pengujian QA",
-        "title": "Pengujian Tanpa Kompromi",
-        "desc": "Presisi bukan slogan, itu standar QA kami.",
+        "title": "Penjaminan Mutu & Regresi",
+        "desc": "Setiap rilis melewati pengujian fungsional dan regresi terstruktur.",
         "points": [
           "Pengujian fungsional & regresi",
           "Pengecekan performa dan keamanan dasar",
@@ -772,26 +772,26 @@
       {
         "num": "05",
         "tag": "Penyerahan",
-        "title": "Alih Serah & Kepemilikan Penuh",
-        "desc": "Kode Anda, sepenuhnya milik Anda.",
+        "title": "Alih Serah & Kepemilikan Kode (MSA)",
+        "desc": "Kepemilikan kode khusus sesuai perjanjian proyek.",
         "points": [
-          "Kode sumber & dokumentasi teknis",
-          "Kepemilikan penuh atas hasil kerja",
+          "Kode sumber khusus & dokumentasi teknis",
+          "Kepemilikan kode khusus sesuai ketentuan MSA",
           "Sesi alih serah & pelatihan penggunaan"
         ],
-        "deliverable": "Kode sumber penuh (full source code), dokumentasi teknis & API, serta panduan deployment sesuai scope."
+        "deliverable": "Kode sumber khusus sesuai ruang lingkup MSA (di luar lisensi pihak ketiga dan pustaka prabangun Sundawa), dokumentasi teknis, serta panduan deployment."
       },
       {
         "num": "06",
         "tag": "Dukungan",
         "title": "Dukungan Pasca-Peluncuran",
-        "desc": "Selesainya proyek bukan berarti selesainya hubungan kita.",
+        "desc": "Pemeliharaan terstruktur setelah sistem dirilis ke produksi.",
         "points": [
-          "Garansi perbaikan bug pasca-rilis",
+          "Masa pemeliharaan perbaikan bug sesuai kontrak",
           "Dukungan teknis berkelanjutan",
           "Opsi pemeliharaan jangka panjang"
         ],
-        "deliverable": "Masa garansi perbaikan bug pasca-rilis, laporan stabilitas awal rilis, dan kontak eskalasi darurat."
+        "deliverable": "Cakupan perbaikan bug sesuai SOW pasca-rilis, catatan stabilitas awal, dan kontak eskalasi teknis."
       }
     ],
     "infoItems": [
@@ -802,8 +802,8 @@
       },
       {
         "icon": "🔐",
-        "title": "Kepemilikan Kode",
-        "desc": "Kode sumber dan dokumentasi sepenuhnya menjadi milik Anda setelah proyek selesai, tanpa ketentuan tersembunyi."
+        "title": "Kepemilikan Kode (MSA)",
+        "desc": "Kode sumber khusus proyek dan dokumentasi diserahkan kepada klien sesuai ketentuan MSA (di luar lisensi pihak ketiga/open-source dan pustaka prabangun)."
       },
       {
         "icon": "📄",
@@ -995,12 +995,12 @@
           "proof": "LAKUPANDAI Agent Banking, PPOB & Layanan EDC"
         },
         {
-          "sector": "Pertahanan & Pemerintahan",
-          "proof": "SI-GEOMEDIK (Instansi Pertahanan & Kesehatan Nasional — NDA), Sistem Pemerintahan"
+          "sector": "Pemerintahan & Sektor Publik",
+          "proof": "E-Office, AHU Rebuild & Portal Inventarisasi Kesehatan Terproteksi"
         },
         {
           "sector": "Layanan Kesehatan",
-          "proof": "Sistem EHR Standar FHIR / ICD-10 & Oetomo Hospital"
+          "proof": "Website Resmi & Pengelolaan Konten CMS (Oetomo Hospital)"
         },
         {
           "sector": "Organisasi Internasional",
@@ -1014,7 +1014,7 @@
     },
     "howWeWork": {
       "label": "Cara Kami Bekerja",
-      "heading": "Dua Disiplin Eksekusi Tanpa Kompromi",
+      "heading": "Dua Pilar Pendekatan Eksekusi",
       "pillars": [
         {
           "num": "01",
@@ -1150,7 +1150,7 @@
       "eyebrow": "Kemitraan Strategis & Enterprise",
       "title": "Siap Mendiskusikan Sistem Misi-Kritis Organisasi Anda?",
       "subtitle": "Dari modernisasi sistem inti hingga pengembangan platform lintas institusi, jadwalkan sesi penyelarasan awal langsung bersama tim pimpinan Sundawa.",
-      "button": "Hubungi Tim Pimpinan",
+      "button": "Jadwalkan Konsultasi",
       "secondaryButton": "Lihat Produk Sundawa"
     },
     "downloadCompanyProfile": "Unduh Company Profile (PDF)"
@@ -1236,8 +1236,8 @@
           "badge": "Studi Kasus Rujukan · Otomatisasi Alur Kerja & Arsip",
           "name": "E-Office",
           "client": "Instansi Pemerintahan & Korporasi",
-          "problem": "Surat dinas masuk, disposisi persetujuan pimpinan berjenjang, dan pengarsipan fisik memakan waktu 3–5 hari kerja dengan risiko surat tercecer.",
-          "role": "Sundawa membangun sistem alur kerja otomatis berbasis web dengan penomoran surat sistematis, disposisi berjenjang instan, dan pencarian arsip terindeks.",
+          "problem": "Pengelolaan surat-menyurat perkantoran dan disposisi dokumen internal memerlukan pencatatan sistematis dan penelusuran arsip terpusat.",
+          "role": "Sundawa menyelesaikan aplikasi web modular untuk administrasi surat, disposisi dokumen, dan interaksi berbasis peran antar pengguna kantor.",
           "metrics": [
             {
               "value": "Berjenjang",
@@ -1299,7 +1299,7 @@
           "href": "/products/nawasanga"
         },
         "discoverySession": {
-          "badge": "Penawaran Awal Bebas Risiko",
+          "badge": "Sesi Discovery Awal",
           "title": "Diskusi Integrasi ERP 30 Menit",
           "subtitle": "Sesi penelusuran arsitektur terfokus langsung bersama lead software engineer Sundawa untuk memetakan kelayakan teknis sebelum alokasi anggaran.",
           "agendaTitle": "Yang Dibahas Dalam Panggilan 30 Menit Ini:",
@@ -1337,7 +1337,7 @@
           },
           {
             "title": "Aplikasi Web/Mobile Siap Produksi & Skalabel",
-            "desc": "Platform modular berbasis arsitektur cloud modern dengan performa tinggi, proteksi keamanan data, dan hak kepemilikan kode sumber 100%."
+            "desc": "Platform modular siap cloud dengan kontrol akses peran, proteksi keamanan aplikasi, dan kepemilikan kode sumber khusus sesuai ketentuan MSA."
           },
           {
             "title": "Panduan Deployment, CI/CD, & Dokumentasi Pengembang",
@@ -1389,23 +1389,23 @@
           }
         ],
         "caseStudy": {
-          "badge": "Studi Kasus Rujukan · Managed Engineering & Keandalan",
-          "name": "Oetomo Hospital Website & Portal",
-          "client": "RSGM Oetomo Hospital Bandung",
-          "problem": "Portal layanan rumah sakit menuntut keandalan informasi jadwal dokter spesialis serta kesiapan pemeliharaan platform secara berkesinambungan.",
-          "role": "Sundawa mengelola pemeliharaan platform, pemantauan stabilitas, optimasi performa aplikasi, dan dukungan eskalasi insiden.",
+          "badge": "Studi Kasus Rujukan · Branding & CMS Rumah Sakit",
+          "name": "Oetomo Hospital Website",
+          "client": "Oetomo Hospital Bandung",
+          "problem": "Rumah sakit membutuhkan kehadiran digital resmi berbasis website khusus untuk memperkuat komunikasi institusi dan pembaruan konten internal.",
+          "role": "Sundawa mengembangkan website berbasis CMS yang responsif dan mudah dipelihara, mencakup analisis sistem, backend, frontend, QA, dan koordinasi proyek.",
           "metrics": [
             {
-              "value": "SLA Resmi",
-              "label": "Target Ketersediaan Layanan Terkontrak"
+              "value": "CMS Terpadu",
+              "label": "Pengelolaan Konten Mandiri & Terstruktur"
             },
             {
-              "value": "Eskalasi",
-              "label": "Penanganan Insiden Kritis Terjadwal"
+              "value": "Responsif",
+              "label": "Akses Website Lintas Perangkat"
             },
             {
-              "value": "Proaktif",
-              "label": "Pemantauan Stabilitas & Pembaruan Sistem"
+              "value": "Pemeliharaan",
+              "label": "Dukungan Teknis & SLA Sesuai Kontrak"
             }
           ],
           "href": "/portfolio/oetomo-hospital-website"
@@ -1456,8 +1456,8 @@
       }
     },
     "deliverablesLabel": "Yang Anda Dapatkan (Contoh Keluaran Nyata)",
-    "ctaProjectEstimate": "Diskusikan Kebutuhan Anda",
-    "caseStudyLabel": "Bukti Pengerjaan & Studi Kasus Terverifikasi",
+    "ctaProjectEstimate": "Jadwalkan Konsultasi",
+    "caseStudyLabel": "Referensi Proyek & Studi Kasus",
     "caseStudyView": "Lihat Studi Kasus Lengkap"
   },
   "meta": {
@@ -1587,11 +1587,11 @@
       "saas": "SaaS & Mobilitas"
     },
     "statuses": {
-      "liveSaas": "Produk Produksi",
-      "enterpriseB2B": "Demo / Capability Showcase",
-      "prototype": "Prototipe Inisiatif",
-      "authPortal": "Sistem Produksi (Terproteksi)",
-      "livePlatform": "Operasional Aktif"
+      "liveSaas": "Produk Digital SaaS",
+      "enterpriseB2B": "Showcase Arsitektur Enterprise",
+      "prototype": "Prototipe Produk",
+      "authPortal": "Portal Terproteksi (Akses Khusus)",
+      "livePlatform": "Platform Mobilitas Khusus"
     },
     "actions": {
       "viewCaseStudy": "Lihat Case Study",
@@ -1637,26 +1637,26 @@
         ],
         "caseStudy": {
           "subject": "Calon pengantin, keluarga besar, & wedding organizer pernikahan adat (Jawa, Sunda, Minang, Madura)",
-          "challenge": "Persiapan pernikahan adat melibatkan puluhan tahapan sakral lintas keluarga besar (dari seserahan, siraman, midodareni, hingga panggih) yang kerap tercecer di 5+ aplikasi dan spreadsheet terpisah sehingga memicu pembengkakan budget dan miskomunikasi jadwal.",
-          "solution": "Sewaka menggabungkan 6 modul perencanaan inti (Checklist, Budget, Vendor, Tamu & QR Check-in, Timeline, Galeri) dengan 3 modul khas budaya (Seserahan Tracker, Cultural Rundown, Ensiklopedia Budaya) dalam paket Gratis, Premium (Rp99rb/bln), dan Enterprise.",
-          "architecture": "Aplikasi web Next.js dengan autentikasi Email/Password & Google OAuth, Row-Level Security (RLS) untuk isolasi ruang kerja pasangan dan keluarga, serta pelacakan progres persiapan dan alokasi anggaran secara real-time.",
-          "impact": "Menyatukan manajemen vendor, anggaran, QR tamu, dan rundown adat dalam satu workspace. Contoh skenario yang ditampilkan pada situs Sewaka mencantumkan penghematan 60 jam persiapan seserahan dan efisiensi anggaran Rp 18 juta.",
+          "challenge": "Persiapan pernikahan adat melibatkan puluhan tahapan lintas keluarga besar (seserahan, siraman, midodareni, hingga panggih) yang kerap tersebar di beberapa aplikasi dan spreadsheet terpisah sehingga memicu selisih anggaran dan miskomunikasi jadwal.",
+          "solution": "Sewaka menggabungkan 6 modul perencanaan inti (Checklist, Anggaran, Vendor, Tamu & QR Check-in, Timeline, Galeri) dengan 3 modul budaya (Seserahan Tracker, Cultural Rundown, Ensiklopedia Budaya).",
+          "architecture": "Aplikasi web dengan autentikasi Email/Google, Row-Level Security (RLS) untuk isolasi ruang kerja pasangan dan keluarga, serta pelacakan progres persiapan dan alokasi anggaran terpadu.",
+          "impact": "Menyatukan manajemen vendor, anggaran, QR tamu, dan rundown adat dalam satu workspace. Skenario berikut merupakan ilustrasi alur kerja (bukan klaim audit hasil klien) sebagaimana ditampilkan pada showcase Sewaka.",
           "highlights": [
-            "[Contoh Skenario] Penyusunan daftar tugas adat lebih terstruktur",
-            "[Contoh Skenario] Kontrol anggaran dan pembayaran vendor dalam satu portal",
-            "[Contoh Skenario] Rundown prosesi terpusat untuk keluarga & vendor"
+            "[Ilustrasi Skenario] Penyusunan daftar tugas adat lebih terstruktur",
+            "[Ilustrasi Skenario] Kontrol anggaran dan pembayaran vendor dalam satu portal",
+            "[Ilustrasi Skenario] Rundown prosesi terpusat untuk keluarga & vendor"
           ],
           "scenarios": [
             {
-              "title": "Rina & Budi (Jakarta · Adat Jawa)",
-              "outcome": "Menghemat 60 jam persiapan seserahan melalui checklist terstruktur dan kolaborasi keluarga."
+              "title": "Skenario Pernikahan Adat Jawa (Ilustrasi)",
+              "outcome": "[Ilustrasi Skenario] Mengonsolidasikan daftar seserahan dan jadwal keluarga dalam satu checklist kolaboratif."
             },
             {
-              "title": "Dewi & Andi (Surabaya · Adat Madura)",
-              "outcome": "Menghemat budget Rp 18 juta dari rencana awal lewat pelacakan anggaran & evaluasi 3 vendor."
+              "title": "Skenario Kontrol Anggaran & Vendor (Ilustrasi)",
+              "outcome": "[Ilustrasi Skenario] Memantau alokasi anggaran dan perbandingan vendor dalam satu dasbor terpusat."
             },
             {
-              "title": "Sari & Reza (Bandung · Adat Sunda)",
+              "title": "Skenario Koordinasi Hari-H Adat Sunda (Ilustrasi)",
               "outcome": "[Ilustrasi Skenario] Seluruh susunan acara adat tersinkronisasi antara keluarga dan koordinator."
             }
           ]
@@ -1664,39 +1664,39 @@
       },
       "laku-pandai": {
         "name": "LAKUPANDAI by Sundawa",
-        "sector": "Enterprise Agent Banking",
+        "sector": "Arsitektur Perbankan Keagenan",
         "tagline": "Showcase Kapabilitas & Skenario Penerapan Sistem Perbankan",
-        "summary": "Showcase kapabilitas arsitektur dan skenario penerapan agent banking enterprise bagi bank komersial, BPD, dan BPR, menampilkan simulasi aplikasi agen Flutter, portal backoffice Maker-Checker, rekonsiliasi 4-arah, dan koneksi adaptor core banking on-premise.",
-        "badgeMetric": "Showcase Kapabilitas & Skenario Penerapan (Ready On-Premise)",
+        "summary": "Showcase arsitektur keagenan perbankan untuk bank komersial, BPD, dan BPR: aplikasi agen, persetujuan Maker-Checker, rekonsiliasi 4-arah, dan adaptor core banking on-premise.",
+        "badgeMetric": "Showcase Arsitektur Perbankan (Opsi On-Premise)",
         "modules": [
-          "Flutter Agent App + Hardware Key Binding",
+          "Aplikasi Agen Mobile + Pengikatan Perangkat",
           "Portal Backoffice SSO, RBAC & Maker-Checker",
-          "Rekonsiliasi 4-Arah & Ledger SHA-256",
-          "Core Adapter ISO 8583 / ISO 20022 (On-Prem)"
+          "Rekonsiliasi 4-Arah & Ledger Berantai Hash",
+          "Adaptor Core Banking (ISO 8583 / ISO 20022)"
         ],
         "caseStudy": {
-          "subject": "Bank Komersial, BPD, & BPR: Retail Banking, Ops Branchless, Risk & Compliance, serta Enterprise Architecture",
-          "challenge": "Ekspansi jaringan agen di area sinyal terbatas rentan memicu double-debit atau status transaksi menggantung (UNKNOWN), manipulasi lokasi outlet, kelangkaan likuiditas kas agen, rekonsiliasi manual lambat, dan perubahan biaya tanpa kontrol otorisasi.",
-          "solution": "Arsitektur 3 lapis Control by Design yang memadukan aplikasi mobile agen Flutter (hardware device key binding & geofencing GPS/WiFi BSSID) dengan portal backoffice Maker-Checker, rekonsiliasi 4-arah harian, dan cockpit operasi real-time.",
-          "architecture": "Cluster container on-premise (RHEL 9 Podman/Docker, Kubernetes/OpenShift) di Primary DC + Hot Standby DRC, Core Adapter ISO 8583/20022/REST/SOAP, IAM OAuth2/SAML, ledger append-only SHA-256, serta FCM wake signal tanpa payload data nasabah.",
-          "impact": "Menghadirkan kendali tata kelola bank yang dapat diaudit: nol self-approval untuk fee/limit, resolusi deterministik transaksi di sinyal rendah, kedaulatan penuh data di server bank, dan delivery bertahap dari MVM-1 ke MVM-2.",
+          "subject": "Bank Komersial, BPD, & BPR: Perbankan Ritel, Operasional Agen, Kepatuhan Risiko, & Arsitektur Sistem",
+          "challenge": "Ekspansi jaringan agen di area sinyal terbatas rentan memicu debit ganda atau status transaksi menggantung, pemalsuan lokasi outlet, serta perubahan biaya tanpa kontrol persetujuan berjenjang.",
+          "solution": "Arsitektur 3 lapis Control by Design yang memadukan aplikasi agen Flutter (device key binding & geofencing lokasi) dengan portal operasional Maker-Checker dan rekonsiliasi harian 4-arah.",
+          "architecture": "Cluster kontainer siap on-premise (RHEL / Kubernetes / OpenShift) untuk Primary DC + DRC, adaptor ISO 8583/20022/REST/SOAP, IAM OAuth2/SAML, ledger append-only SHA-256, dan notifikasi wake tanpa data nasabah.",
+          "impact": "Dirancang untuk mendukung tata kelola perbankan yang dapat diaudit: pemisahan otorisasi empat mata pada konfigurasi biaya/limit, mekanisme idempotency di area minim sinyal, dan penguasaan data di infrastruktur bank.",
           "highlights": [
-            "3 lapis arsitektur lapangan, backoffice, & DC/DRC",
-            "6 kontrol bawaan: Maker-Checker hingga SHA-256 ledger",
-            "Core Adapter ISO 8583, ISO 20022, REST, & SOAP"
+            "3 lapis arsitektur: aplikasi agen, backoffice, & infrastruktur DC/DRC",
+            "Kontrol tata kelola Maker-Checker hingga pencatatan ledger hash berantai",
+            "Adaptor Core Banking ISO 8583, ISO 20022, REST, & SOAP"
           ],
           "scenarios": [
             {
-              "title": "Geofencing Outlet & Hardware Key",
-              "outcome": "Mengunci transaksi outlet pada zona GPS/WiFi BSSID dengan kunci perangkat keras Android Keystore / Secure Enclave."
+              "title": "Geofencing Outlet & Kunci Perangkat",
+              "outcome": "Membatasi transaksi agen pada koordinat GPS/WiFi yang disetujui dengan verifikasi kunci perangkat keras."
             },
             {
               "title": "Idempotency pada Area Minim Sinyal",
-              "outcome": "Mencegah double-debit dan menyelesaikan status UNKNOWN secara deterministik."
+              "outcome": "Mencegah pencatatan debit ganda dan menuntaskan status transaksi menggantung secara deterministik."
             },
             {
               "title": "Maker-Checker & Rekonsiliasi 4-Arah",
-              "outcome": "Pemisahan empat mata untuk konfigurasi biaya/limit serta audit harian Matched/Mismatch/Missing."
+              "outcome": "Pemisahan wewenang persetujuan biaya/limit serta audit harian status transaksi (Matched, Mismatch, Missing)."
             }
           ]
         }
@@ -1705,78 +1705,78 @@
         "name": "Vellumia",
         "sector": "Penerbitan Digital",
         "tagline": "Where every story is written to be kept.",
-        "summary": "Platform baca cerita serial digital bebas iklan berbahasa Indonesia berbasis langganan langsung per penulis (Rp15.000/bulan), filter 18 genre, kalender rilis, dan pembaca panel vertikal.",
-        "badgeMetric": "Rp15.000/bln per Penulis · Bebas Iklan",
+        "summary": "Prototipe platform baca cerita berseri berbahasa Indonesia bebas iklan berbasis model langganan langsung per penulis, filter genre, dan pembaca panel vertikal.",
+        "badgeMetric": "Prototipe Publik · Model Langganan Kreator",
         "modules": [
-          "Langganan Langsung per Penulis (Rp15rb/bln)",
-          "Eksplorasi 18 Genre & Kalender Rilis Harian",
-          "Pembaca Episode Panel Vertikal & Tipping",
-          "Gerbang Verifikasi Usia 18+ & Paywall Kreator"
+          "Simulasi Langganan Langsung per Penulis",
+          "Eksplorasi 18 Genre & Kalender Rilis",
+          "Pembaca Episode Panel Vertikal",
+          "Gerbang Verifikasi Usia 18+ & Akses Pelanggan"
         ],
         "caseStudy": {
           "subject": "Pembaca fiksi serial berbahasa Indonesia & penulis independen",
-          "challenge": "Penulis cerita serial independen kerap bergantung pada pendapatan iklan yang rendah dan mengganggu pembaca, sementara pembaca menginginkan bacaan bersih, terkurasi lintas genre, dan dilindungi batas usia 18+.",
-          "solution": "Vellumia menyediakan etalase penemuan karya lengkap (carousel Trending Top-10, 18 filter genre, kalender rilis, direktori 26 kreator berlangganan) yang terhubung ke episode reader vertikal serta dukungan tipping langsung.",
-          "architecture": "Aplikasi web Next.js bertema editorial warm paper-cream (#F7F1EA) dengan panel baca aspect-[3/4], gerbang usia 18+, dan lapisan paywall khusus pelanggan kreator (saat ini beroperasi sebagai prototipe publik interaktif).",
-          "impact": "Membuktikan model monetisasi creator-first langsung seharga Rp15.000/bulan per penulis tanpa gangguan iklan, menyatukan engagement pembaca (Suka, Simpan, Komentar, Dukung penulis) dalam satu platform.",
+          "challenge": "Penulis cerita serial independen kerap bergantung pada pendapatan iklan yang mengganggu pengalaman baca, sementara pembaca mencari tata letak bersih dan batas konten dewasa 18+.",
+          "solution": "Vellumia mendemonstrasikan katalog penemuan cerita (18 filter genre, kalender rilis, direktori penulis) yang terhubung ke pembaca panel vertikal serta simulasi langganan langsung ke kreator.",
+          "architecture": "Aplikasi web dengan panel baca vertikal, gerbang verifikasi usia 18+, dan pembatasan konten pelanggan kreator (dioperasikan sebagai prototipe inisiatif publik).",
+          "impact": "Mengilustrasikan alur produk monetisasi langsung kepada penulis tanpa gangguan iklan serta keterlibatan pembaca dalam satu antarmuka.",
           "highlights": [
-            "Rp15.000/bulan langganan langsung per penulis",
-            "18 kategori genre + kalender jadwal rilis",
-            "Pembaca bebas iklan dengan proteksi usia 18+"
+            "Prototipe model langganan langsung per penulis",
+            "18 kategori genre dan kalender jadwal rilis",
+            "Antarmuka baca bebas iklan dengan verifikasi usia 18+"
           ],
           "scenarios": [
             {
-              "title": "Model Monetisasi Direct-to-Writer",
-              "outcome": "Pembaca berlangganan langsung per penulis bebas iklan dan dapat memberi dukungan tambahan (tipping)."
+              "title": "Alur Monetisasi Direct-to-Writer",
+              "outcome": "Mendemonstrasikan skema langganan per penulis favorit tanpa iklan banner di halaman baca."
             },
             {
-              "title": "Segmentasi Usia 18+ & Paywall Eksklusif",
-              "outcome": "Akses cerita dewasa dan episode khusus pelanggan terlindungi di tingkat antarmuka pembaca."
+              "title": "Segmentasi Usia 18+ & Akses Pelanggan",
+              "outcome": "Memisahkan konten dewasa dan episode pelanggan di tingkat antarmuka pembaca."
             }
           ]
         }
       },
       "si-geomedik": {
         "name": "SI-GEOMEDIK",
-        "sector": "Instansi Pertahanan & Kesehatan Nasional (NDA Protected)",
-        "tagline": "Sistem Informasi Geospasial & Sumber Daya Kesehatan Pertahanan",
-        "summary": "Implementasi sistem berjalan untuk Instansi Pertahanan & Kesehatan Nasional (NDA Protected): portal informasi geospasial terproteksi untuk inventarisasi dan pengelolaan Fasilitas Kesehatan, SDM medis, Alat Kesehatan, dan Material Kesehatan (akses khusus personel berwenang).",
-        "badgeMetric": "Implementasi Berjalan (NDA Protected)",
-        "accessNote": "Aplikasi ini merupakan implementasi sistem berjalan untuk Instansi Pertahanan & Kesehatan Nasional (NDA Protected). Tautan mengarah ke gerbang login resmi; akses penuh dibatasi khusus personel berwenang.",
+        "sector": "Manajemen Sumber Daya Kesehatan Terproteksi",
+        "tagline": "Sistem Informasi Geospasial & Inventarisasi Sumber Daya Kesehatan",
+        "summary": "Showcase portal informasi geospasial berakses tertutup untuk inventarisasi Fasilitas Kesehatan, SDM medis, Alat Kesehatan, dan Material Kesehatan (status produksi & izin publikasi klien sedang diverifikasi).",
+        "badgeMetric": "Portal Terproteksi · Verifikasi Pemilik Tertunda",
+        "accessNote": "Portal ini berakses tertutup (login wajib) dan rincian klien tidak dipublikasikan tanpa izin tertulis. Status operasional produksi aktif sedang dalam verifikasi pemilik.",
         "modules": [
           "Inventarisasi Geospasial Faskes & SDM Medis",
           "Pengelolaan Alat Kesehatan & Material Kesehatan",
-          "Dynamic RBAC 3 Tingkatan Kewenangan",
-          "Sesi Terenkripsi HS256 & Audit Trail SEC-07"
+          "Kontrol Akses Dinamis 3 Tingkatan Kewenangan",
+          "Verifikasi Sesi Bertanda Tangan & Jejak Audit"
         ],
         "caseStudy": {
-          "subject": "Instansi Pertahanan & Kesehatan Nasional (NDA Protected): Unit Pusat Data, Verifikator Pusat, & Operator Faskes Wilayah",
-          "challenge": "Sumber daya kesehatan strategis (mencakup Fasilitas Kesehatan, SDM medis, Alat Kesehatan, dan Material Kesehatan) tersebar di berbagai unit wilayah sehingga menuntut konsolidasi geospasial terpadu serta pengamanan data ketat.",
-          "solution": "SI-GEOMEDIK menstrukturkan alur verifikasi lintas 3 peran: Operator Faskes Wilayah di lapangan, Verifikator Pusat sebagai penelaah berjenjang, dan Unit Pusat Data sebagai pengawas pusat (Super Admin Penuh).",
-          "architecture": "Portal web tertutup dengan autentikasi resmi, sesi terenkripsi HS256, Dynamic RBAC lintas tiga tingkatan kewenangan, serta Audit Trail keamanan berstandar SUNDAWA SEC-07.",
-          "impact": "Menyediakan satu portal geospasial yang terstruktur dan akuntabel untuk konsolidasi data Faskes, SDM, Alkes, dan Matkes dengan pemisahan wewenang yang jelas.",
+          "subject": "Organisasi layanan kesehatan multi-wilayah dengan unit pencatatan daerah, verifikator, dan pusat data (identitas institusi dilindungi)",
+          "challenge": "Sumber daya kesehatan strategis (Fasilitas Kesehatan, SDM medis, Alat Kesehatan, dan Material Kesehatan) tersebar di banyak wilayah sehingga membutuhkan konsolidasi geospasial dan pemisahan kewenangan akses yang ketat.",
+          "solution": "SI-GEOMEDIK menstrukturkan verifikasi berjenjang lintas 3 peran: Operator Unit Wilayah, Verifikator Berjenjang, dan Pusat Data Pengawas.",
+          "architecture": "Portal web tertutup dengan autentikasi resmi, sesi bertanda tangan (signed session), kontrol akses RBAC 3 tingkat, serta pencatatan riwayat perubahan data untuk kebutuhan audit.",
+          "impact": "Menunjukkan arsitektur portal geospasial untuk konsolidasi data Faskes, SDM, Alkes, dan Matkes dengan pemisahan hak akses antar tingkatan organisasi.",
           "highlights": [
-            "3 tingkat RBAC: Operator Wilayah, Verifikator Pusat, & Pusat Data",
-            "Cakupan sumber daya: Faskes, SDM, Alkes, & Matkes",
-            "Sesi terenkripsi HS256 & Audit Trail SUNDAWA SEC-07"
+            "3 tingkatan kontrol akses (Operator Wilayah, Verifikator, Pusat Data)",
+            "Cakupan sumber daya: Faskes, SDM Medis, Alkes, & Matkes",
+            "Portal tertutup dengan verifikasi sesi & jejak audit terstruktur"
           ],
           "scenarios": [
             {
-              "title": "Hierarki Data Faskes Wilayah → Verifikator Pusat → Pusat Data",
-              "outcome": "Memisahkan wewenang input unit daerah, verifikasi berjenjang, dan pengawasan pusat."
+              "title": "Alur Verifikasi Wilayah → Verifikator → Pusat Data",
+              "outcome": "Memisahkan wewenang input unit wilayah, telaah berjenjang, dan pengawasan data pusat."
             },
             {
-              "title": "Keamanan Autentikasi & Jejak Audit",
-              "outcome": "Seluruh sesi dikunci di balik autentikasi personel dengan enkripsi HS256 dan standar audit SEC-07."
+              "title": "Proteksi Akses Portal Tertutup",
+              "outcome": "Seluruh inventarisasi geospasial ditempatkan di balik gerbang login khusus personel berwenang dengan pencatatan log akses."
             }
           ]
         }
       },
       "nawasanga": {
         "name": "Nawasanga",
-        "sector": "Enterprise ESG & Anti-Fraud BBM",
+        "sector": "Simulasi ESG & Pengawasan BBM Armada",
         "tagline": "Dari semua penjuru, satu pandangan.",
-        "summary": "Platform intelligence konsumsi bahan bakar armada (anti-fraud solar) dan otomasi audit emisi GRK Scope 1 (ISO 14064-1 & POJK 51) untuk armada logistik, tambang, sawit, dan industri.",
+        "summary": "Platform simulasi pengawasan konsumsi solar armada (deteksi anomali OCR & geofence) dan penyusunan pelaporan emisi GRK Scope 1 (ISO 14064-1 & POJK 51).",
         "badgeMetric": "Anti-Fraud Solar + Scope 1 ISO 14064 / POJK 51",
         "modules": [
           "Sentinel Anti-Fraud Solar (AI OCR + Geofence)",
@@ -1848,36 +1848,36 @@
       },
       "sundawa-people": {
         "name": "SUNDAWA People",
-        "sector": "Enterprise HRIS & Payroll Operations",
-        "tagline": "HR, Absensi & Payroll dalam Satu Sistem",
-        "summary": "Platform HRIS dan operasional tenaga kerja yang mendukung perhitungan payroll multi-tier, sinkronisasi webhook mesin presensi biometrik, manajemen shift, serta portal ESS mandiri dengan kontrol akses berbasis peran (RBAC) dan dukungan praktik keamanan standar.",
+        "sector": "Sistem SDM & Penggajian Perusahaan",
+        "tagline": "SDM, Presensi & Penggajian dalam Satu Sistem",
+        "summary": "Platform manajemen SDM dan operasional tenaga kerja untuk mengelola penggajian bertingkat, sinkronisasi presensi biometrik, penjadwalan kerja, serta portal layanan mandiri karyawan dengan kontrol akses berbasis peran.",
         "badgeMetric": "Mendukung Penerapan ISO/IEC 27001",
-        "accessNote": "Aplikasi ini merupakan portal HRIS operasional terproteksi. Tautan mengarah ke gerbang login resmi dengan transport HTTPS/TLS terenkripsi; akses penuh diperuntukkan bagi karyawan dan tim HR berwenang.",
+        "accessNote": "Aplikasi ini merupakan portal manajemen SDM berakses tertutup. Tautan mengarah ke halaman masuk resmi dengan komunikasi terenkripsi HTTPS/TLS; akses penuh hanya diperuntukkan bagi karyawan dan tim SDM berwenang.",
         "modules": [
-          "Otomatisasi Payroll Multi-Tier & Perhitungan PPh21/BPJS",
-          "Sinkronisasi Webhook Perangkat Absensi Biometrik IoT & Geofencing",
-          "Manajemen Shift & Multi-Branch Approval Workflow",
-          "Portal ESS Mandiri & Kontrol Akses Berbasis Peran (RBAC)"
+          "Penggajian Bertingkat & Perhitungan PPh21/BPJS",
+          "Integrasi Perangkat Presensi Biometrik & Geofencing",
+          "Penjadwalan Kerja & Persetujuan Multi-Cabang",
+          "Portal Layanan Mandiri Karyawan & Kontrol Akses Peran"
         ],
         "caseStudy": {
-          "subject": "Perusahaan multi-cabang, institusi operasional, & tim People Operations skala nasional",
-          "challenge": "Pengelolaan karyawan lintas cabang dengan variasi pola shift kerja, komponen payroll kompleks (lembur, potongan pinjaman, PPh21, BPJS), dan data mesin presensi terpisah kerap menyita waktu rekonsiliasi tim HR.",
-          "solution": "SUNDAWA People mengintegrasikan webhook mesin presensi biometrik secara otomatis, mesin kalkulasi payroll bertingkat dengan validasi formula terpusat, persetujuan lembur/cuti multi-level, dan portal Employee Self-Service (ESS).",
-          "architecture": "Arsitektur Next.js dengan isolasi data tenant, transport HTTPS terenkripsi pada deployment produksi, antrean pemrosesan data presensi IoT, dan kontrol akses berbasis peran. SUNDAWA People mendukung penerapan kontrol keamanan informasi organisasi dalam kerangka ISO/IEC 27001, antara lain melalui pengaturan hak akses berdasarkan peran dan persetujuan berjenjang.",
-          "impact": "Menyatukan pencatatan presensi lintas cabang, alur persetujuan, dan perhitungan payroll dalam satu sistem terpusat sehingga meminimalkan proses rekapitulasi manual antar-spreadsheet.",
+          "subject": "Perusahaan multi-cabang, institusi operasional, & tim pengelola SDM skala nasional",
+          "challenge": "Pengelolaan karyawan lintas cabang dengan variasi pola jadwal kerja, komponen penggajian yang kompleks (lembur, potongan pinjaman, PPh21, BPJS), dan data mesin presensi terpisah kerap menyita waktu rekonsiliasi tim SDM.",
+          "solution": "SUNDAWA People menghubungkan data mesin presensi biometrik, kalkulator penggajian bertingkat terpusat, alur persetujuan lembur/cuti multi-level, serta portal layanan mandiri karyawan.",
+          "architecture": "Aplikasi web dengan isolasi data perusahaan, enkripsi transport HTTPS pada deployment produksi, antrean pencatatan presensi biometrik, dan kontrol akses berbasis peran. SUNDAWA People mendukung penerapan kontrol keamanan informasi organisasi dalam kerangka ISO/IEC 27001 melalui pembatasan peran dan persetujuan berjenjang.",
+          "impact": "Menyatukan pencatatan presensi lintas cabang, alur persetujuan, dan perhitungan penggajian ke dalam satu sistem sehingga mengurangi rekonsiliasi manual antar-spreadsheet.",
           "highlights": [
-            "Perhitungan payroll bertingkat dengan audit log & jejak persetujuan",
-            "Sinkronisasi webhook perangkat absensi biometrik IoT ke modul SDM",
+            "Perhitungan penggajian bertingkat dengan jejak persetujuan terstruktur",
+            "Integrasi data perangkat presensi biometrik ke modul SDM",
             "Alur persetujuan lembur, cuti, dan klaim berbasis peran (RBAC)"
           ],
           "scenarios": [
             {
-              "title": "Operasional Multi-Cabang & Shift Kompleks",
-              "outcome": "Sinkronisasi catatan presensi dari berbagai cabang langsung ke portal pusat HR tanpa rekap file manual."
+              "title": "Operasional Multi-Cabang & Jadwal Kerja Kompleks",
+              "outcome": "Sinkronisasi catatan presensi dari berbagai cabang langsung ke pusat SDM tanpa ekspor file manual."
             },
             {
-              "title": "Payroll Bulanan Skala Multi-Cabang",
-              "outcome": "Kalkulasi gaji pokok, lembur, potongan PPh21/BPJS, dan penerbitan slip gaji digital dijalankan menggunakan formula terpusat dengan jejak persetujuan berjenjang untuk tinjauan tim HR."
+              "title": "Penggajian Bulanan Skala Multi-Cabang",
+              "outcome": "Kalkulasi gaji pokok, lembur, potongan PPh21/BPJS, dan slip gaji digital dijalankan melalui aturan formula terpusat dengan jejak persetujuan tim SDM."
             }
           ]
         },
@@ -1892,44 +1892,44 @@
     "location": "Bandung, Jawa Barat, Indonesia",
     "columns": {
       "solutions": "Perangkat & Panduan",
-      "products": "Ekosistem Produk",
+      "products": "Produk & Platform",
       "company": "Perusahaan",
       "legal": "Legal & Kepercayaan"
     },
     "links": {
-      "services": "Layanan Engineering",
+      "services": "Layanan Rekayasa Sistem",
       "process": "Proses Kerja (6 Tahap)",
-      "outsource": "Kalkulator Alih Daya IT",
-      "portfolio": "Portfolio Proyek",
-      "allProducts": "Semua Produk & Case Studies",
+      "outsource": "Kalkulator Tim Teknis",
+      "portfolio": "Portofolio Proyek",
+      "allProducts": "Produk & Studi Kasus",
       "about": "Tentang Sundawa",
-      "blog": "Artikel & Insight",
+      "blog": "Artikel & Wawasan",
       "contact": "Formulir Konsultasi",
       "assessment": "Diagnostik Kesehatan Sistem",
       "calculator": "Kalkulator Biaya Sistem Lama",
-      "trustCenter": "Trust Center & Keamanan",
+      "trustCenter": "Pusat Keamanan & Tata Kelola",
       "partners": "Kemitraan Teknologi",
-      "resources": "Pusat Panduan Enterprise",
+      "resources": "Pusat Panduan Perusahaan",
       "privacyPolicy": "Kebijakan Privasi",
       "termsOfUse": "Syarat Penggunaan",
       "cookiePolicy": "Kebijakan Cookie",
       "cookiePreferences": "Preferensi Cookie",
       "responsibleDisclosure": "Pengungkapan Kerentanan",
       "dpa": "Perjanjian Pemrosesan Data (DPA)",
-      "disclaimer": "Disclaimer Legal",
-      "industries": "Solusi per Industri",
+      "disclaimer": "Penafian Hukum",
+      "industries": "Solusi Sektor Industri",
       "businessPartners": "Program Kemitraan Bisnis"
     },
-    "assurances": "NDA Standar · 100% Kepemilikan Kode · On-Premise & Cloud",
+    "assurances": "NDA Standar · Kepemilikan Kode Khusus (MSA) · On-Premise & Cloud",
     "copyright": "© {year} PT Sundawa Teknologi Indonesia. Seluruh hak cipta dilindungi."
   },
   "trustCenter": {
     "navBack": "Beranda",
-    "navTitle": "Trust Center & Keamanan",
+    "navTitle": "Pusat Keamanan & Tata Kelola",
     "eyebrow": "Keamanan, Tata Kelola & Kepatuhan",
     "heading1": "Enterprise Trust Center",
     "heading2": "Transparansi Rekayasa & Keamanan",
-    "subtitle": "Organisasi enterprise tidak hanya membeli kode—mereka menuntut kepastian keamanan data, tata kelola rilis yang dapat diaudit, kepemilikan kekayaan intelektual penuh, dan kejelasan tanggung jawab pasca-produksi.",
+    "subtitle": "Organisasi perusahaan tidak hanya membutuhkan perangkat lunak yang berfungsi, melainkan juga kepastian perlindungan data, tata kelola rilis yang dapat diaudit, kepemilikan kode proyek khusus sesuai MSA, serta kejelasan tanggung jawab pemeliharaan.",
     "commitmentBox": {
       "label": "Verifikasi Sebelum Penjajakan",
       "desc": "Butuh dokumen NDA timbal balik, kuesioner keamanan vendor, atau diskusi arsitektur dengan tim pimpinan teknis kami?",
@@ -1972,10 +1972,10 @@
         "id": "qa",
         "code": "TC-03",
         "title": "Kerangka Penjaminan Mutu (QA)",
-        "summary": "Pengujian berlapis untuk menjaga keandalan fungsional, keamanan, dan konsistensi antarmuka sebelum rilis.",
+        "summary": "Pengujian berlapis yang agnostik terhadap teknologi untuk menjaga keandalan fungsional, keamanan, dan konsistensi antarmuka sebelum rilis.",
         "controls": [
-          "Pengujian otomatis unit & kontrak domain (Vitest) serta pemeriksaan tipe ketat (TypeScript strict)",
-          "Pemeriksaan kualitas kode statis (ESLint) terintegrasi ke pipeline CI/CD",
+          "Pengujian otomatis unit, integrasi, & kontrak domain disertai pemeriksaan tipe statis ketat sesuai stack aplikasi",
+          "Analisis kualitas kode statis (static analysis / linting) terintegrasi ke pipeline CI/CD sebelum penggabungan kode",
           "Kriteria penerimaan tertulis (Acceptance Criteria) & User Acceptance Testing (UAT) terstruktur",
           "Target aksesibilitas WCAG 2.2 Level AA (termasuk ukuran target sentuh minimum 24×24 CSS px, serta standar internal 44×44 px pada kontrol utama)"
         ]
@@ -2061,7 +2061,7 @@
         {
           "framework": "ISO/IEC 25010",
           "scope": "Karakteristik Kualitas Perangkat Lunak",
-          "practice": "Dipetakan ke verifikasi aktual: test kontrak domain & SSR (Vitest), TypeScript strict mode, batas keamanan server, serta uji responsif lintas viewport.",
+          "practice": "Dipetakan ke verifikasi aktual: rangkaian uji unit/integrasi & kontrak domain otomatis, pemeriksaan tipe statis ketat, validasi keamanan server, serta uji responsif lintas perangkat.",
           "statusLabel": "Dipetakan ke Verifikasi CI"
         },
         {
@@ -2111,7 +2111,7 @@
         {
           "code": "BUILD-INTEGRITY",
           "name": "Integritas Build & Uji Otomatis",
-          "desc": "Zero lint error, strict TypeScript pass, 100% unit test pass, dan build produksi bersih."
+          "desc": "Zero lint/static-analysis error, pemeriksaan tipe statis lulus, seluruh test suite terotomasi lulus, dan artefak build produksi bersih."
         }
       ]
     },
@@ -2135,12 +2135,12 @@
         {
           "title": "Laporan Release Quality Gates",
           "format": "BUKTI CI/CD",
-          "desc": "Contoh hasil keluaran pipeline aktual (ESLint, TypeScript strict check, Vitest domain & SSR suites) sesuai standar kualitas internal."
+          "desc": "Contoh hasil keluaran pipeline CI/CD aktual (static analysis, pemeriksaan tipe statis, serta pengujian unit & integrasi) sesuai standar kualitas internal."
         },
         {
           "title": "SOP Backup, Recovery & Handover",
           "format": "PROSEDUR OPERASIONAL",
-          "desc": "Prosedur pencadangan terenkripsi, rencana pemulihan bencana, serta daftar periksa alih serah 100% source code."
+          "desc": "Prosedur pencadangan terenkripsi, rencana pemulihan bencana, serta daftar periksa serah terima kode sumber khusus proyek sesuai ketentuan MSA."
         },
         {
           "title": "Template Mutual NDA & B2B DPA",
@@ -2250,7 +2250,7 @@
           "Dipegang penuh oleh vendor lama; perusahaan tidak memiliki akses kode sumber",
           "Kode tersedia sebagian, namun tanpa dokumentasi sehingga sulit dilanjutkan",
           "Kode dimiliki perusahaan, dokumentasi sedang dirapikan",
-          "100% kode sumber, repositori, dan dokumentasi dikuasai penuh oleh perusahaan"
+          "Kode sumber khusus, repositori Git, dan dokumentasi dikuasai penuh sesuai kontrak MSA"
         ]
       }
     },
@@ -2556,8 +2556,8 @@
           "Kepemilikan penuh kode khusus proyek (di luar lisensi pihak ketiga/komponen prabangun) & akses Git transparan",
           "Kesediaan menandatangani Mutual NDA sebelum sesi discovery dimulai",
           "Rekam jejak sistem produksi terverifikasi (Masalah, Arsitektur, dan Hasil Kerja)",
-          "Keberadaan proses QA otomatis, strict type-checking, dan gerbang mutu rilis (CI/CD)",
-          "Kejelasan arsitek & pimpinan teknis yang terlibat langsung dalam pengerjaan proyek",
+          "Keberadaan proses QA otomatis, pemeriksaan tipe statis ketat, dan gerbang mutu rilis (CI/CD)",
+          "Keterlibatan langsung arsitek & pimpinan teknis yang ditunjuk sesuai ruang lingkup proyek",
           "Kesiapan opsi deployment on-premise/private cloud dengan arsitektur terbuka yang meminimalkan ketergantungan vendor",
           "Skema transfer pengetahuan, dokumentasi teknis, dan dukungan SLA pasca-rilis",
           "Transparansi estimasi biaya, manajemen risiko perubahan scope, dan milestone tertulis"
@@ -2572,7 +2572,7 @@
         "relatedServiceHref": "/trust-center",
         "relatedServiceLabel": "Buka Enterprise Trust Center",
         "checklist": [
-          "Enkripsi TLS 1.3 end-to-end serta penyimpanan kredensial dengan hashing kuat & rahasia terisolasi",
+          "Enkripsi transport HTTPS/TLS serta penyimpanan kredensial dengan hashing kuat & rahasia terisolasi",
           "Kontrol akses berbasis peran (RBAC) dengan prinsip least privilege dan verifikasi sisi server",
           "Pencatatan jejak audit (audit trail) untuk login, perubahan hak akses, dan transaksi sensitif",
           "Mitigasi OWASP Top 10 / ASVS (validasi input, proteksi XSS/CSRF/SQL injection, rate limit)",
@@ -3266,7 +3266,7 @@
           },
           {
             "challenge": "Kewajiban ketat atas keamanan data pribadi pasien dan pemisahan hak akses antar tenaga kesehatan dan staf administrasi.",
-            "architecture": "Implementasi RBAC granular, enkripsi TLS 1.3, pencatatan aktivitas akses data sensitif, dan kesiapan prosedur backup/pemulihan."
+            "architecture": "Implementasi RBAC granular, enkripsi transport HTTPS/TLS sesuai kebijakan infrastruktur, pencatatan aktivitas akses data sensitif, dan kesiapan prosedur backup/pemulihan."
           }
         ],
         "deliverables": [
@@ -3275,10 +3275,10 @@
           "Kontrol Akses RBAC Granular & Audit Trail Akses Data",
           "Dukungan Stabilisasi & Managed Engineering Berkelanjutan"
         ],
-        "proofTitle": "Rekam Jejak: Oetomo Hospital & Portal Geospasial Kesehatan (NDA)",
-        "proofSummary": "Sundawa berpengalaman mendampingi proyek sistem informasi rumah sakit (Oetomo Hospital) serta merancang portal manajemen sumber daya kesehatan berstandar keamanan tinggi.",
-        "proofCta": "Lihat Portfolio Kesehatan",
-        "secondaryProofCta": "Tinjau Trust Center"
+        "proofTitle": "Rekam Jejak: Oetomo Hospital Website & Arsitektur Portal Kesehatan Terproteksi",
+        "proofSummary": "Pengalaman membangun website CMS Oetomo Hospital serta rancangan portal geospasial sumber daya kesehatan berakses tertutup (status izin publikasi tervalidasi terpisah).",
+        "proofCta": "Lihat Portofolio Kesehatan",
+        "secondaryProofCta": "Tinjau Pusat Keamanan"
       },
       "government-public-sector": {
         "name": "Pemerintahan & Sektor Publik",
@@ -3287,7 +3287,7 @@
         "summary": "Membantu instansi pemerintahan dan lembaga publik menggantikan administrasi kertas dan sistem lama dengan portal web terproteksi, persuratan digital, serta tata kelola akses berjenjang.",
         "typicalSystems": "E-Office & Disposisi Persuratan, Portal Inventarisasi Geospasial, Sistem Layanan Publik Web & Rebuild Legacy.",
         "deploymentModel": "Pusat Data Instansi (On-Premise / Sovereign Cloud) dengan Kendali Penuh Internal.",
-        "governanceFocus": "Kerahasiaan ketat (NDA), pemisahan wewenang berjenjang (RBAC), audit trail lengkap, dan serah terima kode penuh.",
+        "governanceFocus": "Kerahasiaan ketat (NDA), pemisahan wewenang berjenjang (RBAC), audit trail lengkap, dan serah terima kode khusus sesuai MSA.",
         "challengePairs": [
           {
             "challenge": "Alur persuratan dinas, disposisi pimpinan, dan pengarsipan fisik memakan waktu lama serta sulit ditelusuri statusnya.",
@@ -3299,7 +3299,7 @@
           },
           {
             "challenge": "Data sumber daya strategis tersebar di banyak unit daerah dan menuntut validasi berlapis sebelum masuk ke tingkat pusat.",
-            "architecture": "Portal web tertutup dengan autentikasi dinas, sesi terenkripsi HS256, dan alur kerja 3 tingkat (Operator Wilayah → Verifikator → Pusat Data)."
+            "architecture": "Portal web tertutup dengan autentikasi resmi, sesi bertanda tangan (signed session), dan alur kerja 3 tingkat (Operator Wilayah → Verifikator → Pusat Data)."
           }
         ],
         "deliverables": [
@@ -3308,22 +3308,22 @@
           "Portal Web Tertutup dengan Dynamic RBAC & Audit Trail",
           "Transfer Pengetahuan & Serah Terima Dokumentasi Penuh"
         ],
-        "proofTitle": "Rekam Jejak: E-Office & SI-GEOMEDIK (Instansi Pertahanan & Kesehatan Nasional — NDA)",
-        "proofSummary": "Sundawa telah mengeksekusi implementasi E-Office, pengembangan ulang sistem web instansi, serta portal geospasial terproteksi dengan menghormati penuh kerahasiaan NDA.",
-        "proofCta": "Lihat Arsitektur SI-GEOMEDIK",
-        "secondaryProofCta": "Tinjau Trust Center"
+        "proofTitle": "Rekam Jejak: E-Office & Arsitektur Portal Sektor Publik",
+        "proofSummary": "Sundawa telah mengeksekusi implementasi E-Office, pengembangan ulang sistem web instansi (AHU Rebuild), serta rancangan portal geospasial terproteksi dengan menghormati kerahasiaan NDA.",
+        "proofCta": "Lihat Portofolio Sektor Publik",
+        "secondaryProofCta": "Tinjau Pusat Keamanan"
       },
       "international-organizations": {
         "name": "Organisasi Internasional & Lembaga Pembangunan",
         "shortTag": "Akuntabilitas Global & Audit Trail",
         "headline": "Platform Operasional Lapangan & Distribusi Digital Berstandar Akuntabilitas Internasional",
         "summary": "Bermitra dengan lembaga internasional, program pembangunan, dan mitra konsultan global untuk membangun ekosistem aplikasi lintas platform yang transparan dan siap diaudit.",
-        "typicalSystems": "Platform Distribusi Bantuan Digital, Aplikasi Mobile Petugas Lapangan, Portal Backoffice & Audit Transaksi.",
+        "typicalSystems": "Platform Distribusi Dana Tunai Digital, Aplikasi Mobile Petugas Lapangan, Portal Backoffice & Audit Transaksi.",
         "deploymentModel": "Cloud Berstandar Internasional (Multi-Region / Enkripsi Penuh) & Dukungan Offline-Resilient.",
         "governanceFocus": "Pencegahan duplikasi transaksi, validasi identitas penerima, transparansi jejak audit, serta kolaborasi lintas zona waktu.",
         "challengePairs": [
           {
-            "challenge": "Distribusi bantuan atau operasional lapangan membutuhkan verifikasi penerima yang konsisten untuk mencegah duplikasi atau manipulasi data.",
+            "challenge": "Distribusi dana atau operasional lapangan membutuhkan verifikasi penerima yang konsisten untuk mencegah duplikasi atau manipulasi data.",
             "architecture": "Ekosistem mobile petugas lapangan + backend tervalidasi dengan pencatatan transaksi real-time, verifikasi berlapis, dan audit trail tidak dapat diubah."
           },
           {

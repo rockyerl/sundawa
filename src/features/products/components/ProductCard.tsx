@@ -56,7 +56,7 @@ export default function ProductCard({
                         {product.initials}
                     </div>
                     <div>
-                        <span className="block text-[0.6rem] font-extrabold tracking-[0.2em] text-cream/30">
+                        <span className="block text-[0.6rem] font-extrabold tracking-[0.2em] text-cream/75">
                             {product.num}
                         </span>
                         <span className="block text-[0.62rem] font-extrabold tracking-[0.16em] text-sky uppercase">
@@ -119,7 +119,7 @@ export default function ProductCard({
                     href={product.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`${visitSiteLabel}: ${product.name} (${product.domain})`}
+                    aria-label={`${product.domain} — ${visitSiteLabel}: ${product.name}`}
                     className="inline-flex items-center gap-1.5 text-[0.65rem] font-semibold tracking-[0.06em] text-cream/80 no-underline transition-colors duration-200 hover:text-gold"
                 >
                     <span className="truncate max-w-[9.5rem]">{product.domain}</span>

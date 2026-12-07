@@ -30,7 +30,7 @@ export default function ClientsStats({ stats, confidentialNotice, inView }: Clie
             <motion.div initial={{ opacity: 0 }} animate={inView ? { opacity: 1 } : {}} transition={{ delay: 0.4 }}
                 className="flex items-center gap-2.5 py-3 px-4 border border-gold/15 bg-gold/[0.04]">
                 <div className="w-[5px] h-[5px] rounded-full bg-gold flex-shrink-0" />
-                <span className="text-[0.65rem] font-bold tracking-[0.1em] uppercase text-gold/60">{confidentialNotice}</span>
+                <span className="text-[0.65rem] font-bold tracking-[0.1em] uppercase text-gold/85">{confidentialNotice}</span>
             </motion.div>
         </>
     )

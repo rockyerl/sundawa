@@ -101,9 +101,9 @@ export default function ServicesSection() {
                             </Link>
 
                             <Link href="/proses-kerja"
-                                  style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.7rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(248,248,248,0.55)', padding: '0.75rem 1.25rem', border: '1px solid rgba(248,248,248,0.15)', transition: 'all 0.25s', textDecoration: 'none' }}
-                                  onMouseEnter={e => { e.currentTarget.style.color = '#F8F8F8'; e.currentTarget.style.borderColor = 'rgba(248,248,248,0.35)' }}
-                                  onMouseLeave={e => { e.currentTarget.style.color = 'rgba(248,248,248,0.55)'; e.currentTarget.style.borderColor = 'rgba(248,248,248,0.15)' }}>
+                                  style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.7rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(248,248,248,0.78)', padding: '0.75rem 1.25rem', border: '1px solid rgba(248,248,248,0.2)', transition: 'all 0.25s', textDecoration: 'none' }}
+                                  onMouseEnter={e => { e.currentTarget.style.color = '#F8F8F8'; e.currentTarget.style.borderColor = 'rgba(248,248,248,0.4)' }}
+                                  onMouseLeave={e => { e.currentTarget.style.color = 'rgba(248,248,248,0.78)'; e.currentTarget.style.borderColor = 'rgba(248,248,248,0.2)' }}>
                                 {t('ctaProcess')} <ArrowUpRight size={13} />
                             </Link>
                         </div>
@@ -127,9 +127,9 @@ export default function ServicesSection() {
                                             <div style={{ width: 42, height: 42, display: 'flex', alignItems: 'center', justifyContent: 'center', border: `1px solid ${isExternalVisual ? 'rgba(45,125,210,0.45)' : active === i ? 'rgba(219,201,119,0.45)' : 'rgba(219,201,119,0.2)'}`, background: isExternalVisual ? 'rgba(45,125,210,0.12)' : active === i ? 'rgba(219,201,119,0.12)' : 'rgba(219,201,119,0.05)', color: isExternalVisual ? '#38BDF8' : '#DBC977', transition: 'all 0.3s', flexShrink: 0 }}>
                                                 <Icon size={17} />
                                             </div>
-                                            <span style={{ fontSize: '0.6rem', fontWeight: 800, letterSpacing: '0.15em', color: 'rgba(248,248,248,0.28)' }}>{s.num}</span>
+                                            <span style={{ fontSize: '0.6rem', fontWeight: 800, letterSpacing: '0.15em', color: 'rgba(248,248,248,0.75)' }}>{s.num}</span>
                                         </div>
-                                        <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.2em', textTransform: 'uppercase', padding: '0.2rem 0.65rem', border: `1px solid ${isExternalVisual ? 'rgba(56,189,248,0.45)' : active === i ? 'rgba(219,201,119,0.4)' : 'rgba(219,201,119,0.15)'}`, color: isExternalVisual ? '#38BDF8' : active === i ? 'rgba(219,201,119,0.85)' : 'rgba(219,201,119,0.55)', background: isExternalVisual ? 'rgba(56,189,248,0.08)' : 'transparent', transition: 'all 0.3s' }}>
+                                        <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.2em', textTransform: 'uppercase', padding: '0.2rem 0.65rem', border: `1px solid ${isExternalVisual ? 'rgba(56,189,248,0.45)' : active === i ? 'rgba(219,201,119,0.5)' : 'rgba(219,201,119,0.25)'}`, color: isExternalVisual ? '#38BDF8' : 'rgba(219,201,119,0.85)', background: isExternalVisual ? 'rgba(56,189,248,0.08)' : 'transparent', transition: 'all 0.3s' }}>
                                             {s.tag}
                                         </span>
                                     </div>
@@ -140,13 +140,13 @@ export default function ServicesSection() {
                                         </div>
                                     )}
 
-                                    <p style={{ fontSize: '0.68rem', fontWeight: 500, fontStyle: 'italic', color: 'rgba(248,248,248,0.45)', marginBottom: '0.5rem', lineHeight: 1.5 }}>{s.problem}</p>
+                                    <p style={{ fontSize: '0.68rem', fontWeight: 500, fontStyle: 'italic', color: 'rgba(248,248,248,0.75)', marginBottom: '0.5rem', lineHeight: 1.5 }}>{s.problem}</p>
                                     <h3 style={{ fontWeight: 700, fontSize: '0.92rem', color: active === i ? '#DBC977' : '#F8F8F8', letterSpacing: '0.02em', marginBottom: '0.6rem', transition: 'color 0.3s' }}>{s.title}</h3>
-                                    <p style={{ fontSize: '0.78rem', lineHeight: 1.75, fontWeight: 300, color: 'rgba(248,248,248,0.6)', marginBottom: '0.85rem' }}>{s.desc}</p>
+                                    <p style={{ fontSize: '0.78rem', lineHeight: 1.75, fontWeight: 300, color: 'rgba(248,248,248,0.8)', marginBottom: '0.85rem' }}>{s.desc}</p>
 
                                     <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '0.4rem', marginBottom: '1.1rem' }}>
-                                        <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(219,201,119,0.6)', flexShrink: 0 }}>{t('outcomeLabel')}</span>
-                                        <span style={{ fontSize: '0.74rem', fontWeight: 500, color: 'rgba(219,201,119,0.85)', lineHeight: 1.5 }}>{s.outcome}</span>
+                                        <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(219,201,119,0.85)', flexShrink: 0 }}>{t('outcomeLabel')}</span>
+                                        <span style={{ fontSize: '0.74rem', fontWeight: 500, color: 'rgba(219,201,119,0.9)', lineHeight: 1.5 }}>{s.outcome}</span>
                                     </div>
 
                                     {isManagedOps ? (
@@ -204,7 +204,7 @@ export default function ServicesSection() {
                 </div>
 
                 <motion.p initial={{ opacity: 0, y: 16 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.8 }}
-                          style={{ marginTop: '3rem', fontSize: '0.85rem', fontWeight: 300, fontStyle: 'italic', color: 'rgba(248,248,248,0.35)', maxWidth: '40rem', lineHeight: 1.8 }}>
+                          style={{ marginTop: '3rem', fontSize: '0.85rem', fontWeight: 300, fontStyle: 'italic', color: 'rgba(248,248,248,0.75)', maxWidth: '40rem', lineHeight: 1.8 }}>
                     {t('transition')}
                 </motion.p>
             </div>
@@ -249,17 +249,17 @@ export default function ServicesSection() {
                                 </div>
                             </div>
 
-                            <p style={{ fontSize: '0.7rem', fontWeight: 500, fontStyle: 'italic', color: 'rgba(248,248,248,0.35)', marginBottom: '0.75rem' }}>
+                            <p style={{ fontSize: '0.7rem', fontWeight: 500, fontStyle: 'italic', color: 'rgba(248,248,248,0.75)', marginBottom: '0.75rem' }}>
                                 {selectedItem.problem}
                             </p>
 
-                            <p style={{ fontSize: '0.85rem', lineHeight: 1.8, fontWeight: 300, color: 'rgba(248,248,248,0.55)', marginBottom: '1rem' }}>
+                            <p style={{ fontSize: '0.85rem', lineHeight: 1.8, fontWeight: 300, color: 'rgba(248,248,248,0.8)', marginBottom: '1rem' }}>
                                 {selectedItem.desc}
                             </p>
 
                             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '0.4rem', marginBottom: '1.5rem' }}>
-                                <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(219,201,119,0.5)' }}>{t('outcomeLabel')}</span>
-                                <span style={{ fontSize: '0.78rem', fontWeight: 500, color: 'rgba(219,201,119,0.85)' }}>{selectedItem.outcome}</span>
+                                <span style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(219,201,119,0.85)' }}>{t('outcomeLabel')}</span>
+                                <span style={{ fontSize: '0.78rem', fontWeight: 500, color: 'rgba(219,201,119,0.9)' }}>{selectedItem.outcome}</span>
                             </div>
 
                             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', paddingTop: '1rem', borderTop: '1px solid rgba(248,248,248,0.05)', flexWrap: 'wrap' }}>

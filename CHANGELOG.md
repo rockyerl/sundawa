@@ -4,6 +4,25 @@ All notable engineering, quality, security, localization, SEO/GEO, and conversio
 
 ---
 
+## [1.1.1] — 2026-12-05 (Remaining Backlog v1.1, Stack-Agnostic Trust Center, PWA Cache Hardening & Chrome Accessibility 100)
+
+### Accuracy, Credibility & MSA Alignment (`P0`)
+- Synchronized `DACAR by UNDP`, `E-Office`, and `Oetomo Hospital Website` narratives consistently across `messages/id.json`, `messages/en.json`, `featuredProjects`, `clients.items`, `servicesPage.detail`, `aboutPage`, and `industriesPage`.
+- Removed unverified `SI-GEOMEDIK` client attribution (`"Instansi Pertahanan & Kesehatan Nasional"`), `"Implementasi Berjalan"`, `"HS256 encrypted"`, `"SUNDAWA SEC-07"`, and blanket `TLS 1.3` / `AES-256` / `high-speed` wording across `messages/*.json`, `src/features/products/data.ts`, and `resourcesPage`; added `EVD-011` (`SI-GEOMEDIK`) and `EVD-012` (`7` products live status) as `REQUIRES_OWNER_EVIDENCE` in `lib/evidenceRegistry.ts`.
+- Aligned all IP / source-code ownership statements across `messages/*.json` (`nav`, `footer.assurances`, `about.quote`, `process`, `servicesPage.detail.custom`, `trustCenter`, `assessmentPage`, `industriesPage`) with bespoke Master Services Agreement (MSA) terms excluding third-party/OSS licenses and pre-existing Sundawa reusable libraries.
+
+### Copy Simplification, Homepage Consolidation & EN/ID Parity (`P1`)
+- Simplified `hero.line1` (`"Bangun & modernisasi"` / `"Build & modernize"`), tightened H1 sizing in `HeroSection.tsx`, localized `products.items.sundawa-people` into natural Indonesian, condensed `laku-pandai` and `nawasanga` descriptions with explicit scenario labels, standardized `"Jadwalkan Konsultasi"` / `"Schedule Consultation"` CTAs, and made Trust Center QA methodology (`TC-03`, `ISO 25010`, `BUILD-INTEGRITY`, `dueDiligence`) stack-agnostic.
+- Merged `ProblemSection` into `ValuesSection` (`#problem`) and `FinalCtaSection` into `ContactSection` (`#final-cta`) on `app/[locale]/page.tsx` while keeping legacy feature exports intact in `src/features/home/index.ts`.
+- Fixed hardcoded Indonesian section headings in `src/features/services/components/ServiceDetail.tsx` (`Challenge` / `Sundawa's Work`) and English blog query parameter URLs in `src/features/blog/components/BlogPostDetail.tsx` and `src/features/blog/pinnedPosts.ts`.
+
+### SEO, PWA Caching, Accessibility & Chrome DevTools Verification (`P2`)
+- Bumped `public/sw.js` to `sundawa-pwa-v3`, enforced strictly network-only handling for `/api/` and document navigations, added `/api` to `app/robots.ts`, removed duplicate brand suffix on `app/[locale]/portfolio/[slug]/page.tsx`, added `openGraph.locale` & `alternateLocale` to `app/[locale]/products/[slug]/page.tsx`, and disabled inaccurate cross-slug HTTP `Link` headers via `alternateLinks: false` in `src/i18n/routing.ts`.
+- Replaced external `cdn.simpleicons.org` URLs in `src/features/home/techCatalog.ts` with inline local SVGs, removed deprecated `browsing-topics=()` from `Permissions-Policy` in `next.config.ts`, elevated mobile drawer close bar in `Navbar.tsx` to `z-[70]`, updated WCAG 2.5.3 accessible names (`Navbar.tsx`, `LangToggle.tsx`, `ProductCard.tsx`), and raised dark-theme contrast tokens (`--color-sky: #62AEEA` in `app/globals.css`, `ServicesSection.tsx`, `TechSection.tsx`, `ProductCard.tsx`, `ClientsStats.tsx`, `Blogsection.tsx`, `BlogCard.tsx`).
+- Verified `npm run check` (`22` files / `76` tests), `npm run build` (`115/115` static routes), and local Chromium Lighthouse (`100` Accessibility / `100` Best Practices / `100` SEO / `100` Agentic on scrolled `/id#final-cta`), plus live `npm audit --omit=dev --json` documenting `25` Next.js advisories (`9.3.4-canary.0 - 16.4.4`, `fixAvailable: next@16.5.0`) in `docs/quality/WEBSITE_AUDIT_REPORT.md`.
+
+---
+
 ## [1.1.0] — 2026-12-05 (SUNDAWA Website Quality Improvement & Hardening)
 
 ### Security (`SEC-01`, `SEC-04`)

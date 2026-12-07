@@ -93,7 +93,7 @@ export default function TechSection() {
                                             <span style={{
                                                 fontSize: '0.75rem', fontWeight: 700,
                                                 letterSpacing: '0.08em', textTransform: 'uppercase',
-                                                color: isActive ? '#F8F8F8' : 'rgba(248,248,248,0.5)',
+                                                color: isActive ? '#F8F8F8' : 'rgba(248,248,248,0.8)',
                                                 transition: 'color 0.2s',
                                             }}>
                                                 {cat.name}
@@ -101,9 +101,9 @@ export default function TechSection() {
                                         </div>
                                         <span style={{
                                             fontSize: '0.6rem', fontWeight: 800, letterSpacing: '0.15em',
-                                            color: isActive ? cat.color : 'rgba(219,201,119,0.35)',
-                                            background: isActive ? `${cat.color}15` : 'rgba(219,201,119,0.06)',
-                                            border: `1px solid ${isActive ? cat.color + '40' : 'rgba(219,201,119,0.15)'}`,
+                                            color: isActive ? '#F8F8F8' : 'rgba(219,201,119,0.85)',
+                                            background: isActive ? `${cat.color}20` : 'rgba(219,201,119,0.08)',
+                                            border: `1px solid ${isActive ? cat.color + '60' : 'rgba(219,201,119,0.25)'}`,
                                             padding: '0.15rem 0.5rem',
                                             transition: 'all 0.2s',
                                         }}>
@@ -133,10 +133,10 @@ export default function TechSection() {
                             }}
                         >
                             <div style={{ width: 6, height: 6, borderRadius: '50%', background: activeCat.color, flexShrink: 0 }} />
-                            <span style={{ fontSize: '0.65rem', fontWeight: 800, letterSpacing: '0.25em', textTransform: 'uppercase', color: activeCat.color }}>
+                            <span style={{ fontSize: '0.65rem', fontWeight: 800, letterSpacing: '0.25em', textTransform: 'uppercase', color: '#F8F8F8' }}>
                                 {activeCategory}
                             </span>
-                            <span style={{ fontSize: '0.6rem', color: 'rgba(248,248,248,0.3)', marginLeft: 'auto' }}>
+                            <span style={{ fontSize: '0.6rem', color: 'rgba(248,248,248,0.75)', marginLeft: 'auto' }}>
                                 {filteredTechs.length} {t('technologies')}
                             </span>
                         </motion.div>

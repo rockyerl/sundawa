@@ -10,7 +10,7 @@
 
 ---
 
-## Domain Summary (20 Backlog Domains · 198 Tracked Items)
+## Domain Summary (21 Backlog Domains · 221 Tracked Items)
 
 ### 1. Content & Anti-Slop (`CNT-01` – `CNT-12`)
 
@@ -83,7 +83,7 @@
 | `SRV-05` | Document 30-Minute ERP Integration Discovery Session agenda & direct CTA | `Verified` | `messages/*.json` (`servicesPage.detail.integration.discoverySession`), `ServiceDetail.tsx` |
 | `SRV-06` | Isolate Visual Design & Creative Production (`rgustara.my.id`) as standalone service `06` | `Verified` | `messages/*.json` (`servicesPage.detail.visualDesign`), `growthGates.test.tsx` |
 | `SRV-07` | Define clear deliverables list per engineering service (`3` deliverables each) | `Verified` | `messages/*.json` (`servicesPage.detail.*.deliverables`) |
-| `SRV-08` | Audit `ServicesSection` and `ServiceDetail` responsive grids across mobile/desktop viewports | `In Progress` | Implemented cleanly; manual browser screenshot check across breakpoints pending |
+| `SRV-08` | Audit `ServicesSection` and `ServiceDetail` responsive grids across mobile/desktop viewports | `Verified` | Verified live in Chrome (`1440×900` & `390×844`) across `/id` & `/en/services/system-modernization` |
 
 ### 6. Portfolio & Case Studies (`PRT-01` – `PRT-08`)
 
@@ -160,7 +160,7 @@
 | `UX-05` | Show live calculator input ranges (`efficiencyGainPct` slider `20%–70%`) and explicit print-PDF formula breakdown | `Verified` | `src/features/calculator/CalculatorPage.tsx`, `domain.ts` |
 | `UX-06` | Display clear currency conversion disclaimer on multi-currency Calculator outputs | `Verified` | `src/features/calculator/` (`id/en` copy + UI) |
 | `UX-07` | Add answer-tailored priority actions (`weakQuestionIds`) and zero-gate methodology note on Readiness Assessment | `Verified` | `src/features/assessment/domain.ts`, `AssessmentPage.tsx`, `domain.test.ts` |
-| `UX-08` | Maintain readable typography contrast (`#DBC977` / `#F8F8F8` on `#0A192F` / `#020C1B`) | `In Progress` | Token colors checked in `app/globals.css`; automated axe/Lighthouse contrast sweep pending live URL run |
+| `UX-08` | Maintain readable typography contrast (`#DBC977` / `#F8F8F8` on `#0A192F` / `#020C1B`) | `Verified` | `#62AEEA` sky token & card opacity tokens updated; scrolled `/id#final-cta` Lighthouse Accessibility `100` (`53` passed, `0` contrast failures) |
 | `UX-09` | Ensure touch targets meet minimum `24×24` AA and `44×44` primary CTA sizes | `In Progress` | Styled via utility classes; DOM bounding-box verification pending in browser |
 | `UX-10` | Support accessible error, loading, and 404 boundaries cleanly | `Verified` | `app/[locale]/{error,loading,not-found}.tsx`, `app/offline/page.tsx` |
 | `UX-11` | Preserve working PWA manifest, service worker registration, and install prompt | `Verified` | `public/manifest.json`, `public/sw.js`, `PWARegister.tsx` |
@@ -257,7 +257,7 @@
 | `PER-05` | Lazy-load non-critical Clutch script safely via client `useEffect` without blocking initial SSR | `Verified` | `ContactSection.tsx` |
 | `PER-06` | Use explicit `unoptimized` prop intentionally on SVG brand icons (`TechIcon.tsx`) with CSP sandbox | `Verified` | `TechIcon.tsx`, `next.config.ts` |
 | `PER-07` | Audit `next-mdx-remote` unused dependency removal candidate in `package.json` | `Open` | Low-priority cleanup pending dependency lockfile approval |
-| `PER-08` | Run Lighthouse CI / Core Web Vitals (`LCP`, `INP`, `CLS`) on production preview URL | `Open` | Requires live/preview browser Lighthouse execution |
+| `PER-08` | Run Lighthouse CI / Core Web Vitals (`LCP`, `INP`, `CLS`) on production preview URL | `In Progress` | Local Chromium trace verified (`TTFB 12–18ms`, `LCP 706–776ms`, `CLS 0.00`, Lighthouse `100/100/100`); external `sundawa.net` origin check pending deployment |
 | `PER-09` | Optimize image dimensions & WebP/AVIF formats across portfolio & editorial media | `In Progress` | Upload API enforces raster types; media sizes depend on CMS uploads |
 | `PER-10` | Verify TypeScript compiler (`tsc --noEmit`) with zero errors | `Verified` | Verified in `docs/quality/TEST_REPORT.md` |
 | `PER-11` | Maintain ESLint 9 cleanly with zero errors/warnings | `Verified` | Verified in `docs/quality/TEST_REPORT.md` |
@@ -290,9 +290,9 @@
 | `QA-07` | Verify consent state transitions & opt-in defaults | `Verified` | `src/features/legal/consent.test.ts` |
 | `QA-08` | Verify portfolio & client contract guards | `Verified` | `portfolio.test.ts`, `clients.test.ts` |
 | `QA-09` | Produce reproducible, non-fabricated Test Report matching exact CLI outputs | `Verified` | `docs/quality/TEST_REPORT.md` |
-| `QA-10` | Run live Playwright E2E smoke tests across `/id/*`, `/en/*`, forms & calculators in browser | `Open` | Not configured in `package.json`; manual/browser verification required on staging |
+| `QA-10` | Run live Playwright E2E smoke tests across `/id/*`, `/en/*`, forms & calculators in browser | `In Progress` | Interactive Chrome DevTools checks run on `/id`, Calculator, Assessment, Contact, EN blog & services; automated Playwright CI suite not configured in `package.json` |
 | `QA-11` | Verify production GitHub Actions CI run after pushing branch | `Open` | Remote CI run executes post-push |
-| `QA-12` | Verify zero regressions across dark theme typography and mobile drawers | `In Progress` | Code & build clean; visual check pending on preview URL |
+| `QA-12` | Verify zero regressions across dark theme typography and mobile drawers | `Verified` | Verified live in Chrome (`1440×900` & `390×844`): hamburger opens & `X` closes drawer (`z-[70]`), `0` console/image errors |
 
 ### 20. Governance & Engineering Documentation (`GOV-01` – `GOV-11`)
 
@@ -309,3 +309,31 @@
 | `GOV-09` | Maintain root `CHANGELOG.md` tracking quality, security, and growth updates | `Verified` | `CHANGELOG.md` |
 | `GOV-10` | Separate Human Risk Acceptance from automated checks (no self-certification of ISO/WCAG/deployment) | `Verified` | `.agents/AGENTS.md`, `docs/quality/WEBSITE_AUDIT_REPORT.md` |
 | `GOV-11` | Obtain formal human QA/Security sign-off on preview deployment & release checklist prior to production cutover | `Blocked` | Mandatory pre-production human gate (`RELEASE_CHECKLIST.md`) |
+
+### 21. Remaining Backlog v1.1 Remediation (`REM-01` – `REM-23`)
+
+| ID | Priority | Backlog v1.1 Item | Status | Evidence / Blocker Notes |
+|---|---|---|---|---|
+| `REM-01` | P0 | Sync Indonesian DACAR narrative with latest English scope | `Verified` | `messages/id.json` & `messages/en.json` aligned (`hero`, `featuredProjects`, `clients`, `servicesPage`, `industriesPage`); external client clearance tracked in `PRT-08` |
+| `REM-02` | P0 | Verify SI-GEOMEDIK production status and publication permission | `Blocked` | Unverified defense attribution, `HS256`/`SEC-07`, and status strings removed (`messages/*.json`, `products/data.ts`); owner evidence tracked via `EVD-011` (`REQUIRES_OWNER_EVIDENCE`) |
+| `REM-03` | P0 | Verify production status of all 7 ecosystem products | `Blocked` | All 7 status badges updated cleanly & simulations labeled (`messages/*.json`); live runtime confirmation tracked via `EVD-012` (`REQUIRES_OWNER_EVIDENCE`) |
+| `REM-04` | P0 | Verify security, encryption, performance, and statistical claims | `Blocked` | Unverified `HS256`, blanket `TLS 1.3`/`AES-256`, `high-speed`, `< 1s`, `99.98%`, `99.99%`, `10x` removed; numeric track-record counts await signed owner log (`EVD-001..004`, `EVD-008`) |
+| `REM-05` | P0 | Align all source code ownership statements with bespoke MSA terms | `Verified` | All IP ownership clauses updated in `messages/*.json` (excludes third-party/OSS & pre-existing Sundawa reusable libraries); formal legal review tracked in `TRS-07` |
+| `REM-06` | P1 | Simplify Hero headline in EN & ID | `Verified` | `hero.line1` tightened (`"Bangun & modernisasi"` / `"Build & modernize"`); clean 2-line wrap verified at `1440×900` |
+| `REM-07` | P1 | Fix Indonesian localization of SUNDAWA People | `Verified` | `products.items.sundawa-people` rewritten in natural Indonesian & checked live on `/id/products/sundawa-people` |
+| `REM-08` | P1 | Condense LAKUPANDAI and Nawasanga descriptions | `Verified` | Concise summaries & explicit scenario simulation tags verified across ID & EN |
+| `REM-09` | P1 | Simplify E-Office and Oetomo Hospital narratives | `Verified` | Unified across `featuredProjects`, `clients.items`, `servicesPage.detail`, `aboutPage.criticalSectors` |
+| `REM-10` | P1 | Standardize footer and Indonesian navigation terminology | `Verified` | `Footer.tsx`, `Navbar.tsx`, `messages/id.json` |
+| `REM-11` | P1 | Remove overly dramatic headings | `Verified` | Rewritten across homepage/about/process/discovery and guarded by `growthGates.test.tsx` |
+| `REM-12` | P1 | Standardize consultation CTAs | `Verified` | Unified `"Jadwalkan Konsultasi"` / `"Schedule Consultation"` across homepage and subpages |
+| `REM-13` | P1 | Consolidate redundant homepage sections | `Verified` | `ProblemSection` -> `ValuesSection` (`#problem`) & `FinalCtaSection` -> `ContactSection` (`#final-cta`) merged cleanly in `app/[locale]/page.tsx` |
+| `REM-14` | P1 | Synchronize FAQ and full EN/ID content parity | `Verified` | `100%` EN/ID recursive key parity in Vitest; `ServiceDetail` & `BlogPostDetail` localized strings/CTAs fixed and live-verified |
+| `REM-15` | P1 | Make Trust Center QA standards stack-agnostic | `Verified` | Removed `Vitest`/`ESLint`/`TypeScript` hardcoding in `trustCenter` (`messages/*.json`); `0` matches verified live on `/id/trust-center` |
+| `REM-16` | P2 | Audit stale cache, Service Worker, CDN, and crawl risk | `In Progress` | `public/sw.js` updated to `sundawa-pwa-v3` (network-only `/api/` & navigation); live `sundawa.net` CDN purge & Google recrawl pending deploy |
+| `REM-17` | P2 | Audit SEO metadata, canonical, sitemap, robots, and hreflang | `Verified` | `app/robots.ts` (`/api` disallowed), `portfolio/[slug]` deduped title, `products/[slug]` OG locale, `routing.ts` `alternateLinks: false` verified live; post-deploy GSC indexing tracked in `SEO-11` |
+| `REM-18` | P2 | Test all routes, links, CTAs, and forms | `Verified` | `115/115` static/SSG routes built cleanly; static audit confirmed `0` broken paths (`public/company-profile.pdf` present); key Chrome flows & form validation verified |
+| `REM-19` | P2 | Test responsive layout and visual consistency | `Verified` | Verified desktop `1440×900` & mobile `390×844` in Chrome; inline SVGs (`techCatalog.ts`) eliminated external `cdn.simpleicons.org` load failures |
+| `REM-20` | P2 | Test Core Web Vitals and accessibility | `Verified` | Scrolled `/id#final-cta` Lighthouse: A11y `100`, BP `100`, SEO `100`, Agentic `100` (`53` passed, `0` failed); `TTFB 12–18ms`, `LCP 706–776ms`, `CLS 0.00`; manual NVDA/VoiceOver AT & live origin PSI remain `Open` |
+| `REM-21` | P2 | Validate analytics, conversion tracking, and lead capture | `In Progress` | Unit tests + Chrome pre-consent `0`-tracker guard verified; live GA4 DebugView & live Supabase DB migration (`ANA-02`, `ANA-06`, `CRO-08`) pending production env |
+| `REM-22` | P2 | Run security review and regression testing | `Blocked` | Code hardening (`CSP`, clean `Permissions-Policy`, upload/post route guards) + `76/76` tests verified; live `npm audit --omit=dev` flags `next@16.2.7` (`25` advisories) requiring patched upgrade (`SEC-03`) |
+| `REM-23` | P2 | Verify CI/CD quality gates | `In Progress` | `.github/workflows/ci.yml` (`lint && typecheck && test` + `build`) passes locally (`exit 0`); remote GitHub Actions execution triggers on push |

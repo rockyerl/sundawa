@@ -13,7 +13,7 @@ export default function LangToggle() {
     return (
         <button
             onClick={toggle}
-            aria-label={locale === 'id' ? 'Switch to English' : 'Ganti ke Bahasa Indonesia'}
+            aria-label={locale === 'id' ? 'EN — Switch to English' : 'ID — Ganti ke Bahasa Indonesia'}
             style={{
                 fontSize: '0.65rem',
                 fontWeight: 800,

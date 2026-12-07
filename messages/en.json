@@ -17,17 +17,17 @@
     },
     "items": {
       "servicesTitle": "Engineering Services",
-      "servicesDesc": "Legacy modernization, AI automation, ERP & custom platforms",
+      "servicesDesc": "Legacy modernization, workflow automation, ERP integration & custom platforms",
       "processTitle": "How We Work",
-      "processDesc": "6 transparent sprint stages with full source code ownership",
+      "processDesc": "6 structured sprint stages & bespoke code handover per MSA",
       "outsourceTitle": "IT Outsource Calculator",
       "outsourceDesc": "Estimate monthly rates for developers, QA, DevOps & PMs",
       "techTitle": "Technology Stack",
-      "techDesc": "Core production technologies our engineering teams master",
-      "allProductsTitle": "All Products & Case Studies",
+      "techDesc": "Core technologies we evaluate and use to engineer enterprise systems",
+      "allProductsTitle": "Products & Case Studies",
       "allProductsDesc": "Explore 7 SaaS, mobility, and enterprise platforms by Sundawa",
       "portfolioTitle": "Client Project Portfolio",
-      "portfolioDesc": "Client case studies across banking, defense health & public sector",
+      "portfolioDesc": "Client case studies across banking, healthcare & public sector",
       "blogTitle": "Articles & Insights",
       "blogDesc": "Engineering insights on system modernization and automation",
       "aboutTitle": "About Sundawa",
@@ -41,7 +41,7 @@
       "resourcesTitle": "Enterprise Resource Center",
       "resourcesDesc": "ERP modernization checklists, integration guides & vendor templates",
       "trustCenterTitle": "Enterprise Trust Center",
-      "trustCenterDesc": "Information security, SSDLC governance, NDA & full code ownership",
+      "trustCenterDesc": "Information security, SSDLC governance, NDA & MSA code ownership",
       "partnersTitle": "Technology Partnerships",
       "partnersDesc": "Consulting, system integration & co-delivery",
       "industriesTitle": "Industry Solutions",
@@ -52,21 +52,21 @@
   },
   "hero": {
     "badge": "Enterprise IT Services & Software Engineering",
-    "line1": "Enterprise software engineering,",
-    "line2": "system modernization,",
-    "line3": "and reliable integration",
+    "line1": "Build and modernize",
+    "line2": "your business systems",
+    "line3": "",
     "line4": "",
     "sub": "PT Sundawa Teknologi Indonesia engineers custom business platforms, modernizes legacy software incrementally, and connects ERP and operational data without disrupting workflows that still perform.",
-    "ctaServices": "Discuss Your Project",
+    "ctaServices": "Schedule Consultation",
     "ctaAbout": "View Case Studies",
     "scroll": "Scroll",
-    "proof": "Verified Delivery",
-    "proofDacar": "DACAR by UNDP (Digital Aid Platform)",
-    "proofEoffice": "E-Office (Integrated Enterprise Administration)",
+    "proof": "Project Track Record",
+    "proofDacar": "DACAR by UNDP (Digital Cash Fund Distribution)",
+    "proofEoffice": "E-Office (Office Administration)",
     "variantB": {
-      "line1": "Build, modernize,",
-      "line2": "and integrate",
-      "line3": "your business systems",
+      "line1": "Connect and modernize",
+      "line2": "core business software",
+      "line3": "",
       "line4": ""
     }
   },
@@ -89,7 +89,7 @@
     "heading3": "and Post-Release Accountability",
     "p1": "Our engineers diagnose where workflows stall before writing new code, keep system boundaries maintainable, and stay accountable through production support.",
     "p2": "Engagements begin with how your business actually operates rather than forcing a prepackaged template or rigid framework.",
-    "quote": "Maintainable systems backed by clear documentation, auditable code quality, and full client ownership.",
+    "quote": "Maintainable systems backed by clear documentation, auditable code quality, and bespoke ownership governed by MSA.",
     "ctaAboutPage": "Company Profile & Leadership",
     "missions": [
       {
@@ -115,7 +115,7 @@
     ]
   },
   "objections": {
-    "heading": "Modernizing existing systems can remain predictable and controlled.",
+    "heading": "Controlled, staged system modernization.",
     "reassuranceLead": "Staged modernization reduces operational risk compared with rewriting everything at once.",
     "reassuranceBody": "We map system dependencies, critical workflows, live integrations, and historical records before engineering begins so business platforms evolve alongside live operations.",
     "items": [
@@ -129,7 +129,7 @@
       },
       {
         "question": "Who owns the source code, architecture documentation, and custom IP?",
-        "answer": "For custom development engagements, bespoke source code, schemas, and technical documentation are transferred to the client under agreed Master Services Agreement (MSA) terms."
+        "answer": "For custom development engagements, ownership of bespoke project source code, database schemas, and technical documentation transfers to the client per agreed Master Services Agreement (MSA) terms, excluding third-party licenses and pre-existing Sundawa libraries."
       },
       {
         "question": "Can you deploy into our private cloud or on-premise infrastructure under an NDA?",
@@ -142,7 +142,7 @@
     ]
   },
   "finalCta": {
-    "heading": "Start with the operational system slowing your team down",
+    "heading": "When to modernize your core internal systems",
     "points": [
       "Critical operational workflows that still require manual spreadsheet consolidation across teams.",
       "Legacy applications that feel brittle whenever business rules, pricing, or compliance requirements change.",
@@ -150,13 +150,13 @@
       "Core business processes constrained by rigid off-the-shelf licensing or missing custom workflows."
     ],
     "startThere": "Recommended first step",
-    "cta": "Discuss Your Requirements",
+    "cta": "Schedule Consultation",
     "supporting": "Share what is happening inside your current workflow. Our engineering leads will help determine whether modernization, API integration, automation, or custom engineering fits best."
   },
   "values": {
-    "label": "The Shift",
-    "heading1": "Turn Disconnected Operations",
-    "heading2": "Into One System You Can Rely On",
+    "label": "Problems & Shift",
+    "heading1": "Move From Fragmented Tools",
+    "heading2": "to Integrated Operations",
     "todayLabel": "Today",
     "withLabel": "With Sundawa",
     "rows": [
@@ -186,14 +186,14 @@
       }
     ],
     "closing": "We preserve legacy components that still perform reliably, integrate systems that must share data, and rebuild bottlenecks that limit operational scale.",
-    "cta": "Discuss Your Operational Bottlenecks"
+    "cta": "Schedule Consultation"
   },
   "services": {
-    "label": "Modernization",
-    "heading1": "What Needs",
-    "heading2": "To Change",
+    "label": "Core Services",
+    "heading1": "Engineering",
+    "heading2": "Services",
     "sub": "Five core Sundawa software engineering capabilities, complemented by one supporting visual design and creative production practice.",
-    "ctaContact": "Discuss Your Requirements",
+    "ctaContact": "Schedule Consultation",
     "ctaOutsource": "Calculate IT Team Cost",
     "ctaProcess": "See How We Work",
     "outcomeLabel": "Outcome",
@@ -277,10 +277,10 @@
   },
   "featuredProjects": {
     "label": "Case Studies & Track Record",
-    "heading1": "Featured Projects",
-    "heading2": "Proven in Production",
-    "sub": "Selected production deployments demonstrating how Sundawa partners with organizations from initial problem discovery to resilient, everyday operational systems.",
-    "ctaPortfolio": "Explore All 21+ Portfolio Projects",
+    "heading1": "Project Track Record",
+    "heading2": "Featured Case Studies",
+    "sub": "Selected client deliveries illustrating Sundawa's involvement from system analysis through multi-disciplinary software implementation.",
+    "ctaPortfolio": "View Full Portfolio",
     "labels": {
       "projectPrefix": "PROJECT",
       "problem": "Problem",
@@ -295,9 +295,9 @@
         "name": "DACAR by UNDP",
         "client": "UNDP (United Nations Development Programme)",
         "tag": "Digital Cash Fund Distribution Platform",
-        "problem": "Extending an event-based cash fund distribution app into a broader digital platform required consistent recipient validation, synchronized web/mobile workflows, and audit readiness.",
-        "work": "Sundawa contributed to building the cross-platform application ecosystem (field officer mobile app, backoffice web portal, backend services, and cloud database infrastructure) across PM, system analysis, UI/UX, engineering, QA, and DevOps.",
-        "result": "Supported the expansion of digital cash fund distribution capabilities for organized operational events with centralized transaction tracking and structured verification flows."
+        "problem": "Adapting an event-oriented cash fund distribution application into a broader digital platform supporting organized operational activities.",
+        "work": "Contributed to the cross-platform ecosystem (web, mobile, backend services, and cloud database infrastructure) across project management, system analysis, UI/UX, engineering, QA, and DevOps.",
+        "result": "Extended application capabilities to support digital cash fund distribution in an event-based operational context."
       },
       {
         "slug": "e-office",
@@ -305,19 +305,19 @@
         "name": "E-Office",
         "client": "Government Institutions & Corporations",
         "tag": "Integrated Office Administration System",
-        "problem": "Managing incoming and outgoing official letters, executive dispositions, and physical paper archives caused coordination bottlenecks, risks of misplaced records, and zero tracking over executive directive follow-ups.",
-        "work": "Built a modular web administration platform featuring automated multi-tier disposition routing, systematic letter numbering, granular role-based access control (RBAC), and full-text indexed digital archive search.",
-        "result": "Enabled real-time end-to-end tracking of correspondence and document dispositions, accelerating cross-departmental administrative turnaround and significantly cutting paper dependency."
+        "problem": "Digitizing office administration processes, particularly internal correspondence, document disposition, and administrative workflows.",
+        "work": "Delivered modular web application development supporting document flows and role-based user permissions across system analysis, UI/UX, backend, frontend, QA, and DevOps.",
+        "result": "Provided a centralized digital platform supporting administrative workflow management, document handling, and office operations."
       },
       {
         "slug": "oetomo-hospital-website",
         "num": "03",
         "name": "Oetomo Hospital Website",
         "client": "Oetomo Hospital Bandung",
-        "tag": "Hospital Branding & Digital Healthcare Presence",
-        "problem": "Patients and families required a fast, trusted, and mobile-first official hospital portal to verify specialist doctor schedules, outpatient/inpatient facilities, and emergency care guidance.",
-        "work": "Engineered a high-speed responsive institutional website integrated with an intuitive CMS, dynamic specialist doctor scheduling directories, and patient-first medical information architecture.",
-        "result": "Established a centralized digital presence that strengthens hospital brand credibility, helps patients find medical schedules within seconds, and empowers internal staff to update content independently."
+        "tag": "Hospital Branding & Digital Presence",
+        "problem": "Establishing a professional digital presence to strengthen hospital branding and communicate institutional information through a dedicated website.",
+        "work": "Delivered responsive CMS-based website development for structured content management covering system analysis, backend, frontend, QA, and project coordination.",
+        "result": "Provided a centralized digital platform supporting hospital branding, institutional communication, and independent content management."
       }
     ]
   },
@@ -325,13 +325,13 @@
     "label": "Technology",
     "heading1": "Technologies",
     "heading2": "We Use",
-    "sub": "Technology stack evaluated and deployed to engineer mission-critical backends, real-time data pipelines, and dependable enterprise platforms.",
+    "sub": "Technology stack evaluated and used to build mission-critical backends, data pipelines, and business platforms.",
     "technologies": "technologies"
   },
   "clients": {
     "label": "Selected Work",
-    "heading1": "Operations That",
-    "heading2": "Can't Simply Stop Working",
+    "heading1": "Software Delivery Across",
+    "heading2": "Critical Operational Sectors",
     "sub": "Sundawa has delivered systems supporting national administration, finance and payments, healthcare, energy services, education, tourism, property, and international organizations.",
     "confidentialNotice": "Some engagements are confidential",
     "confidential": "Confidential",
@@ -661,12 +661,12 @@
     "showLess": "Show fewer"
   },
   "contact": {
-    "label": "Get In Touch",
-    "ctaForm": "Open Inquiry Form",
-    "readyToStart": "Ready to fix what's broken?",
-    "line1": "FIX WHAT'S",
-    "line2": "SLOWING",
-    "line3": "YOU DOWN",
+    "label": "Contact Us",
+    "ctaForm": "Schedule Consultation",
+    "readyToStart": "Project & Modernization Advisory",
+    "line1": "ENGINEER SYSTEMS",
+    "line2": "BUILT FOR",
+    "line3": "RELIABILITY",
     "phoneDesc": "Mon–Fri, 9am–6pm WIB",
     "emailDesc": "Response within 24 hours",
     "linkedinDesc": "Follow us on LinkedIn",
@@ -760,11 +760,11 @@
       {
         "num": "04",
         "tag": "QA Testing",
-        "title": "Testing Without Compromise",
-        "desc": "Precision isn't a slogan, it's our QA standard.",
+        "title": "Quality Assurance & Regression",
+        "desc": "Every release passes structured functional and regression verification.",
         "points": [
           "Functional & regression testing",
-          "Basic performance and security checks",
+          "Baseline performance and security checks",
           "Bug fixes before release"
         ],
         "deliverable": "Comprehensive test report, resolved issue tracker, and pre-release QA verification sign-off."
@@ -772,26 +772,26 @@
       {
         "num": "05",
         "tag": "Delivery",
-        "title": "Handover & Full Ownership",
-        "desc": "Your code, fully yours.",
+        "title": "Handover & Code Ownership (MSA)",
+        "desc": "Bespoke project ownership governed by contract.",
         "points": [
-          "Source code & technical documentation",
-          "Full ownership of deliverables",
+          "Custom source code & technical documentation",
+          "Bespoke IP ownership per agreed MSA",
           "Handover session & usage training"
         ],
-        "deliverable": "Full source code access, technical & API documentation, and scope-aligned deployment runbooks."
+        "deliverable": "Custom project source code per MSA scope (excluding third-party licenses and pre-existing Sundawa libraries), technical & API documentation, and deployment runbooks."
       },
       {
         "num": "06",
         "tag": "Support",
         "title": "Post-Launch Support",
-        "desc": "The end of a project doesn't mean the end of the relationship.",
+        "desc": "Structured support and maintenance after production release.",
         "points": [
-          "Post-release bug fix warranty",
+          "Post-release bug-fix maintenance per SOW",
           "Ongoing technical support",
           "Long-term maintenance options"
         ],
-        "deliverable": "Post-release bug warranty coverage, early stability report, and dedicated emergency escalation contact."
+        "deliverable": "Post-release bug-fix coverage per SOW, initial stability summary, and technical escalation contact."
       }
     ],
     "infoItems": [
@@ -802,8 +802,8 @@
       },
       {
         "icon": "🔐",
-        "title": "Code Ownership",
-        "desc": "Source code and documentation fully belong to you after project completion, with no hidden terms."
+        "title": "Code Ownership (MSA)",
+        "desc": "Ownership of bespoke project source code and documentation transfers to the client per agreed MSA terms (excluding third-party licenses and pre-existing libraries)."
       },
       {
         "icon": "📄",
@@ -995,12 +995,12 @@
           "proof": "LAKUPANDAI Agent Banking, PPOB & EDC Channels"
         },
         {
-          "sector": "Defense & Government",
-          "proof": "SI-GEOMEDIK (National Defense & Health Agency — NDA), Public Sector Modernization"
+          "sector": "Public Sector & Governance",
+          "proof": "E-Office, AHU Rebuild & Access-Gated Health Asset Portal"
         },
         {
           "sector": "Healthcare Systems",
-          "proof": "FHIR / ICD-10 Aligned EHR & Oetomo Hospital"
+          "proof": "Hospital Branding & Institutional CMS Website (Oetomo Hospital)"
         },
         {
           "sector": "International Organizations",
@@ -1014,7 +1014,7 @@
     },
     "howWeWork": {
       "label": "How We Work",
-      "heading": "Two Uncompromising Execution Disciplines",
+      "heading": "Two Disciplines Guiding Every Engagement",
       "pillars": [
         {
           "num": "01",
@@ -1150,7 +1150,7 @@
       "eyebrow": "Strategic & Enterprise Partnerships",
       "title": "Ready to Discuss Your Organization's Mission-Critical Systems?",
       "subtitle": "From core modernization to cross-institution platforms, schedule an executive alignment briefing directly with Sundawa's leadership team.",
-      "button": "Contact Leadership Team",
+      "button": "Schedule Consultation",
       "secondaryButton": "Explore Sundawa Products"
     },
     "downloadCompanyProfile": "Download Company Profile (PDF)"
@@ -1236,8 +1236,8 @@
           "badge": "Reference Case Study · Workflow Automation & Archiving",
           "name": "E-Office",
           "client": "Government Institutions & Enterprises",
-          "problem": "Incoming official mail, tiered leadership approval routing, and physical archiving took 3–5 business days per document with high misplacement risks.",
-          "role": "Sundawa developed an automated web workflow with systematic letter numbering, instant hierarchical routing, and indexed digital archiving.",
+          "problem": "Digitizing office correspondence, document dispositions, and internal administrative handling required structured tracking and role separation.",
+          "role": "Sundawa delivered modular web application development supporting letter flows, document disposition, and role-based office workflows.",
           "metrics": [
             {
               "value": "Tiered",
@@ -1299,7 +1299,7 @@
           "href": "/products/nawasanga"
         },
         "discoverySession": {
-          "badge": "Zero-Risk Introductory Discovery",
+          "badge": "Introductory Technical Discovery",
           "title": "30-Minute ERP Integration Discovery Session",
           "subtitle": "A focused technical discovery call directly with Sundawa lead software architects to map architecture and integration feasibility before budget commitment.",
           "agendaTitle": "What We Cover in This 30-Minute Call:",
@@ -1337,7 +1337,7 @@
           },
           {
             "title": "Production-Ready Scalable Platform",
-            "desc": "High-performance modular web/mobile platform with modern cloud architecture, strict security hardening, and 100% IP ownership."
+            "desc": "Modular cloud-ready web/mobile platform with strict access governance and bespoke IP ownership governed by MSA."
           },
           {
             "title": "CI/CD Pipelines & Developer Runbooks",
@@ -1389,23 +1389,23 @@
           }
         ],
         "caseStudy": {
-          "badge": "Reference Case Study · Managed Engineering & Reliability",
-          "name": "Oetomo Hospital Website & Portal",
-          "client": "RSGM Oetomo Hospital Bandung",
-          "problem": "Healthcare portal requires dependable availability for specialist scheduling and patient information supported by responsive ongoing maintenance.",
-          "role": "Sundawa manages continuous platform engineering, stability monitoring, performance tuning, and incident response.",
+          "badge": "Reference Case Study · Hospital Branding & CMS",
+          "name": "Oetomo Hospital Website",
+          "client": "Oetomo Hospital Bandung",
+          "problem": "Establishing a structured, maintainable official website to strengthen hospital branding and institutional communications.",
+          "role": "Sundawa delivered responsive CMS website engineering covering system analysis, backend, frontend, QA, and project coordination.",
           "metrics": [
             {
-              "value": "Written SLA",
-              "label": "Contracted Availability & Maintenance Scope"
+              "value": "Structured CMS",
+              "label": "Maintainable Content Management"
             },
             {
-              "value": "Escalation",
-              "label": "Scheduled Critical Incident Response"
+              "value": "Responsive",
+              "label": "Multi-Device Web Accessibility"
             },
             {
-              "value": "Proactive",
-              "label": "Continuous Stability & Release Governance"
+              "value": "Contracted SLA",
+              "label": "Ongoing Technical Support Scope"
             }
           ],
           "href": "/portfolio/oetomo-hospital-website"
@@ -1456,8 +1456,8 @@
       }
     },
     "deliverablesLabel": "What You Receive (Tangible Deliverables)",
-    "ctaProjectEstimate": "Discuss Your Requirements",
-    "caseStudyLabel": "Verified Delivery & Reference Case Study",
+    "ctaProjectEstimate": "Schedule Consultation",
+    "caseStudyLabel": "Project Reference & Case Study",
     "caseStudyView": "View Full Case Study"
   },
   "meta": {
@@ -1587,11 +1587,11 @@
       "saas": "SaaS & Mobility"
     },
     "statuses": {
-      "liveSaas": "Production Product",
-      "enterpriseB2B": "Capability Demo",
+      "liveSaas": "SaaS Digital Product",
+      "enterpriseB2B": "Enterprise Architecture Showcase",
       "prototype": "Product Prototype",
-      "authPortal": "Production (Auth-Gated)",
-      "livePlatform": "Active Operations"
+      "authPortal": "Access-Gated Portal",
+      "livePlatform": "Dedicated Mobility Platform"
     },
     "actions": {
       "viewCaseStudy": "View Case Study",
@@ -1637,62 +1637,62 @@
         ],
         "caseStudy": {
           "subject": "Couples, extended families, & planners organizing traditional Indonesian weddings (Javanese, Sundanese, Minang, Madurese)",
-          "challenge": "Planning traditional Indonesian weddings spans dozens of sacred rituals across extended families (from seserahan and siraman to midodareni and panggih), typically scattered across 5+ apps and spreadsheets, leading to budget blowouts and scheduling confusion.",
-          "solution": "Sewaka unifies 6 core management modules (Checklists, Real-time Budgets, Vendors, Digital RSVP & QR Check-in, Timelines, Galleries) with 3 cultural modules (Seserahan Tracker, Cultural Rundown, Cultural Encyclopedia) across Free, Premium (IDR 99k/mo), and Enterprise tiers.",
-          "architecture": "Next.js SaaS application equipped with Email/Password & Google OAuth authentication, Row-Level Security (RLS) for couple and family workspace isolation, and real-time progress and budget allocation tracking.",
-          "impact": "Consolidates vendor tracking, real-time budgets, QR guest invites, and traditional ceremony rundowns in one workspace. Published showcase stories on the Sewaka site illustrate up to 60 preparation hours and IDR 18 million saved.",
+          "challenge": "Planning traditional Indonesian weddings spans dozens of ceremonies across extended families, often scattered across separate chat threads and spreadsheets that cause budget drift and schedule confusion.",
+          "solution": "Sewaka unifies 6 core management modules (Checklists, Real-time Budgets, Vendors, Digital RSVP & QR Check-in, Timelines, Galleries) with 3 cultural modules (Seserahan Tracker, Cultural Rundown, Cultural Encyclopedia).",
+          "architecture": "Web application with Email/Google auth, Row-Level Security (RLS) for family workspace isolation, and unified budget and milestone tracking.",
+          "impact": "Consolidates vendor tracking, budgets, QR guest invites, and traditional ceremony rundowns in one workspace. Scenarios below represent illustrative workflows (not audited client metrics).",
           "highlights": [
-            "[Scenario Example] Structured cultural task & ceremony checklist",
-            "[Scenario Example] Centralized budget and vendor milestone tracking",
-            "[Scenario Example] Shared Day-H rundown alignment for families & vendors"
+            "[Illustrative Scenario] Structured cultural task & ceremony checklist",
+            "[Illustrative Scenario] Centralized budget and vendor milestone tracking",
+            "[Illustrative Scenario] Shared ceremony rundown alignment for families & vendors"
           ],
           "scenarios": [
             {
-              "title": "Rina & Budi (Jakarta · Javanese Custom)",
-              "outcome": "Saved 60 preparation hours on seserahan through structured checklists and collaborative tracking."
+              "title": "Javanese Ceremony Preparation (Illustrative)",
+              "outcome": "[Illustrative Scenario] Organizes seserahan checklists and extended family coordination in one shared workspace."
             },
             {
-              "title": "Dewi & Andi (Surabaya · Madurese Custom)",
-              "outcome": "Saved IDR 18 million against their original budget by tracking allocations and swapping 3 vendors."
+              "title": "Budget & Vendor Tracking (Illustrative)",
+              "outcome": "[Illustrative Scenario] Monitors budget allocations and vendor payment milestones inside one central portal."
             },
             {
-              "title": "Sari & Reza (Bandung · Sundanese Custom)",
-              "outcome": "[Illustrative Scenario] Event timeline kept aligned across family coordinators and vendors."
+              "title": "Sundanese Day-Of Coordination (Illustrative)",
+              "outcome": "[Illustrative Scenario] Keeps ceremony timelines aligned across family coordinators and vendors."
             }
           ]
         }
       },
       "laku-pandai": {
         "name": "LAKUPANDAI by Sundawa",
-        "sector": "Enterprise Agent Banking",
+        "sector": "Agent Banking Architecture",
         "tagline": "Enterprise Banking Capability & Implementation Scenario Showcase",
-        "summary": "Architecture capability showcase and implementation scenario demonstration for enterprise agent banking across commercial, regional (BPD), and rural banks (BPR), showcasing Flutter agent apps, Maker-Checker backoffice workflows, 4-way reconciliation, and on-premise core banking adapters.",
-        "badgeMetric": "Capability & Scenario Demo (On-Premise Ready)",
+        "summary": "Architecture showcase for commercial, regional, and rural bank agent networks, demonstrating Flutter agent workflows, Maker-Checker backoffice controls, 4-way reconciliation, and on-premise core banking adapters.",
+        "badgeMetric": "Banking Architecture Showcase (On-Premise Option)",
         "modules": [
           "Flutter Agent App + Hardware Key Binding",
           "Backoffice Portal with SSO, RBAC & Maker-Checker",
-          "4-Way Daily Reconciliation & SHA-256 Ledger",
-          "On-Prem Core Adapter (ISO 8583 / ISO 20022)"
+          "4-Way Daily Reconciliation & Hash-Chained Ledger",
+          "Core Banking Adapter (ISO 8583 / ISO 20022)"
         ],
         "caseStudy": {
-          "subject": "Commercial Banks, Regional Banks (BPD) & BPRs: Branchless Banking Ops, Risk & Compliance, and Enterprise Architecture",
-          "challenge": "Scaling field agent networks across low-signal regions risks double-debits or stuck UNKNOWN transactions, outlet location spoofing, agent float shortages, slow manual reconciliation, and unapproved fee or limit modifications.",
-          "solution": "A 3-layer Control by Design architecture pairing a Flutter field agent mobile app (hardware-bound device keys & GPS/WiFi BSSID geofencing) with a Maker-Checker bank operations portal, 4-way reconciliation, and real-time operations cockpit.",
-          "architecture": "On-premise container cluster (RHEL 9 Podman/Docker, Kubernetes/OpenShift) across Primary DC + Hot Standby DRC, ISO 8583/20022/REST/SOAP Core Adapters, OAuth2/SAML IAM, SHA-256 hash-chained ledger, and zero-payload FCM wake signals.",
-          "impact": "Enforces auditable banking control from day one: four-eyes segregation preventing self-approval on fees/limits, deterministic idempotency in weak connectivity, full data sovereignty in bank DC/DRC, and phased MVM-1 to MVM-2 delivery.",
+          "subject": "Commercial Banks, Regional Banks (BPD) & BPRs: Retail Banking, Agent Ops, Risk & Compliance, and Architecture Teams",
+          "challenge": "Scaling field agent networks in low-signal areas risks double-debits or unresolved transactions, outlet location spoofing, slow manual reconciliation, and unapproved fee modifications.",
+          "solution": "A 3-layer Control by Design architecture pairing a Flutter field agent app (hardware device key binding & geofencing) with a Maker-Checker backoffice portal and 4-way reconciliation.",
+          "architecture": "On-premise container cluster (RHEL / Kubernetes / OpenShift) across Primary DC + DRC, ISO 8583/20022/REST/SOAP Core Adapters, OAuth2/SAML IAM, SHA-256 append-only ledger, and zero-payload wake notifications.",
+          "impact": "Designed to support auditable banking governance: four-eyes authorization checks on fee/limit rules, deterministic idempotency in weak connectivity, and full data sovereignty inside bank data centers.",
           "highlights": [
-            "3-layer architecture across field, backoffice & DC/DRC",
-            "6 built-in controls from Maker-Checker to SHA-256 ledger",
+            "3-layer architecture across field apps, backoffice & DC/DRC",
+            "Control design spanning Maker-Checker approvals and SHA-256 ledger logs",
             "ISO 8583, ISO 20022, REST & SOAP Core Banking Adapters"
           ],
           "scenarios": [
             {
               "title": "Outlet Geofencing & Hardware Key Binding",
-              "outcome": "Locks outlet operations within GPS/WiFi BSSID boundaries via Android Keystore / Secure Enclave mTLS keys."
+              "outcome": "Constrains agent transactions to approved GPS/WiFi zones backed by Android Keystore / Secure Enclave keys."
             },
             {
               "title": "Transaction Certainty in Low Signal",
-              "outcome": "Idempotency guard with deterministic UNKNOWN resolution eliminates double-debits in field areas."
+              "outcome": "Idempotency controls prevent double-debits and resolve pending field transactions deterministically."
             },
             {
               "title": "Four-Eyes Governance & 4-Way Recon",
@@ -1705,78 +1705,78 @@
         "name": "Vellumia",
         "sector": "Digital Publishing",
         "tagline": "Where every story is written to be kept.",
-        "summary": "An ad-free Indonesian serialized story reading platform built around direct per-author subscriptions (IDR 15,000/month), 18-genre discovery, a release calendar, and vertical panel reading.",
-        "badgeMetric": "IDR 15,000/mo per Author · Ad-Free",
+        "summary": "Public prototype of an ad-free Indonesian serialized story platform exploring per-author subscriptions, genre discovery, and a vertical-panel reader.",
+        "badgeMetric": "Public Prototype · Creator Subscription Model",
         "modules": [
-          "Direct Per-Author Subscription (IDR 15k/mo)",
-          "18-Genre Discovery & Daily Release Calendar",
-          "Vertical Panel Episode Reader & Creator Tipping",
+          "Per-Author Subscription Prototype Flow",
+          "18-Genre Discovery & Release Calendar",
+          "Vertical Panel Episode Reader",
           "18+ Age Verification & Subscriber Paywall"
         ],
         "caseStudy": {
           "subject": "Indonesian serialized fiction readers & independent writers",
-          "challenge": "Independent fiction writers struggle to build predictable recurring income on ad-cluttered platforms, while readers seek distraction-free reading, curated genre exploration, and clear mature-content controls.",
-          "solution": "Vellumia combines a structured story catalog (Top-10 Trending carousel, 18 genre filters, daily release schedule, and a 26-author subscription directory) with a vertical-scroll episode reader and direct creator support.",
-          "architecture": "Editorial paper-cream (#F7F1EA) Next.js web application implementing an aspect-[3/4] vertical panel reader shell, 18+ age-verification gating, and per-creator subscriber paywall overlays (currently live as an interactive public prototype).",
-          "impact": "Validates a creator-first direct subscription model at IDR 15,000/month per writer with zero ads, integrating social engagement (Like, Save, Comment, Support writer) directly into the reading loop.",
+          "challenge": "Independent fiction writers often rely on distracting ad networks, while readers want clean layouts, curated genres, and explicit age-gated mature content.",
+          "solution": "Vellumia demonstrates a story catalog (18 genre filters, release calendar, creator directory) paired with a vertical-scroll reader and direct subscription prototype flows.",
+          "architecture": "Web application implementing a vertical panel reader shell, 18+ age verification, and subscriber paywall states (operated as a public prototype initiative).",
+          "impact": "Demonstrates a creator-first direct subscription product flow without banner ads, combining reader discovery and writer support in one interface.",
           "highlights": [
-            "IDR 15,000/mo direct per-author subscription model",
+            "Prototype per-author direct subscription workflow",
             "18 curated genre filters & scheduled release calendar",
-            "Ad-free reading experience with 18+ content gating"
+            "Ad-free reading interface with 18+ age gating"
           ],
           "scenarios": [
             {
-              "title": "Direct-to-Writer Micro-Subscriptions",
-              "outcome": "Readers subscribe per favorite author ad-free while supporting writers directly through tipping."
+              "title": "Direct-to-Writer Subscription Flow",
+              "outcome": "Demonstrates ad-free author subscriptions with integrated reader support actions."
             },
             {
               "title": "18+ Gating & Subscriber Paywall",
-              "outcome": "Enforces age verification and subscriber-only episode gating directly inside the web reader."
+              "outcome": "Separates age-restricted works and subscriber-only chapters at the reader layer."
             }
           ]
         }
       },
       "si-geomedik": {
         "name": "SI-GEOMEDIK",
-        "sector": "National Defense & Health Agency (NDA Protected)",
-        "tagline": "Defense Geospatial & Healthcare Resource Information System",
-        "summary": "An active operational implementation deployed for a National Defense & Health Agency (NDA Protected): an auth-gated geospatial system managing healthcare facilities, medical personnel, equipment, and medical logistics (restricted access for authorized personnel).",
-        "badgeMetric": "Active Operational Implementation (NDA Protected)",
-        "accessNote": "This system is an active operational implementation in production for a National Defense & Health Agency (NDA Protected). The live link connects to the official auth gate; full system access is restricted to authorized personnel.",
+        "sector": "Access-Gated Healthcare Resource System",
+        "tagline": "Geospatial & Healthcare Resource Inventory System",
+        "summary": "Access-gated geospatial information portal showcase for inventorying healthcare facilities, medical staff, equipment, and medical logistics (live production status & client publication permission pending verification).",
+        "badgeMetric": "Access-Gated Portal · Owner Verification Pending",
+        "accessNote": "This portal is access-gated (login required) and client attribution is withheld absent written permission. Active production status remains pending owner verification.",
         "modules": [
           "Geospatial Inventory of Facilities & Medical Staff",
           "Medical Equipment & Logistics Tracking",
           "3-Tier Dynamic RBAC Approval Workflow",
-          "HS256 Encrypted Sessions & SEC-07 Audit Trail"
+          "Signed Session Verification & Audit Trails"
         ],
         "caseStudy": {
-          "subject": "National Defense & Health Agency (NDA Protected): Central Data Unit, National Verifiers, & Regional Facility Operators",
-          "challenge": "Strategic healthcare assets (encompassing healthcare facilities, medical personnel, equipment, and medical logistics) are distributed across regional units, requiring centralized geospatial visibility, layered verification, and hardened access security.",
-          "solution": "SI-GEOMEDIK separates duties across 3 defined organizational roles: Regional Facility Operator for unit data entry, National Verifier for tiered review, and Central Data Unit as Super Admin oversight.",
-          "architecture": "Auth-gated personnel web portal secured by official email sign-in, HS256-encrypted sessions, Dynamic RBAC across all three command levels, and SUNDAWA SEC-07 compliant audit trails.",
-          "impact": "Establishes a secure, accountable single-portal foundation for defense healthcare resource readiness and verification spanning regional clinics to central oversight.",
+          "subject": "Multi-region healthcare resource organizations with regional data operators, tiered verifiers, and central oversight (client identity protected)",
+          "challenge": "Strategic healthcare resources (facilities, medical staff, equipment, and medical supplies) distributed across regions require unified geospatial tracking and strict role separation.",
+          "solution": "SI-GEOMEDIK separates duties across 3 organizational roles: Regional Facility Operator for data entry, Central Verifier for tiered review, and Central Oversight Admin.",
+          "architecture": "Access-gated personnel web portal using official sign-in, signed session verification, 3-tier Dynamic RBAC, and structured change audit trails.",
+          "impact": "Illustrates a unified geospatial portal architecture for consolidating facility, staffing, equipment, and supply inventories across organizational tiers.",
           "highlights": [
-            "3-tier RBAC: Regional Operator, National Verifier, & Central Data Unit",
+            "3-tier RBAC: Regional Operator, Central Verifier & Central Admin",
             "Unified scope: Facilities, HR, Medical Gear & Logistics",
-            "HS256 encrypted sessions & SUNDAWA SEC-07 Audit Trail"
+            "Access-gated portal with signed session verification & audit logs"
           ],
           "scenarios": [
             {
               "title": "Hierarchical Verification Workflow",
-              "outcome": "Regional facility updates pass through tiered central verification under central data unit governance."
+              "outcome": "Separates regional data updates, tiered verification checks, and central inventory oversight."
             },
             {
-              "title": "Hardened Login-Gated Security Posture",
-              "outcome": "All geospatial inventories remain protected behind personnel auth with HS256 sessions and SEC-07 auditing."
+              "title": "Auth-Gated Inventory Governance",
+              "outcome": "Restricts geospatial resource records behind authorized personnel login and structured access logs."
             }
           ]
         }
       },
       "nawasanga": {
         "name": "Nawasanga",
-        "sector": "Enterprise ESG & Fuel Anti-Fraud",
+        "sector": "Fleet ESG & Fuel Verification Showcase",
         "tagline": "From every corner, one unified view.",
-        "summary": "Enterprise intelligence platform for fleet fuel anti-fraud and automated Scope 1 GHG emissions accounting (ISO 14064-1 & POJK 51) built for logistics, heavy mining, plantations, and industrial fleets.",
+        "summary": "Fleet fuel anomaly showcase (OCR & geofencing verification) combined with Scope 1 GHG emissions drafting aligned with ISO 14064-1 & POJK 51.",
         "badgeMetric": "Fuel Anti-Fraud + Scope 1 ISO 14064 / POJK 51",
         "modules": [
           "Sentinel Diesel Anti-Fraud (AI OCR + Geofence)",
@@ -1920,7 +1920,7 @@
       "industries": "Industry Solutions",
       "businessPartners": "Business Partner Program"
     },
-    "assurances": "Standard NDA · Full Code Ownership · On-Premise & Cloud",
+    "assurances": "Mutual NDA · Bespoke Code Ownership (per MSA) · On-Premise & Cloud",
     "copyright": "© {year} PT Sundawa Teknologi Indonesia. All rights reserved."
   },
   "trustCenter": {
@@ -1929,7 +1929,7 @@
     "eyebrow": "Security, Governance & Compliance",
     "heading1": "Enterprise Trust Center",
     "heading2": "Transparent Engineering & Security",
-    "subtitle": "Enterprise buyers do not simply procure code—they require verifiable data protection, auditable release governance, full intellectual property ownership, and clear post-launch accountability.",
+    "subtitle": "Enterprise buyers look beyond working features—they require verifiable data protection, auditable release governance, clear MSA-governed intellectual property ownership, and accountable post-launch support.",
     "commitmentBox": {
       "label": "Pre-Engagement Verification",
       "desc": "Need our standard mutual NDA, vendor security questionnaire response, or an architecture review with our technical leadership?",
@@ -1972,10 +1972,10 @@
         "id": "qa",
         "code": "TC-03",
         "title": "Quality Assurance Framework",
-        "summary": "Layered automated and structured verification safeguarding functional reliability, security, and UI consistency.",
+        "summary": "Stack-agnostic, layered verification safeguarding functional reliability, security, and UI consistency across delivery technologies.",
         "controls": [
-          "Automated unit & domain contract tests (Vitest) paired with strict TypeScript checking",
-          "Static analysis (ESLint) enforced inside continuous integration pipelines",
+          "Automated unit, integration & domain contract test suites paired with strict static type checking per target stack",
+          "Automated static code analysis & linting enforced inside continuous integration pipelines prior to merge",
           "Written Acceptance Criteria and structured User Acceptance Testing (UAT) sign-offs",
           "WCAG 2.2 Level AA target (24×24 CSS px minimum target size compliance, with 44×44 CSS px applied internally on primary controls)"
         ]
@@ -2061,7 +2061,7 @@
         {
           "framework": "ISO/IEC 25010",
           "scope": "Software Product Quality",
-          "practice": "Mapped directly to observable checks: Vitest domain & SSR contract suites, TypeScript strict typing, server validation boundaries, and responsive UI checks.",
+          "practice": "Mapped directly to observable checks: automated unit/integration and contract test suites, strict static type checks, server validation boundaries, and responsive UI checks.",
           "statusLabel": "Mapped to Actual Checks"
         },
         {
@@ -2111,7 +2111,7 @@
         {
           "code": "BUILD-INTEGRITY",
           "name": "CI Build & Test Integrity",
-          "desc": "Requires zero lint errors, clean TypeScript strict check, 100% test pass, and clean build."
+          "desc": "Zero static-analysis errors, clean strict type checks, full automated test passes, and clean production build artifacts."
         }
       ]
     },
@@ -2135,12 +2135,12 @@
         {
           "title": "Release Quality Gate Reports",
           "format": "CI/CD EVIDENCE",
-          "desc": "Representative pipeline verification outputs (ESLint, strict TypeScript checking, Vitest suites) aligned with internal quality gates."
+          "desc": "Representative CI/CD pipeline verification outputs (static analysis, strict type checking, and automated test suites) aligned with internal quality gates."
         },
         {
           "title": "Backup, DR & Handover SOP",
           "format": "OPERATIONAL SOP",
-          "desc": "Encrypted backup schedules, recovery runbooks, and our 100% source code & documentation handover checklist."
+          "desc": "Encrypted backup schedules, recovery runbooks, and our bespoke project source code & documentation handover checklist per MSA."
         },
         {
           "title": "Standard Mutual NDA & B2B DPA",
@@ -2250,7 +2250,7 @@
           "Controlled by a legacy vendor; our organization lacks source code access",
           "Partial code access exists, but documentation is missing or outdated",
           "We own the code; architecture and handover docs are being consolidated",
-          "100% source code, Git history, and documentation owned internally"
+          "Bespoke source code, Git history, and documentation owned internally per MSA"
         ]
       }
     },
@@ -2556,8 +2556,8 @@
           "Clear ownership of bespoke source code (excluding third-party licenses & pre-existing libraries) and live Git transparency",
           "Willingness to sign a standard Mutual NDA prior to initial technical discovery",
           "Verifiable production delivery track record (Problem, Architecture, and Verified Outcomes)",
-          "Automated QA testing, strict type checking, and enforced CI/CD release quality gates",
-          "Direct involvement of named senior architects and technical leads—not bait-and-switch",
+          "Automated QA testing, strict static type checking, and enforced CI/CD release quality gates",
+          "Direct involvement of designated senior architects and technical leads scoped to the engagement",
           "Support for on-premise/private cloud deployment built on open standards designed to minimize vendor lock-in",
           "Structured handover documentation, team training, and post-launch SLA support options",
           "Transparent pricing, explicit change-management rules, and milestone-based accountability"
@@ -2572,7 +2572,7 @@
         "relatedServiceHref": "/trust-center",
         "relatedServiceLabel": "Open Enterprise Trust Center",
         "checklist": [
-          "End-to-end TLS 1.3 encryption with hardened credential hashing and isolated secret vaults",
+          "HTTPS/TLS transport encryption with hardened credential hashing and isolated secret vaults",
           "Server-enforced Role-Based Access Control (RBAC) following least-privilege principles",
           "Tamper-evident audit trails capturing logins, permission updates, and sensitive transactions",
           "OWASP Top 10 / ASVS verification covering input validation, XSS/CSRF/SQLi, and rate limits",
@@ -3266,7 +3266,7 @@
           },
           {
             "challenge": "Strict legal responsibility for sensitive medical records requires clear separation between clinical staff, verifiers, and IT administrators.",
-            "architecture": "Granular RBAC enforcement, TLS 1.3 encryption, sensitive-access audit trails, and tested encrypted backup/recovery procedures."
+            "architecture": "Granular RBAC enforcement, HTTPS/TLS transport encryption per infrastructure policy, sensitive-access audit trails, and tested encrypted backup/recovery procedures."
           }
         ],
         "deliverables": [
@@ -3275,8 +3275,8 @@
           "Granular RBAC & Sensitive Data Audit Trails",
           "Long-Term Stabilization & Managed Engineering Support"
         ],
-        "proofTitle": "Track Record: Oetomo Hospital & Defense Healthcare Geospatial Portal (NDA)",
-        "proofSummary": "Hands-on delivery supporting hospital information systems (Oetomo Hospital) and high-security geospatial medical resource management portals.",
+        "proofTitle": "Track Record: Oetomo Hospital Website & Access-Gated Healthcare Portal Architecture",
+        "proofSummary": "Experience delivering Oetomo Hospital's CMS website alongside access-gated healthcare inventory portal architecture (production publication permissions verified separately).",
         "proofCta": "View Healthcare Portfolio",
         "secondaryProofCta": "Inspect Trust Center"
       },
@@ -3287,7 +3287,7 @@
         "summary": "Helping government institutions and public agencies replace paper correspondence and fragile legacy portals with auth-gated web platforms, digital workflows, and tiered governance.",
         "typicalSystems": "E-Office & Official Disposition, Geospatial Resource Portals, Public Web Services & Legacy Rebuilds.",
         "deploymentModel": "Institutional Data Centers (On-Premise / Sovereign Cloud) Under Full Agency Control.",
-        "governanceFocus": "Strict NDA confidentiality, multi-tier RBAC authority separation, complete audit trails, and full handover.",
+        "governanceFocus": "Strict NDA confidentiality, multi-tier RBAC authority separation, complete audit trails, and bespoke code handover per MSA.",
         "challengePairs": [
           {
             "challenge": "Official correspondence, leadership dispositions, and physical archives slow administrative turnaround and obscure tracking.",
@@ -3299,7 +3299,7 @@
           },
           {
             "challenge": "Strategic institutional assets distributed across regional units require layered verification before central consolidation.",
-            "architecture": "Auth-gated personnel portals protected by HS256 encrypted sessions, 3-tier dynamic RBAC (Regional Operator → Verifier → Central Unit), and SEC-07 auditing."
+            "architecture": "Access-gated personnel portals protected by signed session verification, 3-tier dynamic RBAC (Regional Operator → Verifier → Central Unit), and structured audit trails."
           }
         ],
         "deliverables": [
@@ -3308,9 +3308,9 @@
           "Auth-Gated Portals with 3-Tier Dynamic RBAC & Audit Logs",
           "Comprehensive Technical Handover & Internal Enablement"
         ],
-        "proofTitle": "Track Record: E-Office & SI-GEOMEDIK (National Defense & Health Agency — NDA)",
-        "proofSummary": "Proven delivery spanning E-Office digitization, public web system rebuilds, and NDA-protected geospatial institutional portals.",
-        "proofCta": "Explore SI-GEOMEDIK Architecture",
+        "proofTitle": "Track Record: E-Office & Public Sector Portal Architecture",
+        "proofSummary": "Experience delivering E-Office correspondence digitization, public service web rebuilds (AHU Rebuild), and access-gated institutional resource portal architecture.",
+        "proofCta": "View Public Sector Portfolio",
         "secondaryProofCta": "Inspect Trust Center"
       },
       "international-organizations": {
@@ -3318,12 +3318,12 @@
         "shortTag": "Global Accountability",
         "headline": "Field Operational Platforms & Digital Disbursement Built to International Audit Standards",
         "summary": "Partnering with international agencies, development programs, and global consulting partners to engineer resilient cross-platform ecosystems with verifiable field accountability.",
-        "typicalSystems": "Digital Aid Disbursement, Field Officer Mobile Apps, Backoffice Verification Portals & Audit Trails.",
+        "typicalSystems": "Digital Cash Fund Distribution, Field Officer Mobile Apps, Backoffice Verification Portals & Audit Trails.",
         "deploymentModel": "International Cloud Standards (Encrypted Multi-Region) & Field-Resilient Mobile Architecture.",
         "governanceFocus": "Duplicate prevention checks, beneficiary identity validation, transparent audit logs, and bilingual delivery.",
         "challengePairs": [
           {
-            "challenge": "Field aid distribution requires consistent beneficiary identity validation to prevent duplicate entries or data discrepancies.",
+            "challenge": "Field cash distribution and operational programs require consistent recipient validation to prevent duplicate entries or data discrepancies.",
             "architecture": "Cross-platform field mobile apps paired with resilient backend services delivering real-time verification and immutable transaction audit trails."
           },
           {

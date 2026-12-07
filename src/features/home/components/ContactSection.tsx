@@ -26,8 +26,10 @@ type IconComponent = React.ComponentType<{ size?: number; strokeWidth?: number }
 
 export default function ContactSection() {
     const t = useTranslations('contact')
+    const tf = useTranslations('finalCta')
     const ref = useRef(null)
     const inView = useInView(ref, { once: true, margin: '-80px' })
+    const readinessPoints = tf.raw('points') as string[]
 
     useEffect(() => {
         if (document.querySelector('script[src="https://widget.clutch.co/static/js/widget.js"]')) return
@@ -73,6 +75,18 @@ export default function ContactSection() {
                                         <div className="flex-1 h-px bg-gradient-to-r from-[#DBC977]/20 to-transparent" />
                                     </div>
                                 </div>
+                            </motion.div>
+
+                            <motion.div id="final-cta" initial={{ opacity: 0, y: 20 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.2 }} className="mt-7 space-y-2.5">
+                                {readinessPoints.map((point, idx) => (
+                                    <p key={idx} className="m-0 flex items-start gap-2.5 text-xs leading-relaxed font-light text-cream/80 sm:text-sm">
+                                        <span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rotate-45 bg-gold" aria-hidden="true" />
+                                        <span>{point}</span>
+                                    </p>
+                                ))}
+                                <p className="pt-1 text-xs leading-relaxed font-light text-cream/70">
+                                    {tf('supporting')}
+                                </p>
                             </motion.div>
 
                             <motion.div initial={{ opacity: 0, y: 20 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.25 }} className="mt-8 flex flex-wrap items-center gap-4">

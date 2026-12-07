@@ -46,6 +46,10 @@ export async function generateMetadata({
             type: 'website',
             url: alternates.canonical,
             siteName: SITE_NAME,
+            locale: locale === 'en' ? 'en_US' : 'id_ID',
+            alternateLocale: routing.locales
+                .filter((l) => l !== locale)
+                .map((l) => (l === 'en' ? 'en_US' : 'id_ID')),
             title: `${title} | ${SITE_NAME}`,
             description: localized.summary,
             images: [{ url: ogImageUrl, width: 1200, height: 630, alt: localized.name }],

@@ -1,10 +1,10 @@
-const CACHE_NAME = 'sundawa-pwa-v2';
+const CACHE_NAME = 'sundawa-pwa-v3';
 const STATIC_ASSETS = [
-    '/',
     '/manifest.json',
+    '/offline',
 ];
 
-// Install event - cache static assets
+// Install event - cache offline shell and manifest
 self.addEventListener('install', (event) => {
     event.waitUntil(
         caches.open(CACHE_NAME).then((cache) => cache.addAll(STATIC_ASSETS))
@@ -12,7 +12,7 @@ self.addEventListener('install', (event) => {
     self.skipWaiting();
 });
 
-// Activate event - clean old caches
+// Activate event - clean old caches immediately so updated content never stalls
 self.addEventListener('activate', (event) => {
     event.waitUntil(
         caches.keys().then((cacheNames) =>
@@ -26,32 +26,25 @@ self.addEventListener('activate', (event) => {
     self.clients.claim();
 });
 
-// Fetch event - serve from cache, fallback to network
+// Fetch event - network-first/network-only for HTML and APIs; cache immutable static assets only
 self.addEventListener('fetch', (event) => {
     const { request } = event;
     const url = new URL(request.url);
 
-    // Cache-first for static assets (images, fonts, assets)
-    if (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/fonts/') || url.pathname.startsWith('/icons/')) {
+    // Cache-first only for versioned/static media assets
+    if (
+        url.pathname.startsWith('/_next/static/') ||
+        url.pathname.startsWith('/assets/') ||
+        url.pathname.startsWith('/fonts/') ||
+        url.pathname.startsWith('/icons/')
+    ) {
         event.respondWith(
             caches.match(request).then((cached) =>
                 cached || fetch(request).then((response) => {
-                    const responseToCache = response.clone();
-                    caches.open(CACHE_NAME).then((cache) => cache.put(request, responseToCache));
-                    return response;
-                })
-            ).catch(() => caches.match('/offline'))
-        );
-        return;
-    }
-
-    // Cache Sanity images and SimpleIcons
-    if (url.hostname.includes('cdn.sanity.io') || url.hostname.includes('cdn.simpleicons.org')) {
-        event.respondWith(
-            caches.match(request).then((cached) =>
-                cached || fetch(request).then((response) => {
-                    const responseToCache = response.clone();
-                    caches.open(CACHE_NAME).then((cache) => cache.put(request, responseToCache));
+                    if (response.ok) {
+                        const responseToCache = response.clone();
+                        caches.open(CACHE_NAME).then((cache) => cache.put(request, responseToCache));
+                    }
                     return response;
                 })
             )
@@ -59,55 +52,37 @@ self.addEventListener('fetch', (event) => {
         return;
     }
 
-    // Network-only for API mutation routes (POST/PUT/DELETE) — Cache API doesn't support non-GET
-    if (url.pathname.startsWith('/api/') && !request.method.match(/^(GET|HEAD)$/)) {
+    // External icon assets
+    if (url.hostname.includes('cdn.simpleicons.org')) {
+        event.respondWith(
+            caches.match(request).then((cached) =>
+                cached || fetch(request).then((response) => {
+                    if (response.ok) {
+                        const responseToCache = response.clone();
+                        caches.open(CACHE_NAME).then((cache) => cache.put(request, responseToCache));
+                    }
+                    return response;
+                })
+            )
+        );
+        return;
+    }
+
+    // Strictly network-only for all API routes to avoid serving stale dynamic payloads
+    if (url.pathname.startsWith('/api/')) {
         event.respondWith(fetch(request));
         return;
     }
 
-    // Network-first for API routes that return dynamic data (portfolio, blog posts)
-    // This ensures fresh data is always fetched first, with cache as fallback
-    if (url.pathname.startsWith('/api/blog/') || url.pathname.startsWith('/api/admin/')) {
-        event.respondWith(
-            fetch(request).then((response) => {
-                const responseToCache = response.clone();
-                caches.open(CACHE_NAME).then((cache) => cache.put(request, responseToCache));
-                return response;
-            }).catch(() => caches.match(request))
-        );
-        return;
-    }
-
-    // Cache-first for API GET routes
-    if (url.pathname.startsWith('/api/')) {
-        event.respondWith(
-            caches.match(request).then((cached) =>
-                cached || fetch(request).then((response) => {
-                    const responseToCache = response.clone();
-                    caches.open(CACHE_NAME).then((cache) => cache.put(request, responseToCache));
-                    return response;
-                })
-            )
-        );
-        return;
-    }
-
-    // Network-first for navigation requests
+    // Strictly network-first without cross-release HTML snapshots for navigations
     if (request.mode === 'navigate') {
         event.respondWith(
-            fetch(request).then((response) => {
-                const responseToCache = response.clone();
-                caches.open(CACHE_NAME).then((cache) => cache.put(request, responseToCache));
-                return response;
-            }).catch(() => caches.match('/offline') || caches.match(request))
+            fetch(request).catch(() => caches.match('/offline'))
         );
         return;
     }
 
-    // Default: cache-first
-    event.respondWith(
-        caches.match(request).then((cached) => cached || fetch(request))
-    );
+    event.respondWith(fetch(request));
 });
 
 // Handle messages for skip waiting

@@ -43,7 +43,7 @@ export default function BlogCard({ post, readMoreLabel }: BlogCardProps) {
             <div className="flex flex-col flex-1 p-5 md:p-6">
                 <div className="flex items-center justify-between gap-2 mb-3">
                     {post.published_at ? (
-                        <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#DBC977]/50">
+                        <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#DBC977]/85">
                             {new Date(post.published_at).toLocaleDateString(locale === 'en' ? 'en-US' : 'id-ID', {
                                 day: 'numeric',
                                 month: 'long',

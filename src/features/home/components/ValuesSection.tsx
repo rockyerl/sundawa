@@ -6,26 +6,42 @@ import { useTranslations } from 'next-intl'
 
 export default function ValuesSection() {
     const t = useTranslations('values')
+    const tp = useTranslations('problem')
     const ref = useRef(null)
     const inView = useInView(ref, { once: true, margin: '-80px' })
 
+    const problemPoints = tp.raw('points') as string[]
     const rows = t.raw('rows') as { today: string; withSundawa: string }[]
 
     return (
         <section id="values" ref={ref} style={{ position: 'relative' }}>
+            <div id="problem" style={{ position: 'relative', top: '-4rem' }} aria-hidden="true" />
             <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, transparent, rgba(0,86,170,0.04), transparent)', pointerEvents: 'none' }} />
 
             <div className="container-main">
-                <motion.div initial={{ opacity: 0, x: -20 }} animate={inView ? { opacity: 1, x: 0 } : {}} style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '3rem' }}>
+                <motion.div initial={{ opacity: 0, x: -20 }} animate={inView ? { opacity: 1, x: 0 } : {}} style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '2.5rem' }}>
                     <span style={{ fontSize: '0.7rem', fontWeight: 800, letterSpacing: '0.3em', textTransform: 'uppercase', color: '#DBC977' }}><span style={{ display: 'inline-block', width: '1rem', height: '2px', background: '#DBC977', marginRight: '0.5rem', verticalAlign: 'middle' }} />{t('label')}</span>
                     <div style={{ flex: 1, height: 1, background: 'linear-gradient(to right, rgba(219,201,119,0.4), transparent)' }} />
                 </motion.div>
 
                 <motion.h2 initial={{ opacity: 0, y: 30 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.15 }}
-                           style={{ fontWeight: 900, fontSize: 'clamp(1.9rem, 6.5vw, 3.5rem)', color: '#F8F8F8', marginBottom: 'clamp(2rem, 6vw, 3.5rem)', lineHeight: 1.15, maxWidth: '46rem' }}>
+                           style={{ fontWeight: 900, fontSize: 'clamp(1.9rem, 6.5vw, 3.5rem)', color: '#F8F8F8', marginBottom: '1.5rem', lineHeight: 1.15, maxWidth: '46rem' }}>
                     {t('heading1')}<br />
                     <span className="gold-gradient">{t('heading2')}</span>
                 </motion.h2>
+
+                <div className="mb-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+                    {problemPoints.map((p, idx) => (
+                        <div key={idx} className="border border-gold/15 bg-navy/70 p-4">
+                            <span className="mb-2 block text-[0.65rem] font-extrabold tracking-[0.2em] text-gold uppercase">
+                                {String(idx + 1).padStart(2, '0')}
+                            </span>
+                            <p className="m-0 text-xs leading-relaxed font-light text-cream/80 sm:text-sm">
+                                {p}
+                            </p>
+                        </div>
+                    ))}
+                </div>
 
                 {/* Comparison table */}
                 <div style={{ border: '1px solid rgba(219,201,119,0.12)', overflow: 'hidden' }}>

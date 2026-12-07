@@ -23,7 +23,7 @@ export async function generateMetadata({
         'x-default': `${SITE_URL}/id/portfolio/${slug}`,
     }
 
-    const title = `${project.name} — ${project.type} | ${SITE_NAME}`
+    const title = `${project.name} — ${project.type}`
     const description =
         project.desc ||
         project.challenge ||

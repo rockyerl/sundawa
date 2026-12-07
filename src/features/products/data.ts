@@ -43,7 +43,7 @@ export const PRODUCT_SPECS: readonly ProductSpec[] = [
         category: 'enterprise',
         statusKey: 'authPortal',
         accentColor: '#2d7dd2',
-        techTags: ['Geospatial GIS', 'HS256 Session', 'Dynamic RBAC', 'SUNDAWA SEC-07'],
+        techTags: ['Geospatial GIS', 'Signed Sessions', '3-Tier RBAC', 'Access Audit Logs'],
         isAuthGated: true,
     },
     {
@@ -77,7 +77,7 @@ export const PRODUCT_SPECS: readonly ProductSpec[] = [
         category: 'enterprise',
         statusKey: 'authPortal',
         accentColor: '#DBC977',
-        techTags: ['Multi-Tier Payroll', 'IoT Biometric Webhook', 'Shift Management', 'ISO/IEC 27001 / TLS 1.3'],
+        techTags: ['Multi-Tier Payroll', 'Biometric Attendance', 'Shift Scheduling', 'ISO/IEC 27001 Controls / HTTPS'],
         isAuthGated: true,
     },
 ] as const

@@ -17,7 +17,7 @@ export default async function BlogSection() {
                 <div className="flex flex-col items-center text-center mb-10 md:mb-16">
                     <div className="flex items-center gap-3 mb-4">
                         <div className="h-px w-8 bg-[#DBC977]/40" />
-                        <span className="text-[10px] font-bold tracking-[0.35em] uppercase text-[#DBC977]/60">
+                        <span className="text-[10px] font-bold tracking-[0.35em] uppercase text-[#DBC977]/85">
                             {t('eyebrow')}
                         </span>
                         <div className="h-px w-8 bg-[#DBC977]/40" />
@@ -25,7 +25,7 @@ export default async function BlogSection() {
                     <h2 className="text-3xl md:text-5xl font-black tracking-tight text-[#F8F8F8]">
                         {t('title')}
                     </h2>
-                    <p className="mt-4 max-w-xl text-sm md:text-base text-[#F8F8F8]/60">
+                    <p className="mt-4 max-w-xl text-sm md:text-base text-[#F8F8F8]/75">
                         {t('subtitle')}
                     </p>
                 </div>

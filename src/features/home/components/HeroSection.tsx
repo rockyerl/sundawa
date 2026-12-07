@@ -87,12 +87,12 @@ export default function HeroSection() {
                         <motion.h1
                             initial={false}
                             animate={{ opacity: 1, y: 0 }}
-                            style={{ fontWeight: 900, lineHeight: 1.02, marginBottom: '1.75rem', letterSpacing: '-0.02em' }}
+                            style={{ fontWeight: 900, lineHeight: 1.05, marginBottom: '1.75rem', letterSpacing: '-0.02em' }}
                         >
-                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)', color: '#F8F8F8' }}>{line1}</span>
-                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)' }} className="shimmer-text">{line2}</span>
-                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)', color: 'rgba(248,248,248,0.78)' }}>{line3}</span>
-                            <span style={{ display: 'block', fontSize: 'clamp(2rem, 3.6vw, 3.5rem)', color: '#F8F8F8' }}>{line4}</span>
+                            <span style={{ display: 'block', fontSize: 'clamp(1.85rem, 3.2vw, 3.1rem)', color: '#F8F8F8' }}>{line1}</span>
+                            <span style={{ display: 'block', fontSize: 'clamp(1.85rem, 3.2vw, 3.1rem)' }} className="shimmer-text">{line2}</span>
+                            <span style={{ display: 'block', fontSize: 'clamp(1.85rem, 3.2vw, 3.1rem)', color: 'rgba(248,248,248,0.78)' }}>{line3}</span>
+                            <span style={{ display: 'block', fontSize: 'clamp(1.85rem, 3.2vw, 3.1rem)', color: '#F8F8F8' }}>{line4}</span>
                         </motion.h1>
 
                         <motion.p

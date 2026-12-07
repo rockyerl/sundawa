@@ -142,7 +142,7 @@ function getArticleGateway(slug: string, isEn: boolean): ArticleGateway {
                 : 'Nawasanga: Integrasi ERP & Telematika IoT Korporat',
             caseStudyTag: isEn ? 'Reference Case Study' : 'Studi Kasus Rujukan',
             contactHref: isEn
-                ? '/contact?service=system-integration&topic=Otomatisasi%20%26%20Integrasi%20Data'
+                ? '/contact?service=system-integration&topic=Automation%20%26%20Data%20Integration'
                 : '/contact?service=integrasi-sistem&topic=Otomatisasi%20%26%20Integrasi%20Data',
             contactLabel: isEn
                 ? 'Schedule 30-Minute ERP Discovery'
@@ -161,7 +161,7 @@ function getArticleGateway(slug: string, isEn: boolean): ArticleGateway {
                 : 'DACAR by UNDP: Modernisasi Sistem Misi-Kritis',
             caseStudyTag: isEn ? 'Verified Case Study' : 'Studi Kasus Relevan',
             contactHref: isEn
-                ? '/contact?service=system-modernization&topic=Modernisasi%20Sistem%20Lama'
+                ? '/contact?service=system-modernization&topic=Legacy%20System%20Modernization'
                 : '/contact?service=modernisasi-sistem&topic=Modernisasi%20Sistem%20Lama',
             contactLabel: isEn
                 ? 'Consult Your System Migration Plan'
@@ -182,7 +182,7 @@ function getArticleGateway(slug: string, isEn: boolean): ArticleGateway {
                 : 'E-Office: Tata Usaha Perkantoran Terintegrasi',
             caseStudyTag: isEn ? 'Verified Case Study' : 'Studi Kasus Relevan',
             contactHref: isEn
-                ? '/contact?service=custom-platform&topic=Pengembangan%20Aplikasi%20Baru'
+                ? '/contact?service=custom-platform&topic=New%20System%20Development'
                 : '/contact?service=platform-khusus&topic=Pengembangan%20Aplikasi%20Baru',
             contactLabel: isEn
                 ? 'Discuss Your Custom Platform Requirements'

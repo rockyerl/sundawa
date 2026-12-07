@@ -516,7 +516,7 @@ Before drafting a procurement Term of Reference (TOR) or locking into another mu
     <p style="margin: 0 auto 1.5rem; max-width: 580px; color: rgba(248, 248, 248, 0.7); font-size: 0.95rem; line-height: 1.6;">
         Consult your system architecture directly with Sundawa lead engineers. In 30 minutes, we review: (1) Your current ERP software &amp; database schemas, (2) Manual input &amp; reconciliation bottlenecks, and (3) The first priority integration connector with lowest risk.
     </p>
-    <a href="/en/contact?service=system-integration&amp;topic=Otomatisasi%20%26%20Integrasi%20Data" style="display: inline-flex; align-items: center; gap: 0.5rem; background: #DBC977; color: #0E1E30; font-weight: 800; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.85rem 2rem; border-radius: 4px; text-decoration: none;">
+    <a href="/en/contact?service=system-integration&amp;topic=Automation%20%26%20Data%20Integration" style="display: inline-flex; align-items: center; gap: 0.5rem; background: #DBC977; color: #0E1E30; font-weight: 800; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.85rem 2rem; border-radius: 4px; text-decoration: none;">
         Schedule 30-Minute ERP Discovery &rarr;
     </a>
 </div>

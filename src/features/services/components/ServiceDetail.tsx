@@ -318,7 +318,7 @@ export default function ServiceDetail({ service, translations }: ServiceDetailPr
                             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-6">
                                 <div className="lg:col-span-6 bg-navy/60 p-4 border border-gold/10 rounded">
                                     <div className="text-[0.62rem] font-bold text-gold/80 tracking-widest uppercase mb-1.5">
-                                        Masalah / Titik Hambat
+                                        {translations.challenge}
                                     </div>
                                     <p className="text-xs text-cream/80 leading-relaxed">
                                         {service.caseStudy.problem}
@@ -326,7 +326,7 @@ export default function ServiceDetail({ service, translations }: ServiceDetailPr
                                 </div>
                                 <div className="lg:col-span-6 bg-navy/60 p-4 border border-gold/10 rounded">
                                     <div className="text-[0.62rem] font-bold text-sky tracking-widest uppercase mb-1.5">
-                                        Pekerjaan Sundawa
+                                        {locale === 'en' ? "Sundawa's Work" : 'Pekerjaan Sundawa'}
                                     </div>
                                     <p className="text-xs text-cream/80 leading-relaxed">
                                         {service.caseStudy.role}

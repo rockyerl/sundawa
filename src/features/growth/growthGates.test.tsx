@@ -253,6 +253,23 @@ describe('SUNDAWA Digital Growth Quality Gates (SDG-01, SDG-02, SDG-04, SDG-06, 
         )
     })
 
+    it('enforces MSA ownership framing, non-disclosure of SI-GEOMEDIK client, stack-agnostic Trust Center QA, and fresh PWA SW', () => {
+        expect(JSON.stringify(enMessages.trustCenter)).not.toContain('Vitest')
+        expect(JSON.stringify(idMessages.trustCenter)).not.toContain('Vitest')
+        expect(JSON.stringify(enMessages.trustCenter)).not.toContain('ESLint')
+        expect(JSON.stringify(idMessages.trustCenter)).not.toContain('ESLint')
+        expect(JSON.stringify(enMessages)).not.toContain('National Defense & Health Agency')
+        expect(JSON.stringify(idMessages)).not.toContain('Instansi Pertahanan & Kesehatan Nasional')
+        expect(JSON.stringify(idMessages)).not.toContain('HS256')
+        expect(JSON.stringify(enMessages)).not.toContain('HS256')
+        expect(idMessages.footer.assurances).toContain('MSA')
+        expect(enMessages.footer.assurances).toContain('MSA')
+
+        const swSource = fs.readFileSync(path.resolve(process.cwd(), 'public/sw.js'), 'utf8')
+        expect(swSource).toContain('sundawa-pwa-v3')
+        expect(swSource).not.toContain('sundawa-pwa-v2')
+    })
+
     it('declares mandatory HTTP security headers in next.config.ts (SEC-01)', () => {
         const nextConfigSource = fs.readFileSync(
             path.resolve(process.cwd(), 'next.config.ts'),

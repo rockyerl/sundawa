@@ -171,7 +171,7 @@ export default function Navbar() {
                 initial={{ y: -80, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.55, ease: 'easeOut' }}
-                className={`fixed top-0 right-0 left-0 z-50 transition-all duration-300 ${
+                className={`fixed top-0 right-0 left-0 z-[70] transition-all duration-300 ${
                     isCompactBar ? 'py-3' : 'py-5'
                 }`}
             >
@@ -195,12 +195,12 @@ export default function Navbar() {
                         href="/"
                         onClick={closeAllMenus}
                         className="group flex flex-shrink-0 items-center gap-3 no-underline"
-                        aria-label="Sundawa Teknologi"
                     >
                         <div className="relative h-9 w-9">
                             <Image
                                 src="/assets/logo2.png"
-                                alt="Sundawa Teknologi"
+                                alt=""
+                                aria-hidden="true"
                                 fill
                                 className="object-contain p-0.5"
                                 priority
@@ -211,7 +211,7 @@ export default function Navbar() {
                             <div className="text-sm leading-none font-black tracking-[0.25em] text-cream transition-colors duration-300 group-hover:text-gold">
                                 SUNDAWA
                             </div>
-                            <div className="-mt-0.5 text-[9px] font-light tracking-[0.4em] text-gold/55 uppercase">
+                            <div className="-mt-0.5 text-[9px] font-light tracking-[0.4em] text-gold/80 uppercase">
                                 Teknologi
                             </div>
                         </div>
@@ -235,7 +235,7 @@ export default function Navbar() {
                                         aria-haspopup="true"
                                         onClick={() => setOpenDropdown(isOpen ? null : group.id)}
                                         className={`inline-flex cursor-pointer items-center gap-1.5 border-none bg-transparent py-2 text-[11px] font-semibold tracking-[0.16em] uppercase transition-colors duration-200 ${
-                                            active || isOpen ? 'text-gold' : 'text-cream/65 hover:text-gold'
+                                            active || isOpen ? 'text-gold' : 'text-cream/85 hover:text-gold'
                                         }`}
                                     >
                                         <span>{group.label}</span>
